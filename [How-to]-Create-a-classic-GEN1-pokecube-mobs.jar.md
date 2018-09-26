@@ -2,8 +2,8 @@
 ***
 ## Stepp1 customize jar data.
 * open your **"pokecube-mobs.jar"** with [7zip](https://www.7-zip.org/)
-* Navigate to **_`"\assets"`_** & delete the **_`pokecube_mno`_** folder
-* Navigate to **_`"\assets\pokecube_mobs"`_** folder
+* Navigate to **_`"/assets"`_** & delete the **_`pokecube_mno`_** folder
+* Navigate to **_`"/assets/pokecube_mobs"`_** folder
 * Delete all the **_`gen_2 - gen_7`_** and the **_`entity`_** folder
 * Now open the **_`gen_1`_** Folder and manually delete below pokemobs from 
 
