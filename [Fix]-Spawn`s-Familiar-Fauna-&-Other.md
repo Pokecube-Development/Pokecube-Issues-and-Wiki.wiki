@@ -1,5 +1,5 @@
 ## Customize u config.
-1. Open **_`"/UMINECRAFTSERVER/configs/pokecube/pokecube.cfg"`_**
+1. Open **"_`/UMINECRAFTSERVER/configs/pokecube/pokecube.cfg`"_**
 2. Now Change the stuff below and save the cfg
 
 ```diff
