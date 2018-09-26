@@ -1,9 +1,11 @@
-### [Home](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki)
-### How To's
+### ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) [Home](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki)
+***
+### ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) How To's
 * [How-to Create a classic GEN1 pokecube-mobs.jar](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/%5BHow-to%5D-Create-a-classic-GEN1-pokecube-mobs.jar)
 * Test2
 * Test3
-### Other Stuff
+***
+### ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Other Stuff
 * Test1
 * Test2
 * Test3
