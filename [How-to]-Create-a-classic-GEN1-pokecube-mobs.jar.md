@@ -99,7 +99,7 @@ grezz skywalker
 -WARNING: Error with a recipe, Error for: output: null inputs: [values: {id=pokecube:fossil_kabuto} tag: null key: ] shapeless: false map:
 -WARNING: Error with a recipe, Error for: output: null inputs: [values: {id=minecraft:redstone_block} tag: null key: , values: {id=minecraft:iron_block} tag: null key: , values: {id=minecraft:diamond_block} tag: null key: , values: {id=pokecube:fossil_kabuto} tag: null key: , values: {id=minecraft:potion, tag={Potion:"minecraft:strong_regeneration"}} tag: {Potion:"minecraft:strong_regeneration"} key: ] shapeless: false map:
 ```
-*[TO-DO] Fix this later with more XML/JSON customizations...
+* [TO-DO] Fix this later with more XML/JSON customizations...
 
 
 ***
