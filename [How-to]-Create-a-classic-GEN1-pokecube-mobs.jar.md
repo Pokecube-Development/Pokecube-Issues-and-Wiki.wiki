@@ -1,15 +1,16 @@
 # [How-to] Create a classic GEN1 pokecube-mobs.jar
 ***
 ## Stepp1 customize jar data.
-* open your **"pokecube-mobs.jar"** with [7zip](https://www.7-zip.org/)
-* Navigate to **_`"/assets"`_** & delete the **_`pokecube_mno`_** folder
-* Navigate to **_`"/assets/pokecube_mobs"`_** folder
-* Delete all the **_`gen_2 - gen_7`_** and the **_`entity`_** folder
-* Now open the **_`gen_1`_** Folder and manually delete below pokemobs from 
+1. open your **"pokecube-mobs.jar"** with [7zip](https://www.7-zip.org/)
+2. Navigate to **_`"/assets"`_** folder
+3. Delete the **_`pokecube_mno`_** folder
+4. Navigate to **_`"/assets/pokecube_mobs"`_** folder
+5. Delete all the **_`gen_2 - gen_7`_** and the **_`entity`_** folder
+6. Now open the **_`gen_1`_** Folder and manually delete below pokemobs from 
 
-1. **_`entity/models`_** folder
-2. **_`entity/textures`_** folder
-3. **_`entity_icon`_** folder
+* **_`entity/models`_** folder
+* **_`entity/textures`_** folder
+* **_`entity_icon`_** folder
 
 ```diff
 - umbreon
@@ -49,7 +50,37 @@
 ```
 
 ## Stepp2 customize jar json/XML.
+U can use [Notepad++](https://notepad-plus-plus.org/) for windwos or [Geany](https://www.geany.org/) for linux
+to edit the .json files.
 
+1. Navigate to **_`"/assets/pokecube_mobs/database/pokemobs"`_** folder
+2. Extract the 4 .json files to a folder
+3. Open the 4 .json files stepp by stepp and search for "Mew" Ctrl+F and delete all entries below Mew
+4. In the file **pokemobs_interacts.json** search for the pokemobs we removed above and delete the evolution entries 
+5. Save all files and replace the original that we extracded by stepp 2 (simple drag and dropp to the archive)
+
+## Stepp3 Clean configs before run mc server
+If u never uses pokecube before u can skip this stepp.
+
+1. Navigate to **_`"/UMINECRAFTSERVER/"`_**
+2. Delete the **_`pokecube_ml`_** folder
+3. Navigate to **_`"/UMINECRAFTSERVER/configs"`_**
+4. Delete the **_`pokecube`_** folder
+
+## Stepp4 IMPORTANT STUFF Existing world
+If u create a new world u can skip this stepp.
+
+1. Navigate to **_`"/UMINECRAFTSERVER/UWORLD/data"`_**
+2. Delete the **_`ID`_** folder which contains the pokecube saves
+3. Navigate to **_`"/UMINECRAFTSERVER/UWORLD/playerdata"`_**
+4. Delete the **_`ID`_** u Save
+5. If u join the world use this command!!! it deletes existing trainers with wrong NBT data
+
+```diff
+/kill @e[type=!minecraft:player,type=!minecraft:armor_stand,type=!minecraft:item_frame]
+```
+
+Enjoy
 ***
 ***
 ***
