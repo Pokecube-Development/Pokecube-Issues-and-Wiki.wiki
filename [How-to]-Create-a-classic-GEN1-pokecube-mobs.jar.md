@@ -91,6 +91,8 @@ If u create a new world u can skip this stepp.
 ## Finish :-)
 Enjoy a classic pokecube without pokemobs like LickyLicky <- wtf is this ^^ The reason for this adjustment is that I only like the first 150 pokemobs and pokemob 151 because that's Thutmose
 
+grezz skywalker
+
 ## Bugs and To do list
 
 * [BUG] After u choose the start pokemob u earn every catch archivement for the none existing pokemobs (Happy 850 Popups for a while rofl)
