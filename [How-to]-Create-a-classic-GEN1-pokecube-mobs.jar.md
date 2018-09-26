@@ -58,6 +58,14 @@ to edit the .json files.
 3. Open the 4 .json files stepp by stepp and search for "Mew" Ctrl+F and delete all entries below Mew
 4. In the file **pokemobs_interacts.json** search for the pokemobs we removed above and delete the evolution entries 
 5. Save all files and replace the original that we extracded by stepp 2 (simple drag and dropp to the archive)
+6. Navigate to **_`"/assets/pokecube_adventures/database"`_** folder
+7. Extract the **trainers.xml** file to a folder and open it
+8. Replace the pokemobs as desired or with the example below from every trainer listed
+
+```diff
++ <POKEMON>pidgey,rattata,pikachu</POKEMON>
++ <Spawn types="all" rate="0.05"/>
+```
 
 ## Stepp3 Clean configs before run mc server
 If u never uses pokecube before u can skip this stepp.
