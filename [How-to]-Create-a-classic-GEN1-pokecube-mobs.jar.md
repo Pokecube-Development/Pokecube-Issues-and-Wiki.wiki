@@ -1,5 +1,3 @@
-# [How-to] Create a classic GEN1 pokecube-mobs.jar
-***
 ## Stepp1 customize jar data.
 1. open your **"pokecube-mobs.jar"** with [7zip](https://www.7-zip.org/)
 2. Navigate to **_`"/assets"`_** folder
