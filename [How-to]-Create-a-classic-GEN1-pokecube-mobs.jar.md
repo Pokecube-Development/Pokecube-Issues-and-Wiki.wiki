@@ -83,13 +83,25 @@ If u create a new world u can skip this stepp.
 2. Delete the **_`ID`_** folder which contains the pokecube saves
 3. Navigate to **_`"/UMINECRAFTSERVER/UWORLD/playerdata"`_**
 4. Delete the **_`ID`_** u Save
-5. If u join the world use this command!!! it deletes existing trainers with wrong NBT data
+5. If u join the world use this command!!! it deletes existing trainers with wrong NBT data (if one of this dudes start a battle before use the command everything crash ^^)
 
 ```diff
 /kill @e[type=!minecraft:player,type=!minecraft:armor_stand,type=!minecraft:item_frame]
 ```
 
-Enjoy
+Enjoy a classic pokecube without pokemobs like LickyLicky <- wtf is this ^^ The reason for this adjustment is that I only like the first 150 pokemobs and pokemob 151 because that's Thutmose
+
+## Bugs and To do list
+
+* [BUG] After u choose the start pokemob u earn every catch archivement for the none existing pokemobs (Happy 850 Popups for a while rofl)
+* [BUG] An entry appears in the console
+```diff
+-WARNING: Error with a recipe, Error for: output: null inputs: [values: {id=pokecube:fossil_kabuto} tag: null key: ] shapeless: false map:
+-WARNING: Error with a recipe, Error for: output: null inputs: [values: {id=minecraft:redstone_block} tag: null key: , values: {id=minecraft:iron_block} tag: null key: , values: {id=minecraft:diamond_block} tag: null key: , values: {id=pokecube:fossil_kabuto} tag: null key: , values: {id=minecraft:potion, tag={Potion:"minecraft:strong_regeneration"}} tag: {Potion:"minecraft:strong_regeneration"} key: ] shapeless: false map:
+```
+*[TO-DO] Fix this later with more XML/JSON customizations...
+
+
 ***
 ***
 ***
