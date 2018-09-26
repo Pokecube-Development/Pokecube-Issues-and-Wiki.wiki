@@ -88,7 +88,7 @@ If u create a new world u can skip this stepp.
 ```diff
 /kill @e[type=!minecraft:player,type=!minecraft:armor_stand,type=!minecraft:item_frame]
 ```
-
+## Finish :-)
 Enjoy a classic pokecube without pokemobs like LickyLicky <- wtf is this ^^ The reason for this adjustment is that I only like the first 150 pokemobs and pokemob 151 because that's Thutmose
 
 ## Bugs and To do list
