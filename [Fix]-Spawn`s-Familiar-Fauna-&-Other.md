@@ -9,8 +9,8 @@
 - I:cullDistance=96
 + I:cullDistance=32
 
-- B:deactivateAnimals=false
-+ B:deactivateAnimals=true
+- B:deactivateAnimals=true
++ B:deactivateAnimals=false
 ```
 
 ## Finish :-)
