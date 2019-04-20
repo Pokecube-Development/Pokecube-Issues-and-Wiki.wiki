@@ -1,0 +1,70 @@
+| | | 
+| --- | --- | 
+| [Litten][2]<- | ->[Incineroar][1] |
+# Torracat
+| |
+| --- |
+| Type: Fire
+Number: 726| 
+
+![][3]![][4]
+## Description
+Torracat is a Fire Pokemob. 
+Torracat evolves into [Incineroar][1] at Level 34. Torracat evolves from [Litten][2].
+
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Scratch| 
+| -| Ember| 
+| -| Growl| 
+| -| Lick| 
+| 4| Growl| 
+| 8| Lick| 
+| 11| Leer| 
+| 14| Fire Fang| 
+| 16| Double Kick| 
+| 19| Roar| 
+| 24| Bite| 
+| 28| Swagger| 
+| 33| Fury Swipes| 
+| 37| Thrash| 
+| 42| Flamethrower| 
+| 46| Scary Face| 
+| 51| Flare Blitz| 
+| 55| Outrage| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Acrobatics| Attract| Body Slam| Bulk Up| 
+| Confide| Covet| Crunch| Double Team| 
+| Dual Chop| Endeavor| Facade| Fake Out| 
+| Fire Blast| Fire Pledge| Flame Charge| Frustration| 
+| Heat Wave| Hidden Power| Leech Life| Nasty Plot| 
+| Overheat| Protect| Rest| Return| 
+| Revenge| Round| Shadow Claw| Sleep Talk| 
+| Snore| Substitute| Sunny Day| Swords Dance| 
+| Taunt| Torment| Toxic| U-turn| 
+| Will-O-Wisp| Work Up| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Incineroar][1]|[Litten][2]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Mega Taiga Hills| Taiga| TaigaHills| JungleEdge| 
+| Mega Taiga| Extreme Hills+| Forest| Mega Spruce Taiga| 
+| Roofed Forest| Flower Forest| Roofed Forest M| Birch Forest Hills M| 
+| Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Cold Taiga Hills| 
+| Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
+| Birch Forest M| 
+
+[List of Pokemobs][5]-------[Home][6]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Incineroar
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Litten
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Torracat.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/TorracatS.png
+[5]: pokemobList
+[6]: Home

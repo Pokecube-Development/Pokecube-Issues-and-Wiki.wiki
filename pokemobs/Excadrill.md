@@ -1,0 +1,80 @@
+| | | 
+| --- | --- | 
+| [Drilbur][2]<- | ->[Audino][1] |
+# Excadrill
+| |
+| --- |
+| Type: Ground/Steel
+Number: 530| 
+
+![][3]![][4]
+## Description
+Excadrill is a Ground/Steel Pokemob. 
+Excadrill evolves from [Drilbur][2].
+
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Rototiller| 
+| -| Scratch| 
+| -| Mud Sport| 
+| -| Rapid Spin| 
+| -| Mud-Slap| 
+| 5| Rapid Spin| 
+| 8| Mud-Slap| 
+| 12| Fury Swipes| 
+| 15| Metal Claw| 
+| 19| Dig| 
+| 22| Hone Claws| 
+| 26| Slash| 
+| 29| Rock Slide| 
+| 36| Earthquake| 
+| 42| Swords Dance| 
+| 49| Sandstorm| 
+| 55| Drill Run| 
+| 62| Fissure| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Aerial Ace| Attract| Brick Break| Brutal Swing| 
+| Bulldoze| Confide| Cut| Double Team| 
+| Earth Power| Facade| Fling| Focus Blast| 
+| Frustration| Giga Impact| Hidden Power| Horn Drill| 
+| Hyper Beam| Iron Defense| Iron Head| Magnet Rise| 
+| Poison Jab| Protect| Rest| Return| 
+| Rock Smash| Rock Tomb| Round| Secret Power| 
+| Shadow Claw| Sleep Talk| Sludge Bomb| Smart Strike| 
+| Snore| Stealth Rock| Stomping Tantrum| Strength| 
+| Substitute| Swagger| Toxic| X-Scissor| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Nidoqueen][5]|[Nidoking][6]|[Diglett][7]|[Diglett][8]| 
+|[Dugtrio][9]|[Dugtrio][10]|[Rhydon][11]|[Rhyperior][12]| 
+|[Drilbur][2]|[Rhyhorn][13]|[Nidorino][14]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Mesa (Bryce)| Extreme Hills+| Mesa Plateau M| Extreme Hills M| 
+| Extreme Hills| Extreme Hills Edge| Ice Mountains| Extreme Hills+ M| 
+| Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
+| Ice Plains| Cold Taiga M| Taiga M| cave| 
+
+[List of Pokemobs][15]-------[Home][16]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Audino
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Excadrill.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ExcadrillS.png
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
+[15]: pokemobList
+[16]: Home

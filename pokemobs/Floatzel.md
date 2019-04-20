@@ -1,0 +1,91 @@
+| | | 
+| --- | --- | 
+| [Buizel][2]<- | ->[Cherubi][1] |
+# Floatzel
+| |
+| --- |
+| Type: Water
+Number: 419| 
+
+![][3]![][4]
+## Description
+Floatzel is a Water Pokemob. 
+Floatzel evolves from [Buizel][2].
+
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Ice Fang| 
+| -| Crunch| 
+| -| Sonic Boom| 
+| -| Growl| 
+| -| Water Sport| 
+| -| Quick Attack| 
+| 4| Growl| 
+| 7| Water Sport| 
+| 11| Quick Attack| 
+| 15| Water Gun| 
+| 18| Pursuit| 
+| 21| Swift| 
+| 24| Aqua Jet| 
+| 29| Double Hit| 
+| 35| Whirlpool| 
+| 41| Razor Wind| 
+| 46| Aqua Tail| 
+| 51| Agility| 
+| 57| Hydro Pump| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Attract| Blizzard| Brick Break| Brine| 
+| Bulk Up| Captivate| Confide| Dig| 
+| Dive| Double Team| Echoed Voice| Endure| 
+| Facade| Focus Blast| Focus Punch| Frustration| 
+| Giga Impact| Hail| Helping Hand| Hidden Power| 
+| Hyper Beam| Ice Beam| Ice Punch| Icy Wind| 
+| Iron Tail| Liquidation| Low Kick| Natural Gift| 
+| Payback| Power-Up Punch| Protect| Rain Dance| 
+| Rest| Return| Roar| Rock Smash| 
+| Rock Tomb| Round| Scald| Secret Power| 
+| Sleep Talk| Snore| Strength| Substitute| 
+| Surf| Swagger| Taunt| Torment| 
+| Toxic| Waterfall| Water Pulse| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Quilava][5]|[Typhlosion][6]|[Furret][7]|[Sneasel][8]| 
+|[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][2]| 
+|[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
+|[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
+|[Cyndaquil][20]|[Sentret][21]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Beach| MushroomIslandShore| Stone Beach| River| 
+| lake| cave| 
+
+[List of Pokemobs][22]-------[Home][23]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherubi
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Floatzel.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/FloatzelS.png
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilava
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Typhlosion
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
+[22]: pokemobList
+[23]: Home

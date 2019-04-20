@@ -1,0 +1,61 @@
+| | | 
+| --- | --- | 
+| [Aromatisse][2]<- | ->[Slurpuff][1] |
+# Swirlix
+| |
+| --- |
+| Type: Fairy
+Number: 684| 
+
+![][3]![][4]
+## Description
+Swirlix is a Fairy Pokemob. 
+Swirlix evolves into [Slurpuff][1] when given a Air. 
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Sweet Scent| 
+| -| Tackle| 
+| 5| Fairy Wind| 
+| 8| Play Nice| 
+| 10| Fake Tears| 
+| 13| Round| 
+| 17| Cotton Spore| 
+| 21| Endeavor| 
+| 26| Aromatherapy| 
+| 31| Draining Kiss| 
+| 36| Energy Ball| 
+| 41| Cotton Guard| 
+| 45| Wish| 
+| 49| Play Rough| 
+| 58| Light Screen| 
+| 67| Safeguard| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| After You| Attract| Calm Mind| Confide| 
+| Covet| Dazzling Gleam| Double Team| Dream Eater| 
+| Facade| Flamethrower| Flash| Frustration| 
+| Gastro Acid| Heal Bell| Helping Hand| Hidden Power| 
+| Magic Coat| Protect| Psychic| Psych Up| 
+| Rain Dance| Rest| Return| Secret Power| 
+| Sleep Talk| Snore| Substitute| Sunny Day| 
+| Surf| Swagger| Thief| Thunderbolt| 
+| Toxic| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Slurpuff][1]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| village| 
+
+[List of Pokemobs][5]-------[Home][6]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slurpuff
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Aromatisse
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Swirlix.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SwirlixS.png
+[5]: pokemobList
+[6]: Home

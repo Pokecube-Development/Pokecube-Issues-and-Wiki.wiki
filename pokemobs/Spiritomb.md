@@ -1,0 +1,70 @@
+| | | 
+| --- | --- | 
+| [Chatot][2]<- | ->[Gible][1] |
+# Spiritomb
+| |
+| --- |
+| Type: Ghost/Dark
+Number: 442| 
+
+![][3]![][4]
+## Description
+Spiritomb is a Ghost/Dark Pokemob. 
+
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Curse| 
+| -| Pursuit| 
+| -| Confuse Ray| 
+| -| Spite| 
+| -| Shadow Sneak| 
+| 7| Feint Attack| 
+| 13| Hypnosis| 
+| 19| Dream Eater| 
+| 25| Ominous Wind| 
+| 31| Sucker Punch| 
+| 37| Nasty Plot| 
+| 43| Memento| 
+| 49| Dark Pulse| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Ally Switch| Attract| Calm Mind| Confide| 
+| Double Team| Embargo| Endure| Facade| 
+| Flash| Foul Play| Frustration| Giga Impact| 
+| Hidden Power| Hyper Beam| Icy Wind| Infestation| 
+| Natural Gift| Pain Split| Protect| Psychic| 
+| Psych Up| Quash| Rain Dance| Rest| 
+| Retaliate| Return| Rock Tomb| Round| 
+| Secret Power| Shadow Ball| Shock Wave| Silver Wind| 
+| Sleep Talk| Snarl| Snatch| Snore| 
+| Substitute| Sunny Day| Swagger| Taunt| 
+| Telekinesis| Thief| Torment| Toxic| 
+| Trick| Uproar| Water Pulse| Will-O-Wisp| 
+| Wonder Room| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Gastly][5]|[Haunter][6]|[Gengar][7]|[Duskull][8]| 
+|[Dusclops][9]|[Mismagius][10]|[Dusknoir][11]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Roofed Forest| Roofed Forest M| cave| 
+
+[List of Pokemobs][12]-------[Home][13]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chatot
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Spiritomb.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SpiritombS.png
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gastly
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haunter
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gengar
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
+[12]: pokemobList
+[13]: Home

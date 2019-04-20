@@ -1,0 +1,67 @@
+| | | 
+| --- | --- | 
+| [Pichu][2]<- | ->[Igglybuff][1] |
+# Cleffa
+| |
+| --- |
+| Type: Fairy
+Number: 173| 
+
+![][3]![][4]
+## Description
+Cleffa is a Fairy Pokemob. 
+Cleffa evolves into [Clefairy][5] when given a Air. 
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Pound| 
+| -| Charm| 
+| 4| Encore| 
+| 7| Sing| 
+| 10| Sweet Kiss| 
+| 13| Copycat| 
+| 16| Magical Leaf| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| After You| Attract| Body Slam| Captivate| 
+| Confide| Counter| Covet| Curse| 
+| Defense Curl| Detect| Dig| Double-Edge| 
+| Double Team| Dream Eater| Echoed Voice| Endeavor| 
+| Endure| Facade| Fire Blast| Flamethrower| 
+| Flash| Fling| Frustration| Grass Knot| 
+| Gravity| Headbutt| Helping Hand| Hidden Power| 
+| Hyper Voice| Icy Wind| Incinerate| Iron Tail| 
+| Last Resort| Light Screen| Magic Coat| Mega Kick| 
+| Mega Punch| Mud-Slap| Natural Gift| Nightmare| 
+| Protect| Psychic| Psych Up| Psyshock| 
+| Rain Dance| Recycle| Reflect| Rest| 
+| Return| Role Play| Rollout| Round| 
+| Safeguard| Secret Power| Seismic Toss| Shadow Ball| 
+| Shock Wave| Signal Beam| Sleep Talk| Snore| 
+| Soft-Boiled| Solar Beam| Substitute| Sunny Day| 
+| Swagger| Telekinesis| Thunder Wave| Toxic| 
+| Trick| Uproar| Water Pulse| Wonder Room| 
+| Work Up| Zap Cannon| Zen Headbutt| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Clefairy][5]|[Clefable][6]|[Staryu][7]|[Snubbull][8]| 
+|[Granbull][9]|[Flabebe][10]|[Floette][11]|[Florges][12]| 
+
+[List of Pokemobs][13]-------[Home][14]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Igglybuff
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Cleffa.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CleffaS.png
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefairy
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefable
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staryu
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snubbull
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
+[13]: pokemobList
+[14]: Home

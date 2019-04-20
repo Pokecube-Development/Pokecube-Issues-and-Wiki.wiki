@@ -1,0 +1,91 @@
+| | | 
+| --- | --- | 
+| [Seadra][2]<- | ->[Seaking][1] |
+# Goldeen
+| |
+| --- |
+| Type: Water
+Number: 118| 
+
+![][3]![][4]
+## Description
+Goldeen is a Water Pokemob. 
+Goldeen evolves into [Seaking][1] at Level 33. 
+## Natural Moves List
+| Level | Move | 
+| --- | --- | 
+| -| Peck| 
+| -| Tail Whip| 
+| -| Water Sport| 
+| 5| Supersonic| 
+| 8| Horn Attack| 
+| 13| Flail| 
+| 16| Water Pulse| 
+| 21| Aqua Ring| 
+| 24| Fury Attack| 
+| 29| Agility| 
+| 32| Waterfall| 
+| 37| Horn Drill| 
+| 40| Soak| 
+| 45| Megahorn| 
+## TM or Egg Moves List
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Aqua Tail| Attract| Bide| Blizzard| 
+| Bounce| Bubble Beam| Captivate| Confide| 
+| Curse| Dive| Double-Edge| Double Team| 
+| Drill Run| Endure| Facade| Frustration| 
+| Fury Cutter| Hail| Hidden Power| Hyper Beam| 
+| Ice Beam| Icy Wind| Knock Off| Mimic| 
+| Natural Gift| Poison Jab| Protect| Rage| 
+| Rain Dance| Rest| Return| Round| 
+| Scald| Secret Power| Signal Beam| Sleep Talk| 
+| Smart Strike| Snore| Substitute| Surf| 
+| Swagger| Swift| Take Down| Throat Chop| 
+| Toxic| Water Gun| Whirlpool| 
+## Compatible for Breeding
+|  |  |  |  |
+| --- | --- | --- | --- |
+|[Seaking][1]|[Magikarp][5]|[Chinchou][6]|[Lanturn][7]| 
+|[Qwilfish][8]|[Remoraid][9]|[Carvanha][10]|[Sharpedo][11]| 
+|[Barboach][12]|[Whiscash][13]|[Feebas][14]|[Huntail][15]| 
+|[Gorebyss][16]|[Relicanth][17]|[Luvdisc][18]|[Finneon][19]| 
+|[Lumineon][20]|[Basculin][21]|[Alomomola][22]|[Stunfisk][23]| 
+|[Skrelp][24]|[Dragalge][25]|[Finneon][26]| 
+## Biomes Found in
+|  |  |  |  |
+| --- | --- | --- | --- |
+| FrozenOcean| Beach| MushroomIslandShore| FrozenRiver| 
+| Deep Ocean| Stone Beach| River| Cold Beach| 
+| Ocean| lake| 
+
+[List of Pokemobs][27]-------[Home][28]
+
+[1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seaking
+[2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
+[3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Goldeen.png
+[4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GoldeenS.png
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chinchou
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[27]: pokemobList
+[28]: Home
