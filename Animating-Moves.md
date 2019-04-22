@@ -13,7 +13,7 @@ Pokecube has a system for adding preset move animations to each move, by default
 # Editing the json with AnimationEditor
 
 ## Getting started
-Follow the above instructions, then place [AnimationEditor.jar](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/raw/1.9/Pokecube%20Core/AnimationEditor.jar) into config/pokecube/database, then run it.
+Follow the above instructions, then place [AnimationEditor.jar](https://github.com/Thutmose/Pokecube/raw/1.9/Pokecube%20Core/AnimationEditor.jar) into config/pokecube/database, then run it.
 
 This should result in a gui like the following:
 ![](http://i.imgur.com/0atq7GO.png)
