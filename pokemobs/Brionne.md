@@ -12,6 +12,7 @@ Number: 729|
 Brionne is a Water Pokémob. 
 Brionne evolves into [Primarina][1]:
 -  At Level 34.
+
 Brionne evolves from [Popplio][2].
 
 ## Natural Moves List

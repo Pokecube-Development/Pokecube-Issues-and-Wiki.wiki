@@ -13,9 +13,11 @@ Burmy is a Bug Pokémob.
 Burmy evolves into [Wormadam][1]:
 -  At Level 20.
 -  When female.
+
 Burmy evolves into [Mothim][5]:
 -  At Level 20.
 -  When male.
+
 
 ## Natural Moves List
 | Level | Move | 

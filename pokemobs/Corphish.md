@@ -13,6 +13,7 @@ Corphish is a Water Pokémob.
 Corphish evolves into [Crawdaunt][1]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,20 +53,20 @@ Corphish evolves into [Crawdaunt][1]:
 | --- | --- | --- | --- |
 |[Slowbro][5]|[Slowbro][6]|[Krabby][7]|[Kingler][8]| 
 |[Crawdaunt][1]|[Dwebble][9]|[Crustle][10]|[Binacle][11]| 
-|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]| 
+|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]|[Slowpoke][15]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| lake| 
 
-[List of Pokemobs][15]-------[Home][16]
+[List of Pokemobs][16]-------[Home][17]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crawdaunt
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Corphish.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CorphishS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Krabby
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dwebble
@@ -74,5 +75,6 @@ Corphish evolves into [Crawdaunt][1]:
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[15]: pokemobList
-[16]: Home
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
+[16]: pokemobList
+[17]: Home

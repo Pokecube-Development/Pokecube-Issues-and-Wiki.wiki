@@ -13,6 +13,7 @@ Tympole is a Water Pokémob.
 Tympole evolves into [Palpitoad][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

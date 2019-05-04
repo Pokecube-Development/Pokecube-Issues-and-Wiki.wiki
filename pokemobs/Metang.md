@@ -12,6 +12,7 @@ Number: 375|
 Metang is a Steel/Psychic Pokémob. 
 Metang evolves into [Metagross][1]:
 -  At Level 45.
+
 Metang evolves from [Beldum][2].
 
 ## Natural Moves List
@@ -52,7 +53,7 @@ Metang evolves from [Beldum][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Metagross][1]|[Beldum][2]| 
+|[Beldum][2]|[Metagross][5]|[Metagross][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,11 +63,12 @@ Metang evolves from [Beldum][2].
 | Mesa Plateau F M| Cold Taiga Hills| JungleEdge M| Birch Forest M| 
 | meteor| cave| 
 
-[List of Pokemobs][5]-------[Home][6]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metagross
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beldum
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Metang.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MetangS.png
-[5]: pokemobList
-[6]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metagross%20Mega
+[6]: pokemobList
+[7]: Home

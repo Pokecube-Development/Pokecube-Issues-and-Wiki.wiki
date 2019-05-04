@@ -12,6 +12,7 @@ Number: 583|
 Vanillish is a Ice Pokémob. 
 Vanillish evolves into [Vanilluxe][1]:
 -  At Level 47.
+
 Vanillish evolves from [Vanillite][2].
 
 ## Natural Moves List

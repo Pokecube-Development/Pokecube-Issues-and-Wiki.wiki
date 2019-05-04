@@ -48,20 +48,18 @@ Zebstrika evolves from [Blitzle][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Electabuzz][5]|[Elekid][6]|[Electivire][7]|[Blitzle][2]| 
+|[Electivire][5]|[Blitzle][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][8]-------[Home][9]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roggenrola
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blitzle
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zebstrika.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ZebstrikaS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electivire
-[8]: pokemobList
-[9]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electivire
+[6]: pokemobList
+[7]: Home

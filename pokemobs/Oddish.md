@@ -13,6 +13,7 @@ Oddish is a Grass/Poison Pokémob.
 Oddish evolves into [Gloom][1]:
 -  At Level 21.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,14 +50,13 @@ Oddish evolves into [Gloom][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Gloom][1]|[Vileplume][5]|[Bellossom][6]|[Lotad][7]| 
-|[Lombre][8]|[Ferroseed][9]| 
+|[Gloom][1]|[Vileplume][5]|[Bellossom][6]|[Floette][7]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| 
 
-[List of Pokemobs][10]-------[Home][11]
+[List of Pokemobs][8]-------[Home][9]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golbat
@@ -64,8 +64,6 @@ Oddish evolves into [Gloom][1]:
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/OddishS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vileplume
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellossom
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferroseed
-[10]: pokemobList
-[11]: Home
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[8]: pokemobList
+[9]: Home

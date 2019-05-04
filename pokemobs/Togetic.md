@@ -12,6 +12,7 @@ Number: 176|
 Togetic is a Fairy/Flying Pokémob. 
 Togetic evolves into [Togekiss][5]:
 -  When given a Shiny Stone.
+
 Togetic evolves from [Togepi][2].
 
 ## Natural Moves List
@@ -64,7 +65,7 @@ Togetic evolves from [Togepi][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Blissey][6]|[Togekiss][5]|[Togepi][2]| 
+|[Togepi][2]|[Blissey][6]|[Togekiss][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

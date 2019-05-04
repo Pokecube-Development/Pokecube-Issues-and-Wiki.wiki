@@ -61,8 +61,8 @@ Qwilfish is a Water/Poison Pokémob.
 |[Lanturn][9]|[Remoraid][10]|[Carvanha][11]|[Sharpedo][12]| 
 |[Barboach][13]|[Whiscash][14]|[Feebas][15]|[Huntail][16]| 
 |[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]|[Finneon][20]| 
-|[Lumineon][21]|[Basculin][22]|[Alomomola][23]|[Stunfisk][24]| 
-|[Skrelp][25]|[Dragalge][26]|[Finneon][27]|[Clamperl][28]| 
+|[Finneon][21]|[Lumineon][22]|[Basculin][23]|[Alomomola][24]| 
+|[Stunfisk][25]|[Skrelp][26]|[Dragalge][27]|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -90,13 +90,13 @@ Qwilfish is a Water/Poison Pokémob.
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [29]: pokemobList
 [30]: Home

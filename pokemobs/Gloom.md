@@ -12,8 +12,10 @@ Number: 044|
 Gloom is a Grass/Poison Pokémob. 
 Gloom evolves into [Vileplume][1]:
 -  When given a Leaf Stone.
+
 Gloom evolves into [Bellossom][5]:
 -  When given a Sun Stone.
+
 Gloom evolves from [Oddish][2].
 
 ## Natural Moves List
@@ -55,22 +57,19 @@ Gloom evolves from [Oddish][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Oddish][2]|[Vileplume][1]|[Bellossom][5]|[Lombre][6]| 
-|[Ferroseed][7]|[Lotad][8]| 
+|[Oddish][2]|[Vileplume][1]|[Bellossom][5]|[Floette][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| 
 
-[List of Pokemobs][9]-------[Home][10]
+[List of Pokemobs][7]-------[Home][8]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vileplume
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gloom.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GloomS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellossom
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferroseed
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
-[9]: pokemobList
-[10]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[7]: pokemobList
+[8]: Home

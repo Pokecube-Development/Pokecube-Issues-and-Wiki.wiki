@@ -58,7 +58,7 @@ Incineroar evolves from [Torracat][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Litten][5]|[Torracat][2]| 
+|[Torracat][2]|[Litten][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

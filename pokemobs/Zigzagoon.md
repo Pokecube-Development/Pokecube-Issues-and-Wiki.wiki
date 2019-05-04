@@ -13,6 +13,7 @@ Zigzagoon is a Normal Pokémob.
 Zigzagoon evolves into [Linoone][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,7 +57,7 @@ Zigzagoon evolves into [Linoone][1]:
 |[Linoone][1]|[Zangoose][9]|[Buizel][10]|[Floatzel][11]| 
 |[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]| 
+|[Sentret][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -87,6 +88,6 @@ Zigzagoon evolves into [Linoone][1]:
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
 [21]: pokemobList
 [22]: Home

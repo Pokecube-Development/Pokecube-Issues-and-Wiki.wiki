@@ -13,6 +13,7 @@ Nosepass is a Rock Pokémob.
 Nosepass evolves into [Probopass][5]:
 -  In [industrial].
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -69,12 +70,12 @@ Nosepass evolves into [Probopass][5]:
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Nosepass.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/NosepassS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roggenrola
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Boldore

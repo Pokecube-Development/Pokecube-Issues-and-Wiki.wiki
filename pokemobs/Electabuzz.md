@@ -13,6 +13,7 @@ Electabuzz is a Electric Pokémob.
 Electabuzz evolves into [Electivire][5]:
 -  After being traded.
 -  When given a Electirizer.
+
 Electabuzz evolves from [Elekid][6].
 
 ## Natural Moves List
@@ -56,14 +57,13 @@ Electabuzz evolves from [Elekid][6].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Zapdos][7]|[Elekid][6]|[Electivire][5]|[Zebstrika][8]| 
-|[Blitzle][9]| 
+|[Zapdos][7]|[Elekid][6]|[Electivire][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | industrial| 
 
-[List of Pokemobs][10]-------[Home][11]
+[List of Pokemobs][8]-------[Home][9]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magmar
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
@@ -72,7 +72,5 @@ Electabuzz evolves from [Elekid][6].
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electivire
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zapdos
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blitzle
-[10]: pokemobList
-[11]: Home
+[8]: pokemobList
+[9]: Home

@@ -13,6 +13,7 @@ Pumpkaboo is a Ghost/Grass Pokémob.
 Pumpkaboo evolves into [Gourgeist][1]:
 -  After being traded.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

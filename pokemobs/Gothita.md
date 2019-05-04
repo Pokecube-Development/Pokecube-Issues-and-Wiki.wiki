@@ -13,6 +13,7 @@ Gothita is a Psychic Pokémob.
 Gothita evolves into [Gothorita][1]:
 -  At Level 32.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,13 +57,13 @@ Gothita evolves into [Gothorita][1]:
 |[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
 |[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Ralts][12]| 
 |[Kirlia][13]|[Gardevoir][14]|[Gothorita][1]|[Gothitelle][15]| 
-|[Mime Jr.][16]|[Abra][17]| 
+|[Abra][16]|[Smoochum][17]|[Mime Jr.][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][18]-------[Home][19]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
@@ -79,7 +80,8 @@ Gothita evolves into [Gothorita][1]:
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
-[18]: pokemobList
-[19]: Home
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[19]: pokemobList
+[20]: Home

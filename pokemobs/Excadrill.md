@@ -49,9 +49,9 @@ Excadrill evolves from [Drilbur][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Nidoqueen][5]|[Nidoking][6]|[Diglett][7]|[Diglett][8]| 
-|[Dugtrio][9]|[Dugtrio][10]|[Rhyhorn][11]|[Rhydon][12]| 
-|[Rhyperior][13]|[Drilbur][2]|[Nidorina][14]| 
+|[Nidorina][5]|[Nidoqueen][6]|[Nidoking][7]|[Diglett][8]| 
+|[Diglett][9]|[Dugtrio][10]|[Dugtrio][11]|[Rhydon][12]| 
+|[Rhyperior][13]|[Drilbur][2]|[NidoranF][14]|[Rhyhorn][15]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,21 +60,22 @@ Excadrill evolves from [Drilbur][2].
 | Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
 | Ice Plains| Cold Taiga M| Taiga M| cave| 
 
-[List of Pokemobs][15]-------[Home][16]
+[List of Pokemobs][16]-------[Home][17]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Audino
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Excadrill.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ExcadrillS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
-[15]: pokemobList
-[16]: Home
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[16]: pokemobList
+[17]: Home

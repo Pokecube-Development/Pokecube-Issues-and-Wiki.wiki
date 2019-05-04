@@ -13,6 +13,7 @@ Wynaut is a Psychic Pokémob.
 Wynaut evolves into [Wobbuffet][5]:
 -  At Level 15.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

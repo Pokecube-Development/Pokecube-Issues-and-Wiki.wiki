@@ -13,6 +13,7 @@ Gastly is a Ghost/Poison Pokémob.
 Gastly evolves into [Haunter][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,13 +54,13 @@ Gastly evolves into [Haunter][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Haunter][1]|[Gengar][5]|[Duskull][6]|[Dusclops][7]| 
-|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]| 
+|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]|[Misdreavus][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haunter
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cloyster
@@ -71,5 +72,6 @@ Gastly evolves into [Haunter][1]:
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
-[11]: pokemobList
-[12]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[12]: pokemobList
+[13]: Home

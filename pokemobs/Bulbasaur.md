@@ -13,6 +13,7 @@ Bulbasaur is a Grass/Poison Pokémob.
 Bulbasaur evolves into [Ivysaur][1]:
 -  At Level 16.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -95,8 +96,8 @@ Bulbasaur evolves into [Ivysaur][1]:
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo

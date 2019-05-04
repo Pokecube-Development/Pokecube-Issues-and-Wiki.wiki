@@ -13,6 +13,7 @@ Houndour is a Dark/Fire Pokémob.
 Houndour evolves into [Houndoom][1]:
 -  At Level 24.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

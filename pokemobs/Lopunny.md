@@ -60,7 +60,7 @@ Lopunny evolves from [Buneary][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Pikachu][5]|[Raichu][6]|[Raichu][7]|[Buneary][2]| 
-|[Lopunny][8]|[Bunnelby][9]|[Diggersby][10]| 
+|[Lopunny][8]|[Bunnelby][9]|[Diggersby][10]|[Pichu][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,21 +73,22 @@ Lopunny evolves from [Buneary][2].
 | |
 | --- |
 | Type: Normal/Fighting |
-![][11]![][12]
+![][12]![][13]
 
-[List of Pokemobs][13]-------[Home][14]
+[List of Pokemobs][14]-------[Home][15]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LopunnyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby
-[11]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny%20Mega.png
-[12]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny%20MegaS.png
-[13]: pokemobList
-[14]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[12]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny%20Mega.png
+[13]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny%20MegaS.png
+[14]: pokemobList
+[15]: Home

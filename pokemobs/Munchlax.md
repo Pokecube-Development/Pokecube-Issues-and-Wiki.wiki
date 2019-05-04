@@ -13,6 +13,7 @@ Munchlax is a Normal Pokémob.
 Munchlax evolves into [Snorlax][5]:
 -  When Happy.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

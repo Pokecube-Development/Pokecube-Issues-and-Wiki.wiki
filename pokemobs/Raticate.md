@@ -56,7 +56,7 @@ Raticate evolves from [Rattata][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Rattata][5]|[Rattata][2]|[Raticate][6]|[Pikachu][7]| 
+|[Rattata][2]|[Rattata][5]|[Raticate][6]|[Pikachu][7]| 
 |[Raichu][8]|[Raichu][9]|[Sandshrew][10]|[Sandshrew][11]| 
 |[Sandslash][12]|[Sandslash][13]|[NidoranF][14]|[Nidorina][15]| 
 |[Nidoqueen][16]|[NidoranM][17]|[Nidorino][18]|[Nidoking][19]| 
@@ -91,12 +91,12 @@ Raticate evolves from [Rattata][2].
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen

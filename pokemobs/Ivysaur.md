@@ -12,6 +12,7 @@ Number: 002|
 Ivysaur is a Grass/Poison Pokémob. 
 Ivysaur evolves into [Venusaur][1]:
 -  At Level 32.
+
 Ivysaur evolves from [Bulbasaur][2].
 
 ## Natural Moves List

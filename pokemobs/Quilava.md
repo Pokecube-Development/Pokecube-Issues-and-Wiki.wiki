@@ -12,6 +12,7 @@ Number: 156|
 Quilava is a Fire Pokémob. 
 Quilava evolves into [Typhlosion][1]:
 -  At Level 36.
+
 Quilava evolves from [Cyndaquil][2].
 
 ## Natural Moves List
@@ -52,11 +53,11 @@ Quilava evolves from [Cyndaquil][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Typhlosion][1]|[Furret][5]|[Sneasel][6]|[Zigzagoon][7]| 
-|[Linoone][8]|[Zangoose][9]|[Buizel][10]|[Floatzel][11]| 
-|[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
-|[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Sentret][20]|[Cyndaquil][2]| 
+|[Cyndaquil][2]|[Typhlosion][1]|[Furret][5]|[Sneasel][6]| 
+|[Zigzagoon][7]|[Linoone][8]|[Zangoose][9]|[Buizel][10]| 
+|[Floatzel][11]|[Stunky][12]|[Skuntank][13]|[Weavile][14]| 
+|[Oshawott][15]|[Dewott][16]|[Samurott][17]|[Patrat][18]| 
+|[Watchog][19]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,7 +68,7 @@ Quilava evolves from [Cyndaquil][2].
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][21]-------[Home][22]
+[List of Pokemobs][20]-------[Home][21]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Typhlosion
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
@@ -88,6 +89,5 @@ Quilava evolves from [Cyndaquil][2].
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[21]: pokemobList
-[22]: Home
+[20]: pokemobList
+[21]: Home

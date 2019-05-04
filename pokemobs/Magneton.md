@@ -12,6 +12,7 @@ Number: 082|
 Magneton is a Electric/Steel Pokémob. 
 Magneton evolves into [Magnezone][5]:
 -  In [cave].
+
 Magneton evolves from [Magnemite][2].
 
 ## Natural Moves List

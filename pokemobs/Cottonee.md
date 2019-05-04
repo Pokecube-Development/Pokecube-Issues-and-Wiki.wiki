@@ -13,6 +13,7 @@ Cottonee is a Grass/Fairy Pokémob.
 Cottonee evolves into [Whimsicott][1]:
 -  When given a Sun Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

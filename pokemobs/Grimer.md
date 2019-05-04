@@ -13,6 +13,7 @@ Grimer is a Poison Pokémob.
 Grimer evolves into [Muk][1]:
 -  At Level 38.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,9 +56,10 @@ Grimer evolves into [Muk][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Muk][5]|[Muk][1]|[Gulpin][6]|[Swalot][7]| 
-|[Castform][8]|[Trubbish][9]|[Garbodor][10]|[Solosis][11]| 
-|[Duosion][12]|[Reuniclus][13]|[Goomy][14]|[Sliggoo][15]| 
+|[Grimer][5]|[Muk][6]|[Muk][1]|[Gulpin][7]| 
+|[Swalot][8]|[Castform][9]|[Trubbish][10]|[Garbodor][11]| 
+|[Solosis][12]|[Duosion][13]|[Reuniclus][14]|[Goomy][15]| 
+|[Sliggoo][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,26 +69,27 @@ Grimer evolves into [Muk][1]:
 | |
 | --- |
 | Type: Poison/Dark |
-![][16]![][17]
+![][17]![][18]
 
-[List of Pokemobs][18]-------[Home][19]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewgong
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Grimer.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GrimerS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[16]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Grimer%20Alola.png
-[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Grimer%20AlolaS.png
-[18]: pokemobList
-[19]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Grimer%20Alola.png
+[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Grimer%20AlolaS.png
+[19]: pokemobList
+[20]: Home

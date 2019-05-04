@@ -13,6 +13,7 @@ Mime Jr. is a Psychic/Fairy Pokémob.
 Mime Jr. evolves into [Mr. Mime][5]:
 -  And knows Mimic.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,9 +57,9 @@ Mime Jr. evolves into [Mr. Mime][5]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Kadabra][6]|[Alakazam][7]|[Machop][8]|[Machoke][9]| 
-|[Machamp][10]|[Mr. Mime][5]|[Jynx][11]|[Ralts][12]| 
-|[Kirlia][13]|[Gardevoir][14]|[Gothita][15]|[Gothorita][16]| 
-|[Gothitelle][17]|[Abra][18]| 
+|[Machamp][10]|[Mr. Mime][5]|[Jynx][11]|[Smoochum][12]| 
+|[Ralts][13]|[Kirlia][14]|[Gardevoir][15]|[Gothita][16]| 
+|[Gothorita][17]|[Gothitelle][18]| 
 
 [List of Pokemobs][19]-------[Home][20]
 
@@ -73,12 +74,12 @@ Mime Jr. evolves into [Mr. Mime][5]:
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
 [19]: pokemobList
 [20]: Home

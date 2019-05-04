@@ -14,6 +14,7 @@ Gligar evolves into [Gliscor][5]:
 -  When given a Iron Pickaxe.
 -  During Night.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

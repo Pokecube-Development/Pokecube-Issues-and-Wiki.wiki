@@ -12,6 +12,7 @@ Number: 064|
 Kadabra is a Psychic Pokémob. 
 Kadabra evolves into [Alakazam][1]:
 -  After being traded.
+
 Kadabra evolves from [Abra][2].
 
 ## Natural Moves List
@@ -58,10 +59,10 @@ Kadabra evolves from [Abra][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Alakazam][1]|[Machop][5]|[Machoke][6]|[Machamp][7]| 
-|[Mr. Mime][8]|[Jynx][9]|[Ralts][10]|[Kirlia][11]| 
-|[Gardevoir][12]|[Gothita][13]|[Gothorita][14]|[Gothitelle][15]| 
-|[Mime Jr.][16]|[Abra][2]| 
+|[Abra][2]|[Alakazam][1]|[Machop][5]|[Machoke][6]| 
+|[Machamp][7]|[Mr. Mime][8]|[Jynx][9]|[Smoochum][10]| 
+|[Ralts][11]|[Kirlia][12]|[Gardevoir][13]|[Mime Jr.][14]| 
+|[Gothita][15]|[Gothorita][16]|[Gothitelle][17]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,7 +73,7 @@ Kadabra evolves from [Abra][2].
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| cave| 
 
-[List of Pokemobs][17]-------[Home][18]
+[List of Pokemobs][18]-------[Home][19]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
@@ -83,12 +84,13 @@ Kadabra evolves from [Abra][2].
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[17]: pokemobList
-[18]: Home
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
+[18]: pokemobList
+[19]: Home

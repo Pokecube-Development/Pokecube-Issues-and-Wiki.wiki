@@ -13,6 +13,7 @@ Clauncher is a Water Pokémob.
 Clauncher evolves into [Clawitzer][1]:
 -  At Level 37.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

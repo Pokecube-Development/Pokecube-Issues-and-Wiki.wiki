@@ -77,8 +77,8 @@ Azumarill evolves from [Marill][2].
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola

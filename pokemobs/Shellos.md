@@ -13,6 +13,7 @@ Shellos is a Water Pokémob.
 Shellos evolves into [Gastrodon][1]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

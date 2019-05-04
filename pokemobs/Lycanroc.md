@@ -80,8 +80,8 @@ Lycanroc evolves from [Rockruff][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rockruff
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lycanroc.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LycanrocS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lycanroc%20Dusk
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lycanroc%20Midnight
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lycanroc%20Midnight
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lycanroc%20Dusk
 [7]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lycanroc%20Dusk.png
 [8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lycanroc%20DuskS.png
 [9]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lycanroc%20Midnight.png

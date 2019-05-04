@@ -61,17 +61,17 @@ Hitmonchan evolves from [Tyrogue][5].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][6]|[Machoke][7]|[Machamp][8]|[Hitmonlee][2]| 
-|[Tyrogue][5]|[Hitmontop][9]|[Combusken][10]|[Blaziken][11]| 
-|[Breloom][12]|[Makuhita][13]|[Hariyama][14]|[Meditite][15]| 
-|[Medicham][16]|[Timburr][17]|[Gurdurr][18]|[Conkeldurr][19]| 
-|[Throh][20]|[Sawk][21]|[Mienfoo][22]|[Mienshao][23]| 
-|[Hawlucha][24]|[Meditite][25]| 
+|[Tyrogue][5]|[Hitmontop][9]|[Torchic][10]|[Combusken][11]| 
+|[Blaziken][12]|[Breloom][13]|[Makuhita][14]|[Hariyama][15]| 
+|[Meditite][16]|[Medicham][17]|[Timburr][18]|[Gurdurr][19]| 
+|[Conkeldurr][20]|[Throh][21]|[Sawk][22]|[Mienfoo][23]| 
+|[Mienshao][24]|[Hawlucha][25]|[Shroomish][26]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | village| 
 
-[List of Pokemobs][26]-------[Home][27]
+[List of Pokemobs][27]-------[Home][28]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lickitung
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
@@ -82,21 +82,22 @@ Hitmonchan evolves from [Tyrogue][5].
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmontop
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[26]: pokemobList
-[27]: Home
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[27]: pokemobList
+[28]: Home

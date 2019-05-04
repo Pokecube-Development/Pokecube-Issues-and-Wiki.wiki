@@ -13,6 +13,7 @@ Teddiursa is a Normal Pokémob.
 Teddiursa evolves into [Ursaring][1]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

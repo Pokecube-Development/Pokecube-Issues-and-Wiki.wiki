@@ -13,6 +13,7 @@ Horsea is a Water Pokémob.
 Horsea evolves into [Seadra][1]:
 -  At Level 32.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,15 +52,15 @@ Horsea evolves into [Seadra][1]:
 |[Shelgon][16]|[Salamence][17]|[Salamence][18]|[Gible][19]| 
 |[Gabite][20]|[Garchomp][21]|[Axew][22]|[Fraxure][23]| 
 |[Haxorus][24]|[Druddigon][25]|[Deino][26]|[Zweilous][27]| 
-|[Hydreigon][28]|[Skrelp][29]|[Dragalge][30]|[Sliggoo][31]| 
-|[Goodra][32]|[Charmeleon][33]|[Swablu][34]| 
+|[Hydreigon][28]|[Dragalge][29]|[Sliggoo][30]|[Goodra][31]| 
+|[Swablu][32]|[Skrelp][33]|[Magikarp][34]|[Charmeleon][35]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Beach| MushroomIslandShore| Deep Ocean| 
 | Stone Beach| Cold Beach| Ocean| 
 
-[List of Pokemobs][35]-------[Home][36]
+[List of Pokemobs][36]-------[Home][37]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kangaskhan
@@ -72,8 +73,8 @@ Horsea evolves into [Seadra][1]:
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
@@ -89,11 +90,12 @@ Horsea evolves into [Seadra][1]:
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[35]: pokemobList
-[36]: Home
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[36]: pokemobList
+[37]: Home

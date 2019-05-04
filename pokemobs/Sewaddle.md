@@ -13,6 +13,7 @@ Sewaddle is a Bug/Grass Pokémob.
 Sewaddle evolves into [Swadloon][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

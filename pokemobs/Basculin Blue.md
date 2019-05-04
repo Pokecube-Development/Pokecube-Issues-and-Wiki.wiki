@@ -50,8 +50,8 @@ Basculin is a Water Pokémob.
 |[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
 |[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Feebas][16]| 
 |[Huntail][17]|[Gorebyss][18]|[Relicanth][19]|[Luvdisc][20]| 
-|[Finneon][21]|[Finneon][22]|[Lumineon][23]|[Alomomola][24]| 
-|[Stunfisk][25]|[Skrelp][26]|[Dragalge][27]|[Clamperl][28]| 
+|[Finneon][21]|[Lumineon][22]|[Alomomola][23]|[Stunfisk][24]| 
+|[Skrelp][25]|[Dragalge][26]|[Finneon][27]|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -86,13 +86,13 @@ Basculin is a Water Pokémob.
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [29]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Basculin%20Red.png
 [30]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Basculin%20RedS.png

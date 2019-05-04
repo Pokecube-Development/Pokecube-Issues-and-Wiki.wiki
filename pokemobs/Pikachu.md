@@ -13,8 +13,10 @@ Pikachu is a Electric Pokémob.
 Pikachu evolves into [[Raichu][1]][5]:
 -  When given a Thunder Stone.
 -  In [MushroomIslandShore, Beach, Stone Beach, Cold Beach].
+
 Pikachu evolves into [[Raichu][1]][5]:
 -  When given a Thunder Stone.
+
 Pikachu evolves from [Pichu][6].
 
 ## Natural Moves List
@@ -65,7 +67,7 @@ Pikachu evolves from [Pichu][6].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Rattata][7]|[Rattata][8]|[Raticate][9]|[Raticate][10]| 
-|[Raichu][5]|[Raichu][1]|[Sandshrew][11]|[Sandshrew][12]| 
+|[Raichu][1]|[Raichu][5]|[Sandshrew][11]|[Sandshrew][12]| 
 |[Sandslash][13]|[Sandslash][14]|[NidoranF][15]|[Nidorina][16]| 
 |[Nidoqueen][17]|[NidoranM][18]|[Nidorino][19]|[Nidoking][20]| 
 |[Cyndaquil][21]|[Sentret][22]|[Pichu][6]|[Marill][23]| 

@@ -12,6 +12,7 @@ Number: 732|
 Trumbeak is a Normal/Flying Pokémob. 
 Trumbeak evolves into [Toucannon][1]:
 -  At Level 28.
+
 Trumbeak evolves from [Pikipek][2].
 
 ## Natural Moves List

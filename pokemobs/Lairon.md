@@ -12,6 +12,7 @@ Number: 305|
 Lairon is a Steel/Rock Pokémob. 
 Lairon evolves into [Aggron][1]:
 -  At Level 42.
+
 Lairon evolves from [Aron][2].
 
 ## Natural Moves List

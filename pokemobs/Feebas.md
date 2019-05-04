@@ -14,6 +14,7 @@ Feebas evolves into [Milotic][1]:
 -  After being traded.
 -  When given a Prism Scale.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -35,13 +36,13 @@ Feebas evolves into [Milotic][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Goldeen][5]|[Seaking][6]|[Magikarp][7]|[Chinchou][8]| 
-|[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
-|[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Milotic][1]| 
-|[Huntail][16]|[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]| 
-|[Bagon][20]|[Shelgon][21]|[Finneon][22]|[Finneon][23]| 
-|[Lumineon][24]|[Basculin][25]|[Alomomola][26]|[Stunfisk][27]| 
-|[Skrelp][28]|[Dragalge][29]|[Clamperl][30]| 
+|[Seadra][5]|[Goldeen][6]|[Seaking][7]|[Magikarp][8]| 
+|[Chinchou][9]|[Lanturn][10]|[Qwilfish][11]|[Remoraid][12]| 
+|[Carvanha][13]|[Sharpedo][14]|[Barboach][15]|[Whiscash][16]| 
+|[Milotic][1]|[Huntail][17]|[Gorebyss][18]|[Relicanth][19]| 
+|[Luvdisc][20]|[Finneon][21]|[Lumineon][22]|[Basculin][23]| 
+|[Alomomola][24]|[Stunfisk][25]|[Deino][26]|[Skrelp][27]| 
+|[Dragalge][28]|[Finneon][29]|[Clamperl][30]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,31 +54,31 @@ Feebas evolves into [Milotic][1]:
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Armaldo
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Feebas.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/FeebasS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goldeen
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seaking
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chinchou
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goldeen
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seaking
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chinchou
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [31]: pokemobList
 [32]: Home

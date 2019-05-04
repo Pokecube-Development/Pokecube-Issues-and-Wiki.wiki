@@ -49,7 +49,7 @@ Togekiss evolves from [Togetic][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Togetic][5]|[Togepi][6]| 
+|[Togepi][6]|[Togetic][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -72,7 +72,7 @@ Mr. Mime evolves from [Mime Jr.][5].
 |[Kadabra][6]|[Alakazam][7]|[Machop][8]|[Machoke][9]| 
 |[Machamp][10]|[Jynx][11]|[Ralts][12]|[Kirlia][13]| 
 |[Gardevoir][14]|[Gothita][15]|[Gothorita][16]|[Gothitelle][17]| 
-|[Mime Jr.][5]|[Abra][18]| 
+|[Smoochum][18]|[Mime Jr.][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -97,6 +97,6 @@ Mr. Mime evolves from [Mime Jr.][5].
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
 [19]: pokemobList
 [20]: Home

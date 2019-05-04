@@ -53,7 +53,7 @@ Octillery evolves from [Remoraid][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Remoraid][2]|[Inkay][5]|[Malamar][6]| 
+|[Inkay][5]|[Malamar][6]|[Remoraid][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

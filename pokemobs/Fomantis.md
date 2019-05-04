@@ -14,6 +14,7 @@ Fomantis evolves into [Lurantis][1]:
 -  At Level 34.
 -  During the day.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

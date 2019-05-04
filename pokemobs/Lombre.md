@@ -12,6 +12,7 @@ Number: 271|
 Lombre is a Water/Grass Pokémob. 
 Lombre evolves into [Ludicolo][1]:
 -  When given a Water Stone.
+
 Lombre evolves from [Lotad][2].
 
 ## Natural Moves List
@@ -64,13 +65,12 @@ Lombre evolves from [Lotad][2].
 |[Ferroseed][39]|[Ferrothorn][40]|[Chespin][41]|[Quilladin][42]| 
 |[Chesnaught][43]|[Flabebe][44]|[Floette][45]|[Florges][46]| 
 |[Phantump][47]|[Trevenant][48]|[Pumpkaboo][49]|[Gourgeist][50]| 
-|[Gloom][51]|[Oddish][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| Swampland M| Swampland| lake| 
 
-[List of Pokemobs][53]-------[Home][54]
+[List of Pokemobs][51]-------[Home][52]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
@@ -122,7 +122,5 @@ Lombre evolves from [Lotad][2].
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[53]: pokemobList
-[54]: Home
+[51]: pokemobList
+[52]: Home

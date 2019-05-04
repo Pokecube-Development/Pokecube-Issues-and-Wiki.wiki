@@ -73,11 +73,11 @@ Pachirisu is a Electric Pokémob.
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PachirisuS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola

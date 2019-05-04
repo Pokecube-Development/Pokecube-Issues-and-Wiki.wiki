@@ -10,7 +10,7 @@ Number: 457|
 ![][3]![][4]
 ## Description
 Lumineon is a Water Pokémob. 
-Lumineon evolves from [Finneon][2].
+Lumineon evolves from [Finneon][5].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,12 +49,12 @@ Lumineon evolves from [Finneon][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Goldeen][5]|[Seaking][6]|[Magikarp][7]|[Chinchou][8]| 
-|[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
-|[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Feebas][16]| 
-|[Huntail][17]|[Gorebyss][18]|[Relicanth][19]|[Luvdisc][20]| 
-|[Finneon][2]|[Basculin][21]|[Alomomola][22]|[Stunfisk][23]| 
-|[Skrelp][24]|[Dragalge][25]|[Finneon][26]|[Clamperl][27]| 
+|[Goldeen][6]|[Seaking][7]|[Magikarp][8]|[Chinchou][9]| 
+|[Lanturn][10]|[Qwilfish][11]|[Remoraid][12]|[Carvanha][13]| 
+|[Sharpedo][14]|[Barboach][15]|[Whiscash][16]|[Feebas][17]| 
+|[Huntail][18]|[Gorebyss][19]|[Relicanth][20]|[Luvdisc][21]| 
+|[Finneon][2]|[Basculin][22]|[Alomomola][23]|[Stunfisk][24]| 
+|[Skrelp][25]|[Dragalge][26]|[Finneon][5]|[Clamperl][27]| 
 ## Alternate Formes
 ## Lumineon
 | |
@@ -68,28 +68,28 @@ Lumineon evolves from [Finneon][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lumineon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LumineonS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goldeen
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seaking
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chinchou
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goldeen
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seaking
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chinchou
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [28]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lumineon%20Female.png
 [29]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lumineon%20FemaleS.png

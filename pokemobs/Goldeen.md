@@ -13,6 +13,7 @@ Goldeen is a Water Pokémob.
 Goldeen evolves into [Seaking][1]:
 -  At Level 33.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,8 +53,8 @@ Goldeen evolves into [Seaking][1]:
 |[Qwilfish][8]|[Remoraid][9]|[Carvanha][10]|[Sharpedo][11]| 
 |[Barboach][12]|[Whiscash][13]|[Feebas][14]|[Huntail][15]| 
 |[Gorebyss][16]|[Relicanth][17]|[Luvdisc][18]|[Finneon][19]| 
-|[Finneon][20]|[Lumineon][21]|[Basculin][22]|[Alomomola][23]| 
-|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]|[Clamperl][27]| 
+|[Lumineon][20]|[Basculin][21]|[Alomomola][22]|[Stunfisk][23]| 
+|[Skrelp][24]|[Dragalge][25]|[Finneon][26]|[Clamperl][27]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -82,13 +83,13 @@ Goldeen evolves into [Seaking][1]:
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [28]: pokemobList
 [29]: Home

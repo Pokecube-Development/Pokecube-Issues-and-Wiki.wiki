@@ -13,6 +13,7 @@ Cubchoo is a Ice Pokémob.
 Cubchoo evolves into [Beartic][1]:
 -  At Level 37.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

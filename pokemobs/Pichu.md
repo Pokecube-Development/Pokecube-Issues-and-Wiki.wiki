@@ -13,6 +13,7 @@ Pichu is a Electric Pokémob.
 Pichu evolves into [Pikachu][5]:
 -  When Happy.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,26 +50,27 @@ Pichu evolves into [Pikachu][5]:
 |[Nidoking][21]|[Cyndaquil][22]|[Sentret][23]|[Marill][24]| 
 |[Azumarill][25]|[Whismur][26]|[Loudred][27]|[Exploud][28]| 
 |[Azurill][29]|[Plusle][30]|[Minun][31]|[Bidoof][32]| 
-|[Bibarel][33]|[Pachirisu][34]|[Minccino][35]|[Cinccino][36]| 
-|[Emolga][37]|[Dedenne][38]| 
+|[Bibarel][33]|[Pachirisu][34]|[Buneary][35]|[Lopunny][36]| 
+|[Lopunny][37]|[Minccino][38]|[Cinccino][39]|[Emolga][40]| 
+|[Bunnelby][41]|[Diggersby][42]|[Dedenne][43]| 
 
-[List of Pokemobs][39]-------[Home][40]
+[List of Pokemobs][44]-------[Home][45]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lanturn
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pichu.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PichuS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
@@ -88,9 +90,14 @@ Pichu evolves into [Pikachu][5]:
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bidoof
 [33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
 [34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
-[39]: pokemobList
-[40]: Home
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
+[44]: pokemobList
+[45]: Home

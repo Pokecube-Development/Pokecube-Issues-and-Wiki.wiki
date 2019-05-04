@@ -14,6 +14,7 @@ Salandit evolves into [Salazzle][1]:
 -  At Level 33.
 -  When female.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

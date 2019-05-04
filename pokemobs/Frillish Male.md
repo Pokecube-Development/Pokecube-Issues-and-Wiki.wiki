@@ -13,6 +13,7 @@ Frillish is a Water/Ghost Pokémob.
 Frillish evolves into [Jellicent][1]:
 -  At Level 40.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

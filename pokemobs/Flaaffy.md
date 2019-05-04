@@ -12,6 +12,7 @@ Number: 180|
 Flaaffy is a Electric Pokémob. 
 Flaaffy evolves into [Ampharos][1]:
 -  At Level 30.
+
 Flaaffy evolves from [Mareep][2].
 
 ## Natural Moves List

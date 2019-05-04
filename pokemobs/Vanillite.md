@@ -13,6 +13,7 @@ Vanillite is a Ice Pokémob.
 Vanillite evolves into [Vanillish][1]:
 -  At Level 35.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

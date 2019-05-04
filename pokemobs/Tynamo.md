@@ -13,6 +13,7 @@ Tynamo is a Electric Pokémob.
 Tynamo evolves into [Eelektrik][1]:
 -  At Level 39.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

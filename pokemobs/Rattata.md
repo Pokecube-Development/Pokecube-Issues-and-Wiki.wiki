@@ -13,6 +13,7 @@ Rattata is a Normal Pokémob.
 Rattata evolves into [Raticate][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -89,8 +90,8 @@ Rattata evolves into [Raticate][1]:
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF

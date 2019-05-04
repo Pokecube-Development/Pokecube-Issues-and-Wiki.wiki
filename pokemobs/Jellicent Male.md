@@ -10,7 +10,7 @@ Number: 593|
 ![][3]![][4]
 ## Description
 Jellicent is a Water/Ghost Pokémob. 
-Jellicent evolves from [Frillish][5].
+Jellicent evolves from [Frillish][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,7 +51,7 @@ Jellicent evolves from [Frillish][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tentacool][6]|[Tentacruel][7]|[Frillish][2]|[Frillish][5]| 
+|[Tentacool][5]|[Tentacruel][6]|[Frillish][2]|[Frillish][7]| 
 ## Alternate Formes
 ## Jellicent
 | |
@@ -65,9 +65,9 @@ Jellicent evolves from [Frillish][5].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Male
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Jellicent%20Male.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Jellicent%20MaleS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Female
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tentacool
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tentacruel
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tentacool
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tentacruel
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Female
 [8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Jellicent%20Female.png
 [9]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Jellicent%20FemaleS.png
 [10]: pokemobList

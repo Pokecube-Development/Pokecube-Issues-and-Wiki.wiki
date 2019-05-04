@@ -74,10 +74,10 @@ Plusle is a Electric Pokémob.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Manectric
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Plusle.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PlusleS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu

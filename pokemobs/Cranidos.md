@@ -13,6 +13,7 @@ Cranidos is a Rock Pokémob.
 Cranidos evolves into [Rampardos][1]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

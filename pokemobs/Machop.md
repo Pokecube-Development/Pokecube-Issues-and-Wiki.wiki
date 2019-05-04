@@ -13,6 +13,7 @@ Machop is a Fighting Pokémob.
 Machop evolves into [Machoke][1]:
 -  At Level 28.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,7 +64,8 @@ Machop evolves into [Machoke][1]:
 |[Medicham][19]|[Timburr][20]|[Gurdurr][21]|[Conkeldurr][22]| 
 |[Throh][23]|[Sawk][24]|[Gothita][25]|[Gothorita][26]| 
 |[Gothitelle][27]|[Mienfoo][28]|[Mienshao][29]|[Hawlucha][30]| 
-|[Combusken][31]|[Mime Jr.][32]|[Meditite][33]|[Abra][34]| 
+|[Smoochum][31]|[Mime Jr.][32]|[Tyrogue][33]|[Combusken][34]| 
+|[Torchic][35]|[Shroomish][36]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,7 +74,7 @@ Machop evolves into [Machoke][1]:
 | Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
 | Cold Taiga M| Taiga M| cave| 
 
-[List of Pokemobs][35]-------[Home][36]
+[List of Pokemobs][37]-------[Home][38]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
@@ -104,9 +106,11 @@ Machop evolves into [Machoke][1]:
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
-[35]: pokemobList
-[36]: Home
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[37]: pokemobList
+[38]: Home

@@ -13,6 +13,7 @@ Phanpy is a Ground Pokémob.
 Phanpy evolves into [Donphan][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -45,18 +46,17 @@ Phanpy evolves into [Donphan][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Donphan][1]|[Tyranitar][5]| 
+|[Donphan][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][6]-------[Home][7]
+[List of Pokemobs][5]-------[Home][6]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Donphan
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Phanpy.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PhanpyS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyranitar
-[6]: pokemobList
-[7]: Home
+[5]: pokemobList
+[6]: Home

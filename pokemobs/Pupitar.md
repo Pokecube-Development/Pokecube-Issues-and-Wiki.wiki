@@ -12,6 +12,7 @@ Number: 247|
 Pupitar is a Rock/Ground Pokémob. 
 Pupitar evolves into [Tyranitar][1]:
 -  At Level 55.
+
 Pupitar evolves from [Larvitar][2].
 
 ## Natural Moves List
@@ -51,7 +52,7 @@ Pupitar evolves from [Larvitar][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tyranitar][1]|[Larvitar][2]| 
+|[Donphan][5]|[Larvitar][2]|[Tyranitar][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,11 +61,12 @@ Pupitar evolves from [Larvitar][2].
 | Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
 | Cold Taiga M| Taiga M| cave| 
 
-[List of Pokemobs][5]-------[Home][6]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyranitar
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvitar
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pupitar.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PupitarS.png
-[5]: pokemobList
-[6]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Donphan
+[6]: pokemobList
+[7]: Home

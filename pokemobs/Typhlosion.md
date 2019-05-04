@@ -60,11 +60,11 @@ Typhlosion evolves from [Quilava][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Quilava][2]|[Furret][5]|[Sneasel][6]|[Zigzagoon][7]| 
-|[Linoone][8]|[Zangoose][9]|[Buizel][10]|[Floatzel][11]| 
-|[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
-|[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]| 
+|[Cyndaquil][5]|[Quilava][2]|[Furret][6]|[Sneasel][7]| 
+|[Zigzagoon][8]|[Linoone][9]|[Zangoose][10]|[Buizel][11]| 
+|[Floatzel][12]|[Stunky][13]|[Skuntank][14]|[Weavile][15]| 
+|[Oshawott][16]|[Dewott][17]|[Samurott][18]|[Patrat][19]| 
+|[Watchog][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,21 +81,21 @@ Typhlosion evolves from [Quilava][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilava
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Typhlosion.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/TyphlosionS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [21]: pokemobList
 [22]: Home

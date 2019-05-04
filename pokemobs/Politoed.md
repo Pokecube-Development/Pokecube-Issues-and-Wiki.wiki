@@ -46,9 +46,9 @@ Politoed evolves from [Poliwhirl][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Bulbasaur][6]|[Ivysaur][7]|[Venusaur][8]|[Poliwhirl][5]| 
-|[Poliwrath][9]|[Croagunk][10]|[Toxicroak][11]|[Froakie][12]| 
-|[Frogadier][13]|[Greninja][14]|[Poliwag][15]| 
+|[Bulbasaur][6]|[Ivysaur][7]|[Venusaur][8]|[Poliwag][9]| 
+|[Poliwhirl][5]|[Poliwrath][10]|[Croagunk][11]|[Toxicroak][12]| 
+|[Froakie][13]|[Frogadier][14]|[Greninja][15]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,12 +64,12 @@ Politoed evolves from [Poliwhirl][5].
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bulbasaur
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ivysaur
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venusaur
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwrath
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Croagunk
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Toxicroak
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Froakie
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frogadier
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Greninja
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwag
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwag
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwrath
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Croagunk
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Toxicroak
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Froakie
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frogadier
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Greninja
 [16]: pokemobList
 [17]: Home

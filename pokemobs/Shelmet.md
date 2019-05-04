@@ -13,6 +13,7 @@ Shelmet is a Bug Pokémob.
 Shelmet evolves into [Accelgor][1]:
 -  After being traded.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

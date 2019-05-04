@@ -51,7 +51,7 @@ Lunala evolves from [Cosmoem][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Cosmog][6]|[Cosmoem][5]|[Solgaleo][2]| 
+|[Cosmoem][5]|[Solgaleo][2]|[Cosmog][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

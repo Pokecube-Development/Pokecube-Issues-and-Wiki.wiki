@@ -57,18 +57,18 @@ Hawlucha is a Fighting/Flying Pokémob.
 |[Machoke][13]|[Machamp][14]|[Farfetch'd][15]|[Doduo][16]| 
 |[Dodrio][17]|[Hitmonlee][18]|[Hitmonchan][19]|[Aerodactyl][20]| 
 |[Hoothoot][21]|[Noctowl][22]|[Natu][23]|[Xatu][24]| 
-|[Delibird][25]|[Skarmory][26]|[Torchic][27]|[Combusken][28]| 
-|[Blaziken][29]|[Taillow][30]|[Swellow][31]|[Wingull][32]| 
-|[Pelipper][33]|[Breloom][34]|[Makuhita][35]|[Hariyama][36]| 
-|[Meditite][37]|[Medicham][38]|[Swablu][39]|[Piplup][40]| 
-|[Prinplup][41]|[Empoleon][42]|[Starly][43]|[Staravia][44]| 
-|[Staraptor][45]|[Honchkrow][46]|[Chatot][47]|[Pidove][48]| 
-|[Tranquill][49]|[Unfezant][50]|[Timburr][51]|[Gurdurr][52]| 
-|[Conkeldurr][53]|[Throh][54]|[Sawk][55]|[Sigilyph][56]| 
-|[Archen][57]|[Archeops][58]|[Ducklett][59]|[Swanna][60]| 
-|[Mienfoo][61]|[Mienshao][62]|[Rufflet][63]|[Braviary][64]| 
-|[Vullaby][65]|[Mandibuzz][66]|[Fletchling][67]|[Fletchinder][68]| 
-|[Talonflame][69]|[Murkrow][70]|[Meditite][71]| 
+|[Murkrow][25]|[Delibird][26]|[Skarmory][27]|[Torchic][28]| 
+|[Combusken][29]|[Blaziken][30]|[Taillow][31]|[Swellow][32]| 
+|[Wingull][33]|[Pelipper][34]|[Breloom][35]|[Makuhita][36]| 
+|[Hariyama][37]|[Meditite][38]|[Medicham][39]|[Swablu][40]| 
+|[Piplup][41]|[Prinplup][42]|[Empoleon][43]|[Starly][44]| 
+|[Staravia][45]|[Staraptor][46]|[Honchkrow][47]|[Chatot][48]| 
+|[Pidove][49]|[Tranquill][50]|[Unfezant][51]|[Timburr][52]| 
+|[Gurdurr][53]|[Conkeldurr][54]|[Throh][55]|[Sawk][56]| 
+|[Sigilyph][57]|[Archen][58]|[Archeops][59]|[Ducklett][60]| 
+|[Swanna][61]|[Mienfoo][62]|[Mienshao][63]|[Rufflet][64]| 
+|[Braviary][65]|[Vullaby][66]|[Mandibuzz][67]|[Fletchling][68]| 
+|[Fletchinder][69]|[Talonflame][70]|[Tyrogue][71]|[Shroomish][72]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ Hawlucha is a Fighting/Flying Pokémob.
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][72]-------[Home][73]
+[List of Pokemobs][73]-------[Home][74]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sylveon
@@ -103,52 +103,53 @@ Hawlucha is a Fighting/Flying Pokémob.
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Noctowl
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Natu
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Xatu
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delibird
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skarmory
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Taillow
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swellow
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wingull
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pelipper
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Piplup
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Prinplup
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Empoleon
-[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Starly
-[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staravia
-[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staraptor
-[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Honchkrow
-[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chatot
-[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pidove
-[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tranquill
-[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Unfezant
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sigilyph
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Archen
-[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Archeops
-[59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ducklett
-[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swanna
-[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rufflet
-[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Braviary
-[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vullaby
-[66]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mandibuzz
-[67]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchling
-[68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
-[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
-[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
-[71]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[72]: pokemobList
-[73]: Home
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delibird
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skarmory
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Taillow
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swellow
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wingull
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pelipper
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Piplup
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Prinplup
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Empoleon
+[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Starly
+[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staravia
+[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staraptor
+[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Honchkrow
+[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chatot
+[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pidove
+[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tranquill
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Unfezant
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sigilyph
+[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Archen
+[59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Archeops
+[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ducklett
+[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swanna
+[62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rufflet
+[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Braviary
+[66]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vullaby
+[67]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mandibuzz
+[68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchling
+[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
+[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
+[71]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[72]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[73]: pokemobList
+[74]: Home

@@ -12,6 +12,7 @@ Number: 662|
 Fletchinder is a Fire/Flying Pokémob. 
 Fletchinder evolves into [Talonflame][1]:
 -  At Level 35.
+
 Fletchinder evolves from [Fletchling][2].
 
 ## Natural Moves List

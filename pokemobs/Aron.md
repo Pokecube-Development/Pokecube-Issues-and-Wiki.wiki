@@ -13,6 +13,7 @@ Aron is a Steel/Rock Pokémob.
 Aron evolves into [Lairon][1]:
 -  At Level 32.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

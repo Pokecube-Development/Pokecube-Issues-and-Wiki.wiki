@@ -12,6 +12,7 @@ Number: 525|
 Boldore is a Rock Pokémob. 
 Boldore evolves into [Gigalith][1]:
 -  After being traded.
+
 Boldore evolves from [Roggenrola][2].
 
 ## Natural Moves List
@@ -66,8 +67,8 @@ Boldore evolves from [Roggenrola][2].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BoldoreS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle

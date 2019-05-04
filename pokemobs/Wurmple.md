@@ -13,8 +13,10 @@ Wurmple is a Bug Pokémob.
 Wurmple evolves into [Silcoon][1]:
 -  At Level 7.
 Format error: -  With a chance of %1$s%.
+
 Wurmple evolves into [Cascoon][5]:
 -  At Level 7.
+
 
 ## Natural Moves List
 | Level | Move | 

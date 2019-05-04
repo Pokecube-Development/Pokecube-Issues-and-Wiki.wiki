@@ -57,14 +57,14 @@ Kingdra evolves from [Seadra][5].
 |[Gabite][21]|[Garchomp][22]|[Axew][23]|[Fraxure][24]| 
 |[Haxorus][25]|[Druddigon][26]|[Deino][27]|[Zweilous][28]| 
 |[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]|[Goodra][32]| 
-|[Skrelp][33]|[Charmeleon][34]|[Swablu][35]| 
+|[Swablu][33]|[Skrelp][34]|[Magikarp][35]|[Charmeleon][36]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Beach| MushroomIslandShore| Deep Ocean| 
 | Stone Beach| Cold Beach| Ocean| 
 
-[List of Pokemobs][36]-------[Home][37]
+[List of Pokemobs][37]-------[Home][38]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phanpy
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Houndoom
@@ -98,8 +98,9 @@ Kingdra evolves from [Seadra][5].
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[36]: pokemobList
-[37]: Home
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[37]: pokemobList
+[38]: Home

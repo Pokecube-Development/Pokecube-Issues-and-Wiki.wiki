@@ -13,6 +13,7 @@ Bunnelby is a Normal Pokémob.
 Bunnelby evolves into [Diggersby][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,14 +51,14 @@ Bunnelby evolves into [Diggersby][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Pikachu][5]|[Raichu][6]|[Raichu][7]|[Buneary][8]| 
-|[Lopunny][9]|[Lopunny][10]|[Diggersby][1]| 
+|[Lopunny][9]|[Lopunny][10]|[Diggersby][1]|[Pichu][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 | cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Greninja
@@ -67,7 +68,8 @@ Bunnelby evolves into [Diggersby][1]:
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
-[11]: pokemobList
-[12]: Home
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[12]: pokemobList
+[13]: Home

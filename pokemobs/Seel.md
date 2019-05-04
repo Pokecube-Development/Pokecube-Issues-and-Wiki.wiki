@@ -13,6 +13,7 @@ Seel is a Water Pokémob.
 Seel evolves into [Dewgong][1]:
 -  At Level 34.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

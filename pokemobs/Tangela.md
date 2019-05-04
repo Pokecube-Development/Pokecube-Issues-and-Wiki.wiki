@@ -13,6 +13,7 @@ Tangela is a Grass Pokémob.
 Tangela evolves into [Tangrowth][5]:
 -  And knows Ancient Power.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

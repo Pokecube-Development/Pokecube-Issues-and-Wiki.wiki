@@ -12,6 +12,7 @@ Number: 600|
 Klang is a Steel Pokémob. 
 Klang evolves into [[Klink][2]lang][1]:
 -  At Level 49.
+
 Klang evolves from [Klink][2].
 
 ## Natural Moves List

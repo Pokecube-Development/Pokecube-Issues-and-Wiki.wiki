@@ -12,6 +12,7 @@ Number: 188|
 Skiploom is a Grass/Flying Pokémob. 
 Skiploom evolves into [Jumpluff][1]:
 -  At Level 27.
+
 Skiploom evolves from [Hoppip][2].
 
 ## Natural Moves List

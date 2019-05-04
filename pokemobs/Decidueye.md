@@ -56,7 +56,7 @@ Decidueye evolves from [Dartrix][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Dartrix][2]|[Rowlet][5]| 
+|[Rowlet][5]|[Dartrix][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -12,6 +12,7 @@ Number: 070|
 Weepinbell is a Grass/Poison Pokémob. 
 Weepinbell evolves into [Victreebel][1]:
 -  When given a Leaf Stone.
+
 Weepinbell evolves from [Bellsprout][2].
 
 ## Natural Moves List
@@ -88,8 +89,8 @@ Weepinbell evolves from [Bellsprout][2].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo

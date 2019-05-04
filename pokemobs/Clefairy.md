@@ -12,6 +12,7 @@ Number: 035|
 Clefairy is a Fairy Pokémob. 
 Clefairy evolves into [Clefable][1]:
 -  When given a Moon Stone.
+
 Clefairy evolves from [Cleffa][5].
 
 ## Natural Moves List

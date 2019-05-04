@@ -12,6 +12,7 @@ Number: 499|
 Pignite is a Fire/Fighting Pokémob. 
 Pignite evolves into [Emboar][1]:
 -  At Level 36.
+
 Pignite evolves from [Tepig][2].
 
 ## Natural Moves List

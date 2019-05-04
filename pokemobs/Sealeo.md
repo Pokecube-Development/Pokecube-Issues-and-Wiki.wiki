@@ -12,6 +12,7 @@ Number: 364|
 Sealeo is a Ice/Water Pokémob. 
 Sealeo evolves into [Walrein][1]:
 -  At Level 44.
+
 Sealeo evolves from [Spheal][2].
 
 ## Natural Moves List

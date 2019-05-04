@@ -60,7 +60,7 @@ Gengar evolves from [Haunter][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Gastly][5]|[Haunter][2]|[Duskull][6]|[Dusclops][7]| 
-|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]| 
+|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]|[Misdreavus][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,9 +70,9 @@ Gengar evolves from [Haunter][2].
 | |
 | --- |
 | Type: Ghost/Poison |
-![][11]![][12]
+![][12]![][13]
 
-[List of Pokemobs][13]-------[Home][14]
+[List of Pokemobs][14]-------[Home][15]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Onix
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haunter
@@ -84,7 +84,8 @@ Gengar evolves from [Haunter][2].
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
-[11]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gengar%20Mega.png
-[12]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gengar%20MegaS.png
-[13]: pokemobList
-[14]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[12]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gengar%20Mega.png
+[13]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gengar%20MegaS.png
+[14]: pokemobList
+[15]: Home

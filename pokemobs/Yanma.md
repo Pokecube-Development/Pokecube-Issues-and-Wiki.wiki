@@ -13,6 +13,7 @@ Yanma is a Bug/Flying Pokémob.
 Yanma evolves into [Yanmega][5]:
 -  And knows Ancient Power.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

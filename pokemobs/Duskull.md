@@ -13,6 +13,7 @@ Duskull is a Ghost Pokémob.
 Duskull evolves into [Dusclops][1]:
 -  At Level 37.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,13 +53,13 @@ Duskull evolves into [Dusclops][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Gastly][5]|[Haunter][6]|[Gengar][7]|[Dusclops][1]| 
-|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]| 
+|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]|[Misdreavus][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Banette
@@ -70,5 +71,6 @@ Duskull evolves into [Dusclops][1]:
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
-[11]: pokemobList
-[12]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[12]: pokemobList
+[13]: Home

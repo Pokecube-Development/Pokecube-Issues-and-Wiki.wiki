@@ -13,6 +13,7 @@ Magby is a Fire Pokémob.
 Magby evolves into [Magmar][5]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

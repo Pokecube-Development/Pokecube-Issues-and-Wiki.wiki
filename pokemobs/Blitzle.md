@@ -13,6 +13,7 @@ Blitzle is a Electric Pokémob.
 Blitzle evolves into [Zebstrika][1]:
 -  At Level 27.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -42,19 +43,17 @@ Blitzle evolves into [Zebstrika][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Electabuzz][5]|[Elekid][6]|[Zebstrika][1]| 
+|[Zebstrika][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][7]-------[Home][8]
+[List of Pokemobs][5]-------[Home][6]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Unfezant
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blitzle.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BlitzleS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
-[7]: pokemobList
-[8]: Home
+[5]: pokemobList
+[6]: Home

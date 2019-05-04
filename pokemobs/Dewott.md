@@ -12,6 +12,7 @@ Number: 502|
 Dewott is a Water Pokémob. 
 Dewott evolves into [Samurott][1]:
 -  At Level 36.
+
 Dewott evolves from [Oshawott][2].
 
 ## Natural Moves List
@@ -51,36 +52,34 @@ Dewott evolves from [Oshawott][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Cyndaquil][5]|[Quilava][6]|[Typhlosion][7]|[Furret][8]| 
-|[Sneasel][9]|[Zigzagoon][10]|[Linoone][11]|[Zangoose][12]| 
-|[Buizel][13]|[Floatzel][14]|[Stunky][15]|[Skuntank][16]| 
-|[Weavile][17]|[Oshawott][2]|[Samurott][1]|[Patrat][18]| 
-|[Watchog][19]| 
+|[Quilava][5]|[Typhlosion][6]|[Furret][7]|[Sneasel][8]| 
+|[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
+|[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
+|[Oshawott][2]|[Samurott][1]|[Patrat][17]|[Watchog][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][20]-------[Home][21]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Dewott.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/DewottS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilava
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Typhlosion
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: pokemobList
-[21]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilava
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Typhlosion
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
+[19]: pokemobList
+[20]: Home

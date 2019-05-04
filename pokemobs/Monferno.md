@@ -12,6 +12,7 @@ Number: 391|
 Monferno is a Fire/Fighting Pokémob. 
 Monferno evolves into [Infernape][1]:
 -  At Level 36.
+
 Monferno evolves from [Chimchar][2].
 
 ## Natural Moves List

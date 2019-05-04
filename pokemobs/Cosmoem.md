@@ -13,9 +13,11 @@ Cosmoem is a Psychic Pokémob.
 Cosmoem evolves into [Solgaleo][1]:
 -  At Level 53.
 -  During the day.
+
 Cosmoem evolves into [Lunala][5]:
 -  At Level 53.
 -  During Night.
+
 Cosmoem evolves from [Cosmog][2].
 
 ## Natural Moves List
@@ -29,7 +31,7 @@ Cosmoem evolves from [Cosmog][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Cosmog][2]|[Solgaleo][1]|[Lunala][5]| 
+|[Solgaleo][1]|[Lunala][5]|[Cosmog][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

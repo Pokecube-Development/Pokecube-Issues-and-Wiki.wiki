@@ -13,6 +13,7 @@ Spritzee is a Fairy Pokémob.
 Spritzee evolves into [Aromatisse][1]:
 -  After being traded.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

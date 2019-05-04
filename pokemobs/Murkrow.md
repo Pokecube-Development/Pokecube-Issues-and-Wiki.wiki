@@ -13,6 +13,7 @@ Murkrow is a Dark/Flying Pokémob.
 Murkrow evolves into [Honchkrow][5]:
 -  When given a Dusk Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -103,8 +104,8 @@ Murkrow evolves into [Honchkrow][5]:
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swellow
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wingull
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pelipper
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sableye
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sableye%20Mega
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sableye%20Mega
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sableye
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Piplup
 [34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Prinplup

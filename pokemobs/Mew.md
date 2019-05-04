@@ -109,8 +109,8 @@ Mew is a Psychic Pokémob.
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MewS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delcatty

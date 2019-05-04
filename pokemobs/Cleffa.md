@@ -13,6 +13,7 @@ Cleffa is a Fairy Pokémob.
 Cleffa evolves into [Clefairy][5]:
 -  When Happy.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,9 +50,8 @@ Cleffa evolves into [Clefairy][5]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Clefairy][5]|[Clefable][6]|[Staryu][7]|[Floette][8]| 
-|[Flabebe][9]| 
 
-[List of Pokemobs][10]-------[Home][11]
+[List of Pokemobs][9]-------[Home][10]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Igglybuff
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
@@ -61,6 +61,5 @@ Cleffa evolves into [Clefairy][5]:
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefable
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staryu
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
-[10]: pokemobList
-[11]: Home
+[9]: pokemobList
+[10]: Home

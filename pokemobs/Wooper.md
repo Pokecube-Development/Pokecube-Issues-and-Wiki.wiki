@@ -13,6 +13,7 @@ Wooper is a Water/Ground Pokémob.
 Wooper evolves into [Quagsire][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,7 +65,7 @@ Wooper evolves into [Quagsire][1]:
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/WooperS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mudkip
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marshtomp
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert%20Mega
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert
 [9]: pokemobList
 [10]: Home

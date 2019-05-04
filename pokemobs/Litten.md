@@ -13,6 +13,7 @@ Litten is a Fire Pokémob.
 Litten evolves into [Torracat][1]:
 -  At Level 17.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

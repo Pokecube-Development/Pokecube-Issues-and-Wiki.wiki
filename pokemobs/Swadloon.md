@@ -12,6 +12,7 @@ Number: 541|
 Swadloon is a Bug/Grass Pokémob. 
 Swadloon evolves into [Leavanny][1]:
 -  When Happy.
+
 Swadloon evolves from [Sewaddle][2].
 
 ## Natural Moves List

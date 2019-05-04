@@ -13,6 +13,7 @@ Spoink is a Psychic Pokémob.
 Spoink evolves into [Grumpig][1]:
 -  At Level 32.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

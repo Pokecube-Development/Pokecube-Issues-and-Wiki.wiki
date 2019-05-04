@@ -13,6 +13,7 @@ Starly is a Normal/Flying Pokémob.
 Starly evolves into [Staravia][1]:
 -  At Level 14.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

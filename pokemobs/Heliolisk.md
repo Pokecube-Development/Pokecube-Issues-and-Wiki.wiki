@@ -61,12 +61,12 @@ Heliolisk evolves from [Helioptile][2].
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
 [16]: pokemobList
 [17]: Home

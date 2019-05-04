@@ -66,9 +66,9 @@ Gardevoir evolves from [Kirlia][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
-|[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Ralts][12]| 
-|[Kirlia][2]|[Gothita][13]|[Gothorita][14]|[Gothitelle][15]| 
-|[Mime Jr.][16]|[Abra][17]|[Gallade][18]| 
+|[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Smoochum][12]| 
+|[Ralts][13]|[Kirlia][2]|[Mime Jr.][14]|[Gothita][15]| 
+|[Gothorita][16]|[Gothitelle][17]|[Gallade][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -93,12 +93,12 @@ Gardevoir evolves from [Kirlia][2].
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
 [19]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gardevoir%20Mega.png
 [20]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gardevoir%20MegaS.png

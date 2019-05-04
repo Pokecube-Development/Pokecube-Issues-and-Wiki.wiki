@@ -12,6 +12,7 @@ Number: 552|
 Krokorok is a Ground/Dark Pokémob. 
 Krokorok evolves into [Krookodile][1]:
 -  At Level 40.
+
 Krokorok evolves from [Sandile][2].
 
 ## Natural Moves List

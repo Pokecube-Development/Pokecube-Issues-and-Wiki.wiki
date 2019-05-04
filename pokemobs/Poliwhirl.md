@@ -12,9 +12,11 @@ Number: 061|
 Poliwhirl is a Water Pokémob. 
 Poliwhirl evolves into [Poliwrath][1]:
 -  When given a Water Stone.
+
 Poliwhirl evolves into [Politoed][5]:
 -  After being traded.
 -  When given a King's Rock.
+
 Poliwhirl evolves from [Poliwag][2].
 
 ## Natural Moves List

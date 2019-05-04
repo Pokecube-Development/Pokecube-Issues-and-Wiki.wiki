@@ -58,9 +58,10 @@ Muk evolves from [Grimer][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Grimer][2]|[Muk][5]|[Gulpin][6]|[Swalot][7]| 
-|[Castform][8]|[Trubbish][9]|[Garbodor][10]|[Solosis][11]| 
-|[Duosion][12]|[Reuniclus][13]|[Goomy][14]|[Sliggoo][15]| 
+|[Grimer][2]|[Grimer][5]|[Muk][6]|[Gulpin][7]| 
+|[Swalot][8]|[Castform][9]|[Trubbish][10]|[Garbodor][11]| 
+|[Solosis][12]|[Duosion][13]|[Reuniclus][14]|[Goomy][15]| 
+|[Sliggoo][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,26 +71,27 @@ Muk evolves from [Grimer][2].
 | |
 | --- |
 | Type: Poison/Dark |
-![][16]![][17]
+![][17]![][18]
 
-[List of Pokemobs][18]-------[Home][19]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shellder
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Muk.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MukS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[16]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Muk%20Alola.png
-[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Muk%20AlolaS.png
-[18]: pokemobList
-[19]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Muk%20Alola.png
+[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Muk%20AlolaS.png
+[19]: pokemobList
+[20]: Home

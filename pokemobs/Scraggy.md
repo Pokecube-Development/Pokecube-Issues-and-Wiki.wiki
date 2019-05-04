@@ -13,6 +13,7 @@ Scraggy is a Dark/Fighting Pokémob.
 Scraggy evolves into [Scrafty][1]:
 -  At Level 39.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

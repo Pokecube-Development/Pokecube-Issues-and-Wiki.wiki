@@ -13,6 +13,7 @@ Phantump is a Ghost/Grass Pokémob.
 Phantump evolves into [Trevenant][1]:
 -  After being traded.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

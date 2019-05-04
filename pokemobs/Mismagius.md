@@ -48,8 +48,8 @@ Mismagius evolves from [Misdreavus][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Gastly][6]|[Haunter][7]|[Gengar][8]|[Misdreavus][5]| 
-|[Duskull][9]|[Dusclops][10]|[Spiritomb][11]|[Dusknoir][12]| 
+|[Gastly][6]|[Haunter][7]|[Gengar][8]|[Duskull][9]| 
+|[Dusclops][10]|[Spiritomb][11]|[Dusknoir][12]|[Misdreavus][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

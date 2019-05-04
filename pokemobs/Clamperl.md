@@ -13,9 +13,11 @@ Clamperl is a Water Pokémob.
 Clamperl evolves into [Huntail][1]:
 -  After being traded.
 -  When given a Flint.
+
 Clamperl evolves into [Gorebyss][5]:
 -  After being traded.
 -  When given a Feather.
+
 
 ## Natural Moves List
 | Level | Move | 
@@ -74,8 +76,8 @@ Clamperl evolves into [Gorebyss][5]:
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola

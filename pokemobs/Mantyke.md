@@ -13,6 +13,7 @@ Mantyke is a Water/Flying Pokémob.
 Mantyke evolves into [Mantine][5]:
 -  At Level 30.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -58,7 +58,7 @@ Druddigon is a Dragon Pokémob.
 |[Gible][21]|[Gabite][22]|[Garchomp][23]|[Axew][24]| 
 |[Fraxure][25]|[Haxorus][26]|[Deino][27]|[Zweilous][28]| 
 |[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]|[Goodra][32]| 
-|[Skrelp][33]|[Charmeleon][34]|[Swablu][35]| 
+|[Swablu][33]|[Skrelp][34]|[Magikarp][35]|[Charmeleon][36]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Druddigon is a Dragon Pokémob.
 | Cold Taiga Hills| Cold Taiga M| Cold Taiga| Taiga M| 
 | cave| 
 
-[List of Pokemobs][36]-------[Home][37]
+[List of Pokemobs][37]-------[Home][38]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golett
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
@@ -81,8 +81,8 @@ Druddigon is a Dragon Pokémob.
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
@@ -100,8 +100,9 @@ Druddigon is a Dragon Pokémob.
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[36]: pokemobList
-[37]: Home
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[37]: pokemobList
+[38]: Home

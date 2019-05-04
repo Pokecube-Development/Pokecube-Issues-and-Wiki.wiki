@@ -56,7 +56,7 @@ Electivire evolves from [Electabuzz][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Zebstrika][6]|[Electabuzz][5]|[Elekid][7]| 
+|[Electabuzz][5]|[Elekid][6]|[Zebstrika][7]| 
 
 [List of Pokemobs][8]-------[Home][9]
 
@@ -65,7 +65,7 @@ Electivire evolves from [Electabuzz][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Electivire.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ElectivireS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
 [8]: pokemobList
 [9]: Home

@@ -12,6 +12,7 @@ Number: 680|
 Doublade is a Steel/Ghost Pokémob. 
 Doublade evolves into [Aegislash][1]:
 -  When given a Dusk Stone.
+
 Doublade evolves from [Honedge][2].
 
 ## Natural Moves List

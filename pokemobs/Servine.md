@@ -12,6 +12,7 @@ Number: 496|
 Servine is a Grass Pokémob. 
 Servine evolves into [Serperior][1]:
 -  At Level 36.
+
 Servine evolves from [Snivy][2].
 
 ## Natural Moves List

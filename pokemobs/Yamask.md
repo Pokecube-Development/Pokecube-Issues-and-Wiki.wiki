@@ -13,6 +13,7 @@ Yamask is a Ghost Pokémob.
 Yamask evolves into [Cofagrigus][1]:
 -  At Level 34.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

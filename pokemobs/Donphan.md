@@ -50,18 +50,19 @@ Donphan evolves from [Phanpy][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tyranitar][5]|[Phanpy][2]| 
+|[Phanpy][2]|[Tyranitar][5]|[Pupitar][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][6]-------[Home][7]
+[List of Pokemobs][7]-------[Home][8]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Porygon2
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phanpy
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Donphan.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/DonphanS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyranitar
-[6]: pokemobList
-[7]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pupitar
+[7]: pokemobList
+[8]: Home

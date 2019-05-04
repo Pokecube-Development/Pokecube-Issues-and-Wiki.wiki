@@ -14,6 +14,7 @@ Chingling evolves into [Chimecho][5]:
 -  When Happy.
 -  During Night.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

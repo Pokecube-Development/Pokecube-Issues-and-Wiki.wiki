@@ -12,9 +12,11 @@ Number: 361|
 Snorunt is a Ice Pokémob. 
 Snorunt evolves into [Glalie][1]:
 -  At Level 42.
+
 Snorunt evolves into [Froslass][5]:
 -  When female.
 -  When given a Dawn Stone.
+
 
 ## Natural Moves List
 | Level | Move | 

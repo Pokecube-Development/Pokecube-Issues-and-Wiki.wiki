@@ -13,6 +13,7 @@ Finneon is a Water Pokémob.
 Finneon evolves into [Lumineon][1]:
 -  At Level 31.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,10 +50,10 @@ Finneon evolves into [Lumineon][1]:
 |[Goldeen][5]|[Seaking][6]|[Magikarp][7]|[Chinchou][8]| 
 |[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
 |[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Feebas][16]| 
-|[Clamperl][17]|[Huntail][18]|[Gorebyss][19]|[Relicanth][20]| 
-|[Luvdisc][21]|[Finneon][22]|[Finneon][23]|[Lumineon][1]| 
-|[Basculin][24]|[Alomomola][25]|[Stunfisk][26]|[Skrelp][27]| 
-|[Dragalge][28]| 
+|[Huntail][17]|[Gorebyss][18]|[Relicanth][19]|[Luvdisc][20]| 
+|[Finneon][21]|[Finneon][22]|[Lumineon][1]|[Basculin][23]| 
+|[Alomomola][24]|[Stunfisk][25]|[Skrelp][26]|[Dragalge][27]| 
+|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -82,18 +83,18 @@ Finneon evolves into [Lumineon][1]:
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
 [29]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Finneon%20Female.png
 [30]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Finneon%20FemaleS.png
 [31]: pokemobList

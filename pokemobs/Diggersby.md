@@ -58,14 +58,14 @@ Diggersby evolves from [Bunnelby][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Pikachu][5]|[Raichu][6]|[Raichu][7]|[Buneary][8]| 
-|[Lopunny][9]|[Lopunny][10]|[Bunnelby][2]| 
+|[Lopunny][9]|[Lopunny][10]|[Bunnelby][2]|[Pichu][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 | cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchling
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
@@ -75,7 +75,8 @@ Diggersby evolves from [Bunnelby][2].
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
-[11]: pokemobList
-[12]: Home
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[12]: pokemobList
+[13]: Home

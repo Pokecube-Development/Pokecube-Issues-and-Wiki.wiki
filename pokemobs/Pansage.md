@@ -13,6 +13,7 @@ Pansage is a Grass Pokémob.
 Pansage evolves into [Simisage][1]:
 -  When given a Leaf Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

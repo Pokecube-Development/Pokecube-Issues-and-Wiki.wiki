@@ -13,6 +13,7 @@ Omanyte is a Rock/Water Pokémob.
 Omanyte evolves into [Omastar][1]:
 -  At Level 40.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

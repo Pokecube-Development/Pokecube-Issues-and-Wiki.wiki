@@ -13,6 +13,7 @@ Charmander is a Fire Pokémob.
 Charmander evolves into [Charmeleon][1]:
 -  At Level 16.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -73,12 +74,12 @@ Charmander evolves into [Charmeleon][1]:
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CharmanderS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk

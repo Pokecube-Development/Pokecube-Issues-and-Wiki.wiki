@@ -12,6 +12,7 @@ Number: 520|
 Tranquill is a Normal/Flying Pokémob. 
 Tranquill evolves into [Unfezant][1]:
 -  At Level 32.
+
 Tranquill evolves from [Pidove][2].
 
 ## Natural Moves List

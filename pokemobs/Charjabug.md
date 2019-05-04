@@ -12,6 +12,7 @@ Number: 737|
 Charjabug is a Bug/Electric Pokémob. 
 Charjabug evolves into [Vikavolt][1]:
 -  In [industrial].
+
 Charjabug evolves from [Grubbin][2].
 
 ## Natural Moves List

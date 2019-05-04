@@ -13,6 +13,7 @@ Stufful is a Normal/Fighting Pokémob.
 Stufful evolves into [Bewear][1]:
 -  At Level 27.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -60,12 +60,13 @@ Swalot evolves from [Gulpin][2].
 |[Grimer][5]|[Muk][6]|[Muk][7]|[Gulpin][2]| 
 |[Castform][8]|[Trubbish][9]|[Garbodor][10]|[Solosis][11]| 
 |[Duosion][12]|[Reuniclus][13]|[Goomy][14]|[Sliggoo][15]| 
+|[Grimer][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| cave| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][17]-------[Home][18]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
@@ -82,5 +83,6 @@ Swalot evolves from [Gulpin][2].
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[16]: pokemobList
-[17]: Home
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[17]: pokemobList
+[18]: Home

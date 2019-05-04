@@ -12,9 +12,11 @@ Number: 281|
 Kirlia is a Psychic/Fairy Pokémob. 
 Kirlia evolves into [Gardevoir][1]:
 -  At Level 30.
+
 Kirlia evolves into [Gallade][5]:
 -  When male.
 -  When given a Dawn Stone.
+
 Kirlia evolves from [Ralts][2].
 
 ## Natural Moves List
@@ -63,10 +65,10 @@ Kirlia evolves from [Ralts][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Abra][6]|[Kadabra][7]|[Alakazam][8]|[Machop][9]| 
-|[Machoke][10]|[Machamp][11]|[Mr. Mime][12]|[Jynx][13]| 
-|[Ralts][2]|[Gardevoir][1]|[Mime Jr.][14]|[Gallade][15]| 
-|[Gallade][5]|[Gothita][16]|[Gothorita][17]|[Gothitelle][18]| 
+|[Kadabra][6]|[Alakazam][7]|[Machop][8]|[Machoke][9]| 
+|[Machamp][10]|[Mr. Mime][11]|[Jynx][12]|[Smoochum][13]| 
+|[Ralts][2]|[Gardevoir][1]|[Mime Jr.][14]|[Gallade][5]| 
+|[Gallade][15]|[Gothita][16]|[Gothorita][17]|[Gothitelle][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,14 +81,14 @@ Kirlia evolves from [Ralts][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Kirlia.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/KirliaS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade%20Mega
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita

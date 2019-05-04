@@ -84,8 +84,8 @@ Crustle evolves from [Dwebble][2].
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kakuna
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beedrill
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venomoth
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Krabby
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scyther

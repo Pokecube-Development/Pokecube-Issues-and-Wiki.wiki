@@ -13,6 +13,7 @@ Beldum is a Steel/Psychic Pokémob.
 Beldum evolves into [Metang][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -13,6 +13,7 @@ Stunky is a Poison/Dark Pokémob.
 Stunky evolves into [Skuntank][1]:
 -  At Level 34.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,7 +56,7 @@ Stunky evolves into [Skuntank][1]:
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Skuntank][1]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]| 
+|[Sentret][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -83,6 +84,6 @@ Stunky evolves into [Skuntank][1]:
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
 [21]: pokemobList
 [22]: Home

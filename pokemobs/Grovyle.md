@@ -12,6 +12,7 @@ Number: 253|
 Grovyle is a Grass Pokémob. 
 Grovyle evolves into [Sceptile][1]:
 -  At Level 36.
+
 Grovyle evolves from [Treecko][2].
 
 ## Natural Moves List
@@ -61,7 +62,7 @@ Grovyle evolves from [Treecko][2].
 |[Weepinbell][13]|[Victreebel][14]|[Slowpoke][15]|[Slowbro][16]| 
 |[Slowbro][17]|[Exeggcute][18]|[Exeggutor][19]|[Tangela][20]| 
 |[Bellossom][21]|[Sunkern][22]|[Sunflora][23]|[Pineco][24]| 
-|[Forretress][25]|[Treecko][2]|[Sceptile][26]|[Sceptile][1]| 
+|[Forretress][25]|[Treecko][2]|[Sceptile][1]|[Sceptile][26]| 
 |[Lotad][27]|[Lombre][28]|[Ludicolo][29]|[Seedot][30]| 
 |[Nuzleaf][31]|[Shiftry][32]|[Roselia][33]|[Kecleon][34]| 
 |[Tropius][35]|[Budew][36]|[Roserade][37]|[Cherubi][38]| 

@@ -13,6 +13,7 @@ Growlithe is a Fire Pokémob.
 Growlithe evolves into [Arcanine][1]:
 -  When given a Fire Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

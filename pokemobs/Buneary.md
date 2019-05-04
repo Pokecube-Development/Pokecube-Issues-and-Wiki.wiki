@@ -13,6 +13,7 @@ Buneary is a Normal Pokémob.
 Buneary evolves into [Lopunny][1]:
 -  When Happy.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,8 +54,8 @@ Buneary evolves into [Lopunny][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Pikachu][5]|[Raichu][6]|[Raichu][7]|[Lopunny][8]| 
-|[Lopunny][1]|[Bunnelby][9]|[Diggersby][10]| 
+|[Pikachu][5]|[Raichu][6]|[Raichu][7]|[Pichu][8]| 
+|[Lopunny][9]|[Lopunny][1]|[Bunnelby][10]|[Diggersby][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,7 +64,7 @@ Buneary evolves into [Lopunny][1]:
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drifblim
@@ -72,8 +73,9 @@ Buneary evolves into [Lopunny][1]:
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby
-[11]: pokemobList
-[12]: Home
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby
+[12]: pokemobList
+[13]: Home

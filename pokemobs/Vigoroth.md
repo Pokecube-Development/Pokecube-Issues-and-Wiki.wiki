@@ -12,6 +12,7 @@ Number: 288|
 Vigoroth is a Normal Pokémob. 
 Vigoroth evolves into [Slaking][1]:
 -  At Level 36.
+
 Vigoroth evolves from [Slakoth][2].
 
 ## Natural Moves List

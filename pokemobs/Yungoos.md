@@ -14,6 +14,7 @@ Yungoos evolves into [Gumshoos][1]:
 -  At Level 20.
 -  During the day.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

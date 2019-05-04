@@ -13,6 +13,7 @@ Timburr is a Fighting Pokémob.
 Timburr evolves into [Gurdurr][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +54,8 @@ Timburr evolves into [Gurdurr][1]:
 |[Hitmonchan][9]|[Blaziken][10]|[Breloom][11]|[Makuhita][12]| 
 |[Hariyama][13]|[Meditite][14]|[Medicham][15]|[Gurdurr][1]| 
 |[Conkeldurr][16]|[Throh][17]|[Sawk][18]|[Mienfoo][19]| 
-|[Mienshao][20]|[Hawlucha][21]|[Combusken][22]|[Meditite][23]| 
+|[Mienshao][20]|[Hawlucha][21]|[Tyrogue][22]|[Combusken][23]| 
+|[Torchic][24]|[Shroomish][25]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,7 +64,7 @@ Timburr evolves into [Gurdurr][1]:
 | Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
 | Cold Taiga M| Taiga M| cave| 
 
-[List of Pokemobs][24]-------[Home][25]
+[List of Pokemobs][26]-------[Home][27]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Audino
@@ -85,7 +87,9 @@ Timburr evolves into [Gurdurr][1]:
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[24]: pokemobList
-[25]: Home
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[26]: pokemobList
+[27]: Home

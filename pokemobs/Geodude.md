@@ -13,6 +13,7 @@ Geodude is a Rock/Ground Pokémob.
 Geodude evolves into [Graveler][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,7 +56,7 @@ Geodude evolves into [Graveler][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Geodude][5]|[Graveler][1]|[Graveler][6]|[Golem][7]| 
+|[Geodude][5]|[Graveler][6]|[Graveler][1]|[Golem][7]| 
 |[Golem][8]|[Shuckle][9]|[Nosepass][10]|[Probopass][11]| 
 |[Roggenrola][12]|[Boldore][13]|[Gigalith][14]| 
 ## Biomes Found in
@@ -80,8 +81,8 @@ Geodude evolves into [Graveler][1]:
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GeodudeS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass

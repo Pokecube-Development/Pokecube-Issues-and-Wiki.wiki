@@ -13,6 +13,7 @@ Vullaby is a Dark/Flying Pokémob.
 Vullaby evolves into [Mandibuzz][1]:
 -  At Level 54.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

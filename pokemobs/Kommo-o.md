@@ -59,7 +59,7 @@ Kommo-o evolves from [Hakamo-o][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Jangmo-o][5]|[Hakamo-o][2]| 
+|[Hakamo-o][2]|[Jangmo-o][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

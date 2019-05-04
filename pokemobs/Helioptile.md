@@ -13,6 +13,7 @@ Helioptile is a Electric/Normal Pokémob.
 Helioptile evolves into [Heliolisk][1]:
 -  When given a Sun Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,8 +65,8 @@ Helioptile evolves into [Heliolisk][1]:
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega

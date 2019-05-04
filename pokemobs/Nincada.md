@@ -13,6 +13,7 @@ Nincada is a Bug/Ground Pokémob.
 Nincada evolves into [Ninjask][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

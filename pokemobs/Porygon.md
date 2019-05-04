@@ -14,6 +14,7 @@ Porygon evolves into [Porygon2][5]:
 -  After being traded.
 -  When given a Up grade.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -13,6 +13,7 @@ Ponyta is a Fire Pokémob.
 Ponyta evolves into [Rapidash][1]:
 -  At Level 40.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

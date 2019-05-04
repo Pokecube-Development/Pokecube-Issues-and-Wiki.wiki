@@ -67,7 +67,7 @@ Quagsire evolves from [Wooper][2].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/QuagsireS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mudkip
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marshtomp
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert%20Mega
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swampert%20Mega
 [9]: pokemobList
 [10]: Home

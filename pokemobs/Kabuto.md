@@ -13,6 +13,7 @@ Kabuto is a Rock/Water Pokémob.
 Kabuto evolves into [Kabutops][1]:
 -  At Level 40.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -13,6 +13,7 @@ Vulpix is a Fire Pokémob.
 Vulpix evolves into [Ninetales][1]:
 -  When given a Fire Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

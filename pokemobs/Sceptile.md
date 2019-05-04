@@ -108,8 +108,8 @@ Sceptile evolves from [Grovyle][2].
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggcute
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggutor
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela

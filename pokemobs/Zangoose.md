@@ -59,13 +59,12 @@ Zangoose is a Normal Pokémob.
 |[Zigzagoon][9]|[Linoone][10]|[Buizel][11]|[Floatzel][12]| 
 |[Stunky][13]|[Skuntank][14]|[Weavile][15]|[Oshawott][16]| 
 |[Dewott][17]|[Samurott][18]|[Patrat][19]|[Watchog][20]| 
-|[Cyndaquil][21]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seviper
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
@@ -87,6 +86,5 @@ Zangoose is a Normal Pokémob.
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

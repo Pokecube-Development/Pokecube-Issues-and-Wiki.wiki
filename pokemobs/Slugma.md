@@ -13,6 +13,7 @@ Slugma is a Fire Pokémob.
 Slugma evolves into [Magcargo][1]:
 -  At Level 38.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -13,6 +13,7 @@ Deerling is a Normal/Grass Pokémob.
 Deerling evolves into [Sawsbuck][1]:
 -  At Level 34.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

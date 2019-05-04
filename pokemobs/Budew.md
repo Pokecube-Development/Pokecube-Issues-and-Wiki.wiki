@@ -14,6 +14,7 @@ Budew evolves into [Roselia][5]:
 -  When Happy.
 -  During the day.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

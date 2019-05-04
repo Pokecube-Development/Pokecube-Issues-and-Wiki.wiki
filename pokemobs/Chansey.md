@@ -12,6 +12,7 @@ Number: 113|
 Chansey is a Normal Pokémob. 
 Chansey evolves into [Blissey][5]:
 -  When Happy.
+
 Chansey evolves from [Happiny][6].
 
 ## Natural Moves List
@@ -67,13 +68,13 @@ Chansey evolves from [Happiny][6].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Togepi][7]|[Blissey][5]|[Happiny][6]| 
+|[Blissey][5]|[Happiny][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | meteor| cave| 
 
-[List of Pokemobs][8]-------[Home][9]
+[List of Pokemobs][7]-------[Home][8]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
@@ -81,6 +82,5 @@ Chansey evolves from [Happiny][6].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ChanseyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blissey
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Happiny
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togepi
-[8]: pokemobList
-[9]: Home
+[7]: pokemobList
+[8]: Home

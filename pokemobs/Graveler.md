@@ -12,6 +12,7 @@ Number: 075|
 Graveler is a Rock/Ground Pokémob. 
 Graveler evolves into [Golem][1]:
 -  After being traded.
+
 Graveler evolves from [Geodude][2].
 
 ## Natural Moves List
@@ -58,8 +59,8 @@ Graveler evolves from [Geodude][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Geodude][5]|[Geodude][2]|[Graveler][6]|[Golem][7]| 
-|[Golem][1]|[Shuckle][8]|[Nosepass][9]|[Probopass][10]| 
+|[Geodude][2]|[Geodude][5]|[Graveler][6]|[Golem][1]| 
+|[Golem][7]|[Shuckle][8]|[Nosepass][9]|[Probopass][10]| 
 |[Roggenrola][11]|[Boldore][12]|[Gigalith][13]| 
 ## Biomes Found in
 |  |  |  |  |

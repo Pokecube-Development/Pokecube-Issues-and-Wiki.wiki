@@ -13,6 +13,7 @@ Sandshrew is a Ground Pokémob.
 Sandshrew evolves into [Sandslash][1]:
 -  At Level 22.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -57,8 +58,8 @@ Sandshrew evolves into [Sandslash][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Rattata][5]|[Rattata][6]|[Raticate][7]|[Raticate][8]| 
-|[Pikachu][9]|[Raichu][2]|[Raichu][10]|[Sandshrew][11]| 
-|[Sandslash][12]|[Sandslash][1]|[NidoranF][13]|[Nidorina][14]| 
+|[Pikachu][9]|[Raichu][10]|[Raichu][2]|[Sandshrew][11]| 
+|[Sandslash][1]|[Sandslash][12]|[NidoranF][13]|[Nidorina][14]| 
 |[Nidoqueen][15]|[NidoranM][16]|[Nidorino][17]|[Nidoking][18]| 
 |[Cyndaquil][19]|[Sentret][20]|[Pichu][21]|[Marill][22]| 
 |[Azumarill][23]|[Whismur][24]|[Loudred][25]|[Exploud][26]| 
@@ -82,10 +83,10 @@ Sandshrew evolves into [Sandslash][1]:
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sandshrew.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SandshrewS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola

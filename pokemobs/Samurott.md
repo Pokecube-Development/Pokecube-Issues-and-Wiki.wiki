@@ -57,13 +57,12 @@ Samurott evolves from [Dewott][2].
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Oshawott][17]|[Dewott][2]|[Patrat][1]|[Watchog][18]| 
-|[Cyndaquil][19]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][20]-------[Home][21]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
@@ -83,6 +82,5 @@ Samurott evolves from [Dewott][2].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[20]: pokemobList
-[21]: Home
+[19]: pokemobList
+[20]: Home

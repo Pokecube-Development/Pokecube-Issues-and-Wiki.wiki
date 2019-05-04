@@ -13,6 +13,7 @@ Baltoy is a Ground/Psychic Pokémob.
 Baltoy evolves into [Claydol][1]:
 -  At Level 36.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

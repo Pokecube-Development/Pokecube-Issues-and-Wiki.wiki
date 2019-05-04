@@ -56,30 +56,32 @@ Reuniclus evolves from [Duosion][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Grimer][5]|[Muk][6]|[Muk][7]|[Gulpin][8]| 
-|[Swalot][9]|[Castform][10]|[Trubbish][11]|[Garbodor][12]| 
-|[Solosis][13]|[Duosion][2]|[Goomy][14]|[Sliggoo][15]| 
+|[Grimer][5]|[Grimer][6]|[Muk][7]|[Muk][8]| 
+|[Gulpin][9]|[Swalot][10]|[Castform][11]|[Trubbish][12]| 
+|[Garbodor][13]|[Solosis][14]|[Duosion][2]|[Goomy][15]| 
+|[Sliggoo][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][17]-------[Home][18]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ducklett
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Reuniclus.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ReuniclusS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[16]: pokemobList
-[17]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solosis
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[17]: pokemobList
+[18]: Home

@@ -13,6 +13,7 @@ Dewpider is a Water/Bug Pokémob.
 Dewpider evolves into [Araquanid][1]:
 -  At Level 22.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

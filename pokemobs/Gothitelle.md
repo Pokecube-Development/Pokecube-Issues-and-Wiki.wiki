@@ -58,8 +58,8 @@ Gothitelle evolves from [Gothorita][2].
 | --- | --- | --- | --- |
 |[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
 |[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Ralts][12]| 
-|[Kirlia][13]|[Gardevoir][14]|[Mime Jr.][15]|[Gothita][16]| 
-|[Gothorita][2]|[Abra][17]| 
+|[Kirlia][13]|[Gardevoir][14]|[Gothita][15]|[Gothorita][2]| 
+|[Smoochum][16]|[Mime Jr.][17]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,8 +81,8 @@ Gothitelle evolves from [Gothorita][2].
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
 [18]: pokemobList
 [19]: Home

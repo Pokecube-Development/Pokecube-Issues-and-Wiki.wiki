@@ -77,7 +77,7 @@ Blaziken evolves from [Combusken][2].
 |[Archeops][56]|[Ducklett][57]|[Swanna][58]|[Mienfoo][59]| 
 |[Mienshao][60]|[Rufflet][61]|[Braviary][62]|[Vullaby][63]| 
 |[Mandibuzz][64]|[Fletchling][65]|[Fletchinder][66]|[Talonflame][67]| 
-|[Hawlucha][68]|[Murkrow][69]|[Meditite][70]| 
+|[Hawlucha][68]|[Murkrow][69]|[Tyrogue][70]|[Shroomish][71]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -92,9 +92,9 @@ Blaziken evolves from [Combusken][2].
 | |
 | --- |
 | Type: Fire/Fighting |
-![][71]![][72]
+![][72]![][73]
 
-[List of Pokemobs][73]-------[Home][74]
+[List of Pokemobs][74]-------[Home][75]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mudkip
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
@@ -165,8 +165,9 @@ Blaziken evolves from [Combusken][2].
 [67]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
 [69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
-[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[71]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20Mega.png
-[72]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20MegaS.png
-[73]: pokemobList
-[74]: Home
+[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[71]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[72]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20Mega.png
+[73]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20MegaS.png
+[74]: pokemobList
+[75]: Home

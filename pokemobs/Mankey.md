@@ -13,6 +13,7 @@ Mankey is a Fighting Pokémob.
 Mankey evolves into [Primeape][1]:
 -  At Level 28.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

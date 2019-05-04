@@ -13,6 +13,7 @@ Grubbin is a Bug Pokémob.
 Grubbin evolves into [Charjabug][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

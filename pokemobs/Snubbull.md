@@ -13,6 +13,7 @@ Snubbull is a Fairy Pokémob.
 Snubbull evolves into [Granbull][1]:
 -  At Level 23.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

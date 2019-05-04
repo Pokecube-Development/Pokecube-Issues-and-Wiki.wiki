@@ -77,8 +77,8 @@ Probopass evolves from [Nosepass][5].
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle

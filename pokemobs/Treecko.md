@@ -13,6 +13,7 @@ Treecko is a Grass Pokémob.
 Treecko evolves into [Grovyle][1]:
 -  At Level 16.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -93,8 +94,8 @@ Treecko evolves into [Grovyle][1]:
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggcute
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggutor
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela

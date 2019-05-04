@@ -13,6 +13,7 @@ Mareep is a Electric Pokémob.
 Mareep evolves into [Flaaffy][1]:
 -  At Level 15.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,8 +65,8 @@ Mareep evolves into [Flaaffy][1]:
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Mareep.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MareepS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ampharos
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Girafarig
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler

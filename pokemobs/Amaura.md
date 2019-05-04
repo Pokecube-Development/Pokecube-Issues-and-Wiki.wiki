@@ -14,6 +14,7 @@ Amaura evolves into [Aurorus][1]:
 -  At Level 39.
 -  During Night.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

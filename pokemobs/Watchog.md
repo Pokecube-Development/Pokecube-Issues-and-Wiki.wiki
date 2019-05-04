@@ -61,13 +61,12 @@ Watchog evolves from [Patrat][2].
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Oshawott][17]|[Dewott][18]|[Samurott][19]|[Patrat][2]| 
-|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][21]-------[Home][22]
+[List of Pokemobs][20]-------[Home][21]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lillipup
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
@@ -88,6 +87,5 @@ Watchog evolves from [Patrat][2].
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: pokemobList
-[22]: Home
+[20]: pokemobList
+[21]: Home

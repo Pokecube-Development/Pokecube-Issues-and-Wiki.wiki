@@ -13,6 +13,7 @@ Binacle is a Rock/Water Pokémob.
 Binacle evolves into [Barbaracle][1]:
 -  At Level 39.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -67,8 +68,8 @@ Binacle evolves into [Barbaracle][1]:
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Malamar
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Binacle.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BinacleS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Krabby
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish

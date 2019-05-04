@@ -13,38 +13,50 @@ Spewpa is a Bug Pokémob.
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Plains, Sunflower Plains, Forest, ForestHills, Birch Forest, Birch Forest Hills, Roofed Forest, Flower Forest, Birch Forest M, Mega Spruce Taiga, Redwood Taiga Hills M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [MushroomIslandShore, Beach, Stone Beach, Ocean, Deep Ocean].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Desert, DesertHills, Mesa, Mesa Plateau F, Mesa Plateau, Desert M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Hell].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [The End].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Ice Plains Spikes].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Taiga, The End, FrozenOcean, FrozenRiver, Ice Plains, Ice Mountains, TaigaHills, Cold Beach, Cold Taiga, Cold Taiga Hills, Mega Taiga, Mega Taiga Hills, Taiga M, Ice Plains Spikes, Cold Taiga M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
--  In [Jungle, JungleHills, JungleEdge, Jungle M, JungleEdge M, Swampland, Swampland M].
+-  In [Swampland, Swampland M, Jungle, JungleHills, JungleEdge, Jungle M, JungleEdge M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Savanna, Savanna Plateau, Savanna M, Savanna Plateau M, Mesa (Bryce), Mesa Plateau M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [village].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
 -  In [Extreme Hills, Ice Mountains, Extreme Hills Edge, Extreme Hills+, Extreme Hills M, Taiga M, Jungle M, Birch Forest Hills M, Roofed Forest M, Cold Taiga M, Extreme Hills+ M, Savanna M, Mesa (Bryce), Mesa Plateau M].
+
 Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
 -  At Level 12.
+
 Spewpa evolves from [Scatterbug][2].
 
 ## Natural Moves List
@@ -71,10 +83,10 @@ Spewpa evolves from [Scatterbug][2].
 |[Vespiquen][52]|[Yanmega][53]|[Sewaddle][54]|[Swadloon][55]| 
 |[Leavanny][56]|[Dwebble][57]|[Crustle][58]|[Karrablast][59]| 
 |[Escavalier][60]|[Durant][61]|[Larvesta][62]|[Volcarona][63]| 
-|[Genesect][64]|[Scatterbug][2]|[Vivillon][13]|[Vivillon][1]| 
-|[Vivillon][15]|[Vivillon][10]|[Vivillon][11]|[Vivillon][12]| 
-|[Vivillon][6]|[Vivillon][7]|[Vivillon][9]|[Vivillon][14]| 
-|[Vivillon][8]|[Vivillon][5]|[Venonat][65]| 
+|[Genesect][64]|[Scatterbug][2]|[Vivillon][9]|[Vivillon][8]| 
+|[Vivillon][7]|[Vivillon][14]|[Vivillon][15]|[Vivillon][1]| 
+|[Vivillon][10]|[Vivillon][12]|[Vivillon][13]|[Vivillon][5]| 
+|[Vivillon][6]|[Vivillon][11]|[Venonat][65]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

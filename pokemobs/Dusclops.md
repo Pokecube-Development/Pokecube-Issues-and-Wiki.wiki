@@ -13,6 +13,7 @@ Dusclops is a Ghost Pokémob.
 Dusclops evolves into [Dusknoir][5]:
 -  After being traded.
 -  When given a Reaper cloth.
+
 Dusclops evolves from [Duskull][2].
 
 ## Natural Moves List
@@ -65,14 +66,14 @@ Dusclops evolves from [Duskull][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Gastly][6]|[Haunter][7]|[Gengar][8]|[Duskull][2]| 
-|[Mismagius][9]|[Spiritomb][10]|[Dusknoir][5]| 
+|[Gastly][6]|[Haunter][7]|[Gengar][8]|[Misdreavus][9]| 
+|[Duskull][2]|[Mismagius][10]|[Spiritomb][11]|[Dusknoir][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tropius
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
@@ -82,7 +83,8 @@ Dusclops evolves from [Duskull][2].
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gastly
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haunter
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gengar
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
-[11]: pokemobList
-[12]: Home
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
+[12]: pokemobList
+[13]: Home

@@ -62,13 +62,13 @@ Dusknoir evolves from [Dusclops][5].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Gastly][6]|[Haunter][7]|[Gengar][8]|[Duskull][9]| 
-|[Dusclops][5]|[Mismagius][10]|[Spiritomb][11]| 
+|[Dusclops][5]|[Mismagius][10]|[Spiritomb][11]|[Misdreavus][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][12]-------[Home][13]
+[List of Pokemobs][13]-------[Home][14]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Froslass
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass
@@ -81,5 +81,6 @@ Dusknoir evolves from [Dusclops][5].
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
-[12]: pokemobList
-[13]: Home
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[13]: pokemobList
+[14]: Home

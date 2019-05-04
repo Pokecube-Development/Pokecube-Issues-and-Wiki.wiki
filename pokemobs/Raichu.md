@@ -76,8 +76,8 @@ Raichu evolves from [Pikachu][2].
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
@@ -99,8 +99,8 @@ Raichu evolves from [Pikachu][2].
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
 [33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
 [36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
 [37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
 [38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga

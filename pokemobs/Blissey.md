@@ -63,17 +63,16 @@ Blissey evolves from [Chansey][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Chansey][5]|[Togepi][6]|[Togetic][7]|[Happiny][8]| 
+|[Chansey][5]|[Togetic][6]|[Happiny][7]| 
 
-[List of Pokemobs][9]-------[Home][10]
+[List of Pokemobs][8]-------[Home][9]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raikou
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Miltank
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blissey.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BlisseyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chansey
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togepi
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togetic
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Happiny
-[9]: pokemobList
-[10]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togetic
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Happiny
+[8]: pokemobList
+[9]: Home

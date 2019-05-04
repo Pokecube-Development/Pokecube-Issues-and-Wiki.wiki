@@ -13,6 +13,7 @@ Ralts is a Psychic/Fairy Pokémob.
 Ralts evolves into [Kirlia][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,35 +57,34 @@ Ralts evolves into [Kirlia][1]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Abra][5]|[Kadabra][6]|[Alakazam][7]|[Machop][8]| 
-|[Machoke][9]|[Machamp][10]|[Mr. Mime][11]|[Jynx][12]| 
-|[Kirlia][1]|[Gardevoir][13]|[Mime Jr.][14]|[Gallade][15]| 
-|[Gallade][16]|[Gothita][17]|[Gothorita][18]|[Gothitelle][19]| 
+|[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
+|[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Kirlia][1]| 
+|[Gardevoir][12]|[Gallade][13]|[Gothita][14]|[Gothorita][15]| 
+|[Gothitelle][16]|[Smoochum][17]|[Mime Jr.][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | village| 
 
-[List of Pokemobs][20]-------[Home][21]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pelipper
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Ralts.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/RaltsS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade%20Mega
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[20]: pokemobList
-[21]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[19]: pokemobList
+[20]: Home

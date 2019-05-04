@@ -13,6 +13,7 @@ Number: 233|
 [Porygon][6]2 evolves into [[Porygon][6]-Z][5]:
 -  After being traded.
 -  When given a Dubious disc.
+
 [Porygon][6]2 evolves from [Porygon][6].
 
 ## Natural Moves List

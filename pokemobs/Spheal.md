@@ -13,6 +13,7 @@ Spheal is a Ice/Water Pokémob.
 Spheal evolves into [Sealeo][1]:
 -  At Level 32.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

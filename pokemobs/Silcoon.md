@@ -12,6 +12,7 @@ Number: 266|
 Silcoon is a Bug Pokémob. 
 Silcoon evolves into [Beautifly][1]:
 -  At Level 10.
+
 Silcoon evolves from [Wurmple][2].
 
 ## Natural Moves List

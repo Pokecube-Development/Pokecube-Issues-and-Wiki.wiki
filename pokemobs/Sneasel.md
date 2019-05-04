@@ -14,6 +14,7 @@ Sneasel evolves into [Weavile][5]:
 -  When given a Iron Axe.
 -  During Night.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -61,7 +62,6 @@ Sneasel evolves into [Weavile][5]:
 |[Linoone][10]|[Zangoose][11]|[Buizel][12]|[Floatzel][13]| 
 |[Stunky][14]|[Skuntank][15]|[Weavile][5]|[Oshawott][16]| 
 |[Dewott][17]|[Samurott][18]|[Patrat][19]|[Watchog][20]| 
-|[Cyndaquil][21]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Sneasel evolves into [Weavile][5]:
 | Ice Mountains| The End| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga M| Cold Taiga| Taiga M| cave| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Teddiursa
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heracross
@@ -92,6 +92,5 @@ Sneasel evolves into [Weavile][5]:
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

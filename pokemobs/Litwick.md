@@ -13,6 +13,7 @@ Litwick is a Ghost/Fire Pokémob.
 Litwick evolves into [Lampent][1]:
 -  At Level 41.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

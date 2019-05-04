@@ -13,6 +13,7 @@ Shellder is a Water Pokémob.
 Shellder evolves into [Cloyster][1]:
 -  When given a Water Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

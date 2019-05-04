@@ -12,6 +12,7 @@ Number: 008|
 Wartortle is a Water Pokémob. 
 Wartortle evolves into [Blastoise][1]:
 -  At Level 36.
+
 Wartortle evolves from [Squirtle][2].
 
 ## Natural Moves List

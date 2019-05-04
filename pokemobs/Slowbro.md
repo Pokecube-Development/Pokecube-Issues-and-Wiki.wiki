@@ -105,8 +105,8 @@ Slowbro evolves from [Slowpoke][2].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Numel
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Camerupt
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish

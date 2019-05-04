@@ -13,6 +13,7 @@ Mienfoo is a Fighting Pokémob.
 Mienfoo evolves into [Mienshao][1]:
 -  At Level 50.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,16 +52,17 @@ Mienfoo evolves into [Mienshao][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Blaziken][10]|[Breloom][11]|[Makuhita][12]| 
-|[Hariyama][13]|[Meditite][14]|[Medicham][15]|[Timburr][16]| 
-|[Gurdurr][17]|[Conkeldurr][18]|[Throh][19]|[Sawk][20]| 
-|[Mienshao][1]|[Hawlucha][21]|[Combusken][22]|[Meditite][23]| 
+|[Hitmonchan][9]|[Tyrogue][10]|[Torchic][11]|[Combusken][12]| 
+|[Blaziken][13]|[Breloom][14]|[Makuhita][15]|[Hariyama][16]| 
+|[Meditite][17]|[Medicham][18]|[Timburr][19]|[Gurdurr][20]| 
+|[Conkeldurr][21]|[Throh][22]|[Sawk][23]|[Mienshao][1]| 
+|[Hawlucha][24]|[Shroomish][25]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| cave| 
 
-[List of Pokemobs][24]-------[Home][25]
+[List of Pokemobs][26]-------[Home][27]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
@@ -71,19 +73,21 @@ Mienfoo evolves into [Mienshao][1]:
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[24]: pokemobList
-[25]: Home
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[26]: pokemobList
+[27]: Home

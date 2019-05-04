@@ -14,6 +14,7 @@ Tyrunt evolves into [Tyrantrum][1]:
 -  At Level 39.
 -  During the day.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

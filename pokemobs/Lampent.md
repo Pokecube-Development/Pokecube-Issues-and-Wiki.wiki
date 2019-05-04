@@ -12,6 +12,7 @@ Number: 608|
 Lampent is a Ghost/Fire Pokémob. 
 Lampent evolves into [Chandelure][1]:
 -  When given a Dusk Stone.
+
 Lampent evolves from [Litwick][2].
 
 ## Natural Moves List

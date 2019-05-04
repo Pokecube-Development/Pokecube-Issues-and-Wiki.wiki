@@ -12,6 +12,7 @@ Number: 394|
 Prinplup is a Water Pokémob. 
 Prinplup evolves into [Empoleon][1]:
 -  At Level 36.
+
 Prinplup evolves from [Piplup][2].
 
 ## Natural Moves List

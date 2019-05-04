@@ -54,12 +54,12 @@ Garchomp evolves from [Gabite][2].
 | --- | --- | --- | --- |
 |[Charizard][5]|[Horsea][6]|[Seadra][7]|[Gyarados][8]| 
 |[Dratini][9]|[Dragonair][10]|[Dragonite][11]|[Kingdra][12]| 
-|[Flygon][13]|[Altaria][14]|[Altaria][15]|[Milotic][16]| 
-|[Bagon][17]|[Shelgon][18]|[Salamence][19]|[Salamence][20]| 
-|[Gible][21]|[Gabite][2]|[Axew][22]|[Fraxure][23]| 
-|[Haxorus][24]|[Druddigon][25]|[Deino][26]|[Zweilous][27]| 
-|[Hydreigon][28]|[Dragalge][29]|[Sliggoo][30]|[Goodra][31]| 
-|[Skrelp][32]|[Charmeleon][33]|[Swablu][34]| 
+|[Flygon][13]|[Swablu][14]|[Altaria][15]|[Altaria][16]| 
+|[Milotic][17]|[Bagon][18]|[Shelgon][19]|[Salamence][20]| 
+|[Salamence][21]|[Gible][22]|[Gabite][2]|[Axew][23]| 
+|[Fraxure][24]|[Haxorus][25]|[Druddigon][26]|[Deino][27]| 
+|[Zweilous][28]|[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]| 
+|[Goodra][32]|[Skrelp][33]|[Magikarp][34]|[Charmeleon][35]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -69,9 +69,9 @@ Garchomp evolves from [Gabite][2].
 | |
 | --- |
 | Type: Dragon/Ground |
-![][35]![][36]
+![][36]![][37]
 
-[List of Pokemobs][37]-------[Home][38]
+[List of Pokemobs][38]-------[Home][39]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Munchlax
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
@@ -86,28 +86,29 @@ Garchomp evolves from [Gabite][2].
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[35]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20Mega.png
-[36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20MegaS.png
-[37]: pokemobList
-[38]: Home
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20Mega.png
+[37]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20MegaS.png
+[38]: pokemobList
+[39]: Home

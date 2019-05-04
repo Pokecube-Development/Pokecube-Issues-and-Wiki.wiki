@@ -13,6 +13,7 @@ Trapinch is a Ground Pokémob.
 Trapinch evolves into [Vibrava][1]:
 -  At Level 35.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

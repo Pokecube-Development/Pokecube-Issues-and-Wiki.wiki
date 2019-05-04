@@ -14,6 +14,7 @@ Happiny evolves into [Chansey][5]:
 -  When given a Oval Stone.
 -  During the day.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

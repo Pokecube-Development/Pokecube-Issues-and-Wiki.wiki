@@ -46,7 +46,7 @@ Ninetales evolves from [Vulpix][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Vulpix][5]|[Vulpix][2]|[Ninetales][6]|[Eevee][7]| 
+|[Vulpix][2]|[Vulpix][5]|[Ninetales][6]|[Eevee][7]| 
 |[Vaporeon][8]|[Jolteon][9]|[Flareon][10]|[Espeon][11]| 
 |[Umbreon][12]|[Leafeon][13]|[Glaceon][14]|[Zorua][15]| 
 |[Zoroark][16]|[Fennekin][17]|[Braixen][18]|[Delphox][19]| 

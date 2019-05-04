@@ -12,6 +12,7 @@ Number: 762|
 Steenee is a Grass Pokémob. 
 Steenee evolves into [Tsareena][1]:
 -  And knows Stomp.
+
 Steenee evolves from [Bounsweet][2].
 
 ## Natural Moves List
@@ -49,7 +50,7 @@ Steenee evolves from [Bounsweet][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tsareena][1]|[Bounsweet][2]| 
+|[Bounsweet][2]|[Tsareena][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

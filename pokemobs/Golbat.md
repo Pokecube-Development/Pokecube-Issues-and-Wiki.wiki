@@ -12,6 +12,7 @@ Number: 042|
 Golbat is a Poison/Flying Pokémob. 
 Golbat evolves into [Crobat][5]:
 -  When Happy.
+
 Golbat evolves from [Zubat][2].
 
 ## Natural Moves List

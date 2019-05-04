@@ -13,6 +13,7 @@ Goomy is a Dragon Pokémob.
 Goomy evolves into [Sliggoo][1]:
 -  At Level 40.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,13 +44,13 @@ Goomy evolves into [Sliggoo][1]:
 |[Grimer][5]|[Muk][6]|[Muk][7]|[Gulpin][8]| 
 |[Swalot][9]|[Castform][10]|[Trubbish][11]|[Garbodor][12]| 
 |[Solosis][13]|[Duosion][14]|[Reuniclus][15]|[Sliggoo][1]| 
-|[Goodra][16]| 
+|[Goodra][16]|[Grimer][17]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][17]-------[Home][18]
+[List of Pokemobs][18]-------[Home][19]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carbink
@@ -67,5 +68,6 @@ Goomy evolves into [Sliggoo][1]:
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duosion
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[17]: pokemobList
-[18]: Home
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[18]: pokemobList
+[19]: Home

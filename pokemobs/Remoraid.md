@@ -13,6 +13,7 @@ Remoraid is a Water Pokémob.
 Remoraid evolves into [Octillery][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,14 +53,14 @@ Remoraid evolves into [Octillery][1]:
 |[Sharpedo][12]|[Barboach][13]|[Whiscash][14]|[Feebas][15]| 
 |[Huntail][16]|[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]| 
 |[Finneon][20]|[Finneon][21]|[Lumineon][22]|[Basculin][23]| 
-|[Alomomola][24]|[Stunfisk][25]|[Skrelp][26]|[Dragalge][27]| 
-|[Clamperl][28]| 
+|[Alomomola][24]|[Stunfisk][25]|[Inkay][26]|[Malamar][27]| 
+|[Skrelp][28]|[Dragalge][29]|[Clamperl][30]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Deep Ocean| Ocean| 
 
-[List of Pokemobs][29]-------[Home][30]
+[List of Pokemobs][31]-------[Home][32]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corsola
@@ -86,8 +87,10 @@ Remoraid evolves into [Octillery][1]:
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
-[29]: pokemobList
-[30]: Home
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Inkay
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Malamar
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[31]: pokemobList
+[32]: Home

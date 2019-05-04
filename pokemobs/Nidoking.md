@@ -66,8 +66,8 @@ Nidoking evolves from [Nidorino][2].
 |[Pichu][24]|[Marill][25]|[Azumarill][26]|[Whismur][27]| 
 |[Loudred][28]|[Exploud][29]|[Azurill][30]|[Plusle][31]| 
 |[Minun][32]|[Bidoof][33]|[Bibarel][34]|[Pachirisu][35]| 
-|[Rhyperior][36]|[Drilbur][37]|[Excadrill][38]|[Minccino][39]| 
-|[Cinccino][40]|[Emolga][41]|[Dedenne][42]| 
+|[Rhyperior][36]|[Excadrill][37]|[Minccino][38]|[Cinccino][39]| 
+|[Emolga][40]|[Dedenne][41]|[Drilbur][42]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -111,11 +111,11 @@ Nidoking evolves from [Nidorino][2].
 [34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
 [35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
 [36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
 [43]: pokemobList
 [44]: Home

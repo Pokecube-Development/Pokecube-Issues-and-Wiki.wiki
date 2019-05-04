@@ -13,6 +13,7 @@ Magmar is a Fire Pokémob.
 Magmar evolves into [Magmortar][5]:
 -  After being traded.
 -  When given a Magmarizer.
+
 Magmar evolves from [Magby][6].
 
 ## Natural Moves List

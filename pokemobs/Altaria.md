@@ -66,7 +66,7 @@ Altaria evolves from [Swablu][2].
 |[Gabite][21]|[Garchomp][22]|[Axew][23]|[Fraxure][24]| 
 |[Haxorus][25]|[Druddigon][26]|[Deino][27]|[Zweilous][28]| 
 |[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]|[Goodra][32]| 
-|[Skrelp][33]|[Charmeleon][34]|[Swablu][2]| 
+|[Swablu][2]|[Skrelp][33]|[Magikarp][34]|[Charmeleon][35]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,9 +81,9 @@ Altaria evolves from [Swablu][2].
 | |
 | --- |
 | Type: Dragon/Fairy |
-![][35]![][36]
+![][36]![][37]
 
-[List of Pokemobs][37]-------[Home][38]
+[List of Pokemobs][38]-------[Home][39]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
@@ -118,8 +118,9 @@ Altaria evolves from [Swablu][2].
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
 [33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[35]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20Mega.png
-[36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20MegaS.png
-[37]: pokemobList
-[38]: Home
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20Mega.png
+[37]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20MegaS.png
+[38]: pokemobList
+[39]: Home

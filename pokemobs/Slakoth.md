@@ -13,6 +13,7 @@ Slakoth is a Normal Pokémob.
 Slakoth evolves into [Vigoroth][1]:
 -  At Level 18.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

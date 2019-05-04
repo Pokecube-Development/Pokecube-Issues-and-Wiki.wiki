@@ -47,13 +47,13 @@ Spiritomb is a Ghost/Dark Pokémob.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Gastly][5]|[Haunter][6]|[Gengar][7]|[Duskull][8]| 
-|[Dusclops][9]|[Mismagius][10]|[Dusknoir][11]| 
+|[Dusclops][9]|[Mismagius][10]|[Dusknoir][11]|[Misdreavus][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[List of Pokemobs][13]-------[Home][14]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chatot
@@ -66,5 +66,6 @@ Spiritomb is a Ghost/Dark Pokémob.
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
-[12]: pokemobList
-[13]: Home
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[13]: pokemobList
+[14]: Home

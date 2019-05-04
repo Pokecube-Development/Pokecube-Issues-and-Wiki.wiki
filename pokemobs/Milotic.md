@@ -51,41 +51,42 @@ Milotic evolves from [Feebas][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Charmeleon][5]|[Charizard][6]|[Horsea][7]|[Seadra][8]| 
-|[Gyarados][9]|[Dratini][10]|[Dragonair][11]|[Dragonite][12]| 
-|[Kingdra][13]|[Flygon][14]|[Altaria][15]|[Altaria][16]| 
+|[Charizard][5]|[Horsea][6]|[Seadra][7]|[Gyarados][8]| 
+|[Dratini][9]|[Dragonair][10]|[Dragonite][11]|[Kingdra][12]| 
+|[Flygon][13]|[Swablu][14]|[Altaria][15]|[Altaria][16]| 
 |[Feebas][2]|[Bagon][17]|[Shelgon][18]|[Salamence][19]| 
 |[Salamence][20]|[Gible][21]|[Gabite][22]|[Garchomp][23]| 
 |[Axew][24]|[Fraxure][25]|[Haxorus][26]|[Druddigon][27]| 
-|[Deino][28]|[Zweilous][29]|[Hydreigon][30]|[Skrelp][31]| 
-|[Dragalge][32]|[Sliggoo][33]|[Goodra][34]|[Swablu][35]| 
+|[Deino][28]|[Zweilous][29]|[Hydreigon][30]|[Dragalge][31]| 
+|[Sliggoo][32]|[Goodra][33]|[Skrelp][34]|[Magikarp][35]| 
+|[Charmeleon][36]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| cavewater| 
 
-[List of Pokemobs][36]-------[Home][37]
+[List of Pokemobs][37]-------[Home][38]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Milotic.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MiloticS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dratini
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonair
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dratini
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonair
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
@@ -96,10 +97,11 @@ Milotic evolves from [Feebas][2].
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[36]: pokemobList
-[37]: Home
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magikarp
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[37]: pokemobList
+[38]: Home

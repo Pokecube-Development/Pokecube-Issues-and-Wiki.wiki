@@ -12,6 +12,7 @@ Number: 536|
 Palpitoad is a Water/Ground Pokémob. 
 Palpitoad evolves into [Seismitoad][1]:
 -  At Level 36.
+
 Palpitoad evolves from [Tympole][2].
 
 ## Natural Moves List

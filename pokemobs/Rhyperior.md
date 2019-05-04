@@ -63,8 +63,8 @@ Rhyperior evolves from [Rhydon][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Nidoqueen][6]|[Nidoking][7]|[Rhyhorn][8]|[Rhydon][5]| 
-|[Excadrill][9]|[Drilbur][10]|[Nidorina][11]| 
+|[NidoranF][6]|[Nidorina][7]|[Nidoqueen][8]|[Nidoking][9]| 
+|[Rhyhorn][10]|[Rhydon][5]|[Drilbur][11]|[Excadrill][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,18 +74,19 @@ Rhyperior evolves from [Rhydon][5].
 | Jungle M| Birch Forest Hills M| Savanna M| Cold Taiga M| 
 | Taiga M| cave| 
 
-[List of Pokemobs][12]-------[Home][13]
+[List of Pokemobs][13]-------[Home][14]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangrowth
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lickilicky
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Rhyperior.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/RhyperiorS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
-[12]: pokemobList
-[13]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
+[13]: pokemobList
+[14]: Home

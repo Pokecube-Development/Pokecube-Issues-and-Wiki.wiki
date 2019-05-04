@@ -60,7 +60,7 @@ Golem evolves from [Graveler][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Geodude][5]|[Geodude][6]|[Graveler][7]|[Graveler][2]| 
+|[Geodude][5]|[Geodude][6]|[Graveler][2]|[Graveler][7]| 
 |[Golem][8]|[Shuckle][9]|[Nosepass][10]|[Probopass][11]| 
 |[Roggenrola][12]|[Boldore][13]|[Gigalith][14]| 
 ## Biomes Found in

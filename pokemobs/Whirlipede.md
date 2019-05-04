@@ -12,6 +12,7 @@ Number: 544|
 Whirlipede is a Bug/Poison Pokémob. 
 Whirlipede evolves into [Scolipede][1]:
 -  At Level 30.
+
 Whirlipede evolves from [Venipede][2].
 
 ## Natural Moves List

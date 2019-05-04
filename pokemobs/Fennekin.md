@@ -13,6 +13,7 @@ Fennekin is a Fire Pokémob.
 Fennekin evolves into [Braixen][1]:
 -  At Level 16.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

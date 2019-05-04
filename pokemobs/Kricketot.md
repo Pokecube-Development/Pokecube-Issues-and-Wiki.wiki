@@ -13,6 +13,7 @@ Kricketot is a Bug Pokémob.
 Kricketot evolves into [Kricketune][1]:
 -  At Level 10.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

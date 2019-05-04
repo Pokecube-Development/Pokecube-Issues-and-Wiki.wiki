@@ -12,6 +12,7 @@ Number: 093|
 Haunter is a Ghost/Poison Pokémob. 
 Haunter evolves into [Gengar][1]:
 -  After being traded.
+
 Haunter evolves from [Gastly][2].
 
 ## Natural Moves List
@@ -55,23 +56,24 @@ Haunter evolves from [Gastly][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Gastly][2]|[Gengar][1]|[Duskull][5]|[Dusclops][6]| 
-|[Mismagius][7]|[Spiritomb][8]|[Dusknoir][9]| 
+|[Gastly][2]|[Gengar][1]|[Misdreavus][5]|[Duskull][6]| 
+|[Dusclops][7]|[Mismagius][8]|[Spiritomb][9]|[Dusknoir][10]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Hell| Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][10]-------[Home][11]
+[List of Pokemobs][11]-------[Home][12]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gengar
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gastly
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Haunter.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/HaunterS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
-[10]: pokemobList
-[11]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Misdreavus
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
+[11]: pokemobList
+[12]: Home

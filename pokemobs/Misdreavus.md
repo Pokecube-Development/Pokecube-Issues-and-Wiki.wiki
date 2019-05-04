@@ -13,6 +13,7 @@ Misdreavus is a Ghost Pokémob.
 Misdreavus evolves into [Mismagius][5]:
 -  When given a Dusk Stone.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,18 +53,26 @@ Misdreavus evolves into [Mismagius][5]:
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Mismagius][5]| 
+|[Gastly][6]|[Haunter][7]|[Gengar][8]|[Duskull][9]| 
+|[Dusclops][10]|[Mismagius][5]|[Spiritomb][11]|[Dusknoir][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][6]-------[Home][7]
+[List of Pokemobs][13]-------[Home][14]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Unown_A
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowking
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Misdreavus.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MisdreavusS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mismagius
-[6]: pokemobList
-[7]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gastly
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haunter
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gengar
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Duskull
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusclops
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spiritomb
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dusknoir
+[13]: pokemobList
+[14]: Home

@@ -50,7 +50,7 @@ Solgaleo evolves from [Cosmoem][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Cosmog][5]|[Cosmoem][2]|[Lunala][1]| 
+|[Cosmoem][2]|[Lunala][1]|[Cosmog][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

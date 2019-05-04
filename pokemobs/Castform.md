@@ -48,6 +48,7 @@ Castform is a Normal Pokémob.
 |[Grimer][5]|[Muk][6]|[Muk][7]|[Gulpin][8]| 
 |[Swalot][9]|[Trubbish][10]|[Garbodor][11]|[Solosis][12]| 
 |[Duosion][13]|[Reuniclus][14]|[Goomy][15]|[Sliggoo][16]| 
+|[Grimer][17]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,19 +58,19 @@ Castform is a Normal Pokémob.
 | |
 | --- |
 | Type: Water |
-![][17]![][18]
+![][18]![][19]
 ## Castform
 | |
 | --- |
 | Type: Ice |
-![][19]![][20]
+![][20]![][21]
 ## Castform
 | |
 | --- |
 | Type: Fire |
-![][21]![][22]
+![][22]![][23]
 
-[List of Pokemobs][23]-------[Home][24]
+[List of Pokemobs][24]-------[Home][25]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
@@ -87,11 +88,12 @@ Castform is a Normal Pokémob.
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Reuniclus
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goomy
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Rain.png
-[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20RainS.png
-[19]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Snow.png
-[20]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20SnowS.png
-[21]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Sun.png
-[22]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20SunS.png
-[23]: pokemobList
-[24]: Home
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer%20Alola
+[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Rain.png
+[19]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20RainS.png
+[20]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Snow.png
+[21]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20SnowS.png
+[22]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20Sun.png
+[23]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Castform%20SunS.png
+[24]: pokemobList
+[25]: Home

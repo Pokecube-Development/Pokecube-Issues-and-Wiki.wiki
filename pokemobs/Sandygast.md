@@ -13,6 +13,7 @@ Sandygast is a Ghost/Ground Pokémob.
 Sandygast evolves into [Palossand][1]:
 -  At Level 42.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

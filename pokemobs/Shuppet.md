@@ -13,6 +13,7 @@ Shuppet is a Ghost Pokémob.
 Shuppet evolves into [Banette][1]:
 -  At Level 37.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -53,7 +53,7 @@ Metagross evolves from [Metang][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Metang][2]|[Metagross][5]|[Beldum][6]| 
+|[Metagross][5]|[Beldum][6]|[Metang][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

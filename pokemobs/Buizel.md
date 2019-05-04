@@ -13,6 +13,7 @@ Buizel is a Water Pokémob.
 Buizel evolves into [Floatzel][1]:
 -  At Level 26.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,14 +52,13 @@ Buizel evolves into [Floatzel][1]:
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Floatzel][1]| 
 |[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| River| 
 | lake| cave| 
 
-[List of Pokemobs][21]-------[Home][22]
+[List of Pokemobs][20]-------[Home][21]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
@@ -79,6 +79,5 @@ Buizel evolves into [Floatzel][1]:
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: pokemobList
-[22]: Home
+[20]: pokemobList
+[21]: Home

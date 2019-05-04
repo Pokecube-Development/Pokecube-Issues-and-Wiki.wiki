@@ -12,6 +12,7 @@ Number: 039|
 Jigglypuff is a Normal/Fairy Pokémob. 
 Jigglypuff evolves into [Wigglytuff][1]:
 -  When given a Moon Stone.
+
 Jigglypuff evolves from [Igglybuff][5].
 
 ## Natural Moves List

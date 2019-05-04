@@ -13,6 +13,7 @@ Patrat is a Normal Pokémob.
 Patrat evolves into [Watchog][1]:
 -  At Level 20.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,13 +54,12 @@ Patrat evolves into [Watchog][1]:
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Oshawott][17]|[Dewott][18]|[Samurott][2]|[Watchog][1]| 
-|[Cyndaquil][19]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][20]-------[Home][21]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
@@ -79,6 +79,5 @@ Patrat evolves into [Watchog][1]:
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[20]: pokemobList
-[21]: Home
+[19]: pokemobList
+[20]: Home

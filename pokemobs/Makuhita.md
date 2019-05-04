@@ -13,6 +13,7 @@ Makuhita is a Fighting Pokémob.
 Makuhita evolves into [Hariyama][1]:
 -  At Level 24.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,10 +55,11 @@ Makuhita evolves into [Hariyama][1]:
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Combusken][10]|[Blaziken][11]|[Breloom][12]| 
-|[Hariyama][1]|[Meditite][13]|[Meditite][14]|[Medicham][15]| 
-|[Timburr][16]|[Gurdurr][17]|[Conkeldurr][18]|[Throh][19]| 
-|[Sawk][20]|[Mienfoo][21]|[Mienshao][22]|[Hawlucha][23]| 
+|[Hitmonchan][9]|[Tyrogue][10]|[Blaziken][11]|[Breloom][12]| 
+|[Hariyama][1]|[Meditite][13]|[Medicham][14]|[Timburr][15]| 
+|[Gurdurr][16]|[Conkeldurr][17]|[Throh][18]|[Sawk][19]| 
+|[Mienfoo][20]|[Mienshao][21]|[Hawlucha][22]|[Combusken][23]| 
+|[Torchic][24]|[Shroomish][25]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,7 +68,7 @@ Makuhita evolves into [Hariyama][1]:
 | Roofed Forest M| Jungle M| Birch Forest Hills M| Savanna M| 
 | Cold Taiga M| Taiga M| cave| 
 
-[List of Pokemobs][24]-------[Home][25]
+[List of Pokemobs][26]-------[Home][27]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exploud
@@ -77,19 +79,21 @@ Makuhita evolves into [Hariyama][1]:
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[24]: pokemobList
-[25]: Home
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shroomish
+[26]: pokemobList
+[27]: Home

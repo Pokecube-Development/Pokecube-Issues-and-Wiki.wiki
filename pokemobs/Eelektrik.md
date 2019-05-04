@@ -12,6 +12,7 @@ Number: 603|
 Eelektrik is a Electric Pokémob. 
 Eelektrik evolves into [Eelektross][1]:
 -  When given a Thunder Stone.
+
 Eelektrik evolves from [Tynamo][2].
 
 ## Natural Moves List

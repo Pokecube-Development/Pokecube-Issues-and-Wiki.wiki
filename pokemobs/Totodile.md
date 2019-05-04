@@ -13,6 +13,7 @@ Totodile is a Water Pokémob.
 Totodile evolves into [Croconaw][1]:
 -  At Level 18.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

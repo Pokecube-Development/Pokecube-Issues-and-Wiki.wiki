@@ -13,6 +13,7 @@ Cyndaquil is a Fire Pokémob.
 Cyndaquil evolves into [Quilava][1]:
 -  At Level 14.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,14 +55,10 @@ Cyndaquil evolves into [Quilava][1]:
 |[Sandshrew][13]|[Sandslash][14]|[Sandslash][15]|[NidoranF][16]| 
 |[Nidorina][17]|[Nidoqueen][18]|[NidoranM][19]|[Nidorino][20]| 
 |[Nidoking][21]|[Quilava][1]|[Typhlosion][22]|[Sentret][23]| 
-|[Furret][24]|[Pichu][25]|[Marill][26]|[Azumarill][27]| 
-|[Sneasel][28]|[Zigzagoon][29]|[Linoone][30]|[Whismur][31]| 
-|[Loudred][32]|[Exploud][33]|[Azurill][34]|[Plusle][35]| 
-|[Minun][36]|[Zangoose][37]|[Bidoof][38]|[Bibarel][39]| 
-|[Pachirisu][40]|[Buizel][41]|[Floatzel][42]|[Stunky][43]| 
-|[Skuntank][44]|[Weavile][45]|[Oshawott][46]|[Dewott][47]| 
-|[Samurott][48]|[Patrat][49]|[Watchog][50]|[Minccino][51]| 
-|[Cinccino][52]|[Emolga][53]|[Dedenne][54]| 
+|[Pichu][24]|[Marill][25]|[Azumarill][26]|[Whismur][27]| 
+|[Loudred][28]|[Exploud][29]|[Azurill][30]|[Plusle][31]| 
+|[Minun][32]|[Bidoof][33]|[Bibarel][34]|[Pachirisu][35]| 
+|[Minccino][36]|[Cinccino][37]|[Emolga][38]|[Dedenne][39]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,7 +69,7 @@ Cyndaquil evolves into [Quilava][1]:
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][40]-------[Home][41]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilava
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meganium
@@ -80,13 +77,13 @@ Cyndaquil evolves into [Quilava][1]:
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CyndaquilS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
@@ -97,36 +94,21 @@ Cyndaquil evolves into [Quilava][1]:
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Typhlosion
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Furret
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marill
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azumarill
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zigzagoon
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whismur
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Loudred
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exploud
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azurill
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Plusle
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minun
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zangoose
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bidoof
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floatzel
-[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunky
-[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skuntank
-[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weavile
-[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
-[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
-[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
-[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
-[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
-[55]: pokemobList
-[56]: Home
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marill
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azumarill
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whismur
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Loudred
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exploud
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azurill
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Plusle
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minun
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bidoof
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
+[40]: pokemobList
+[41]: Home

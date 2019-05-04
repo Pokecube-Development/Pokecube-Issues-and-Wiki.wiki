@@ -12,22 +12,30 @@ Number: 133|
 Eevee is a Normal Pokémob. 
 Eevee evolves into [Vaporeon][1]:
 -  When given a Water Stone.
+
 Eevee evolves into [Jolteon][5]:
 -  When given a Thunder Stone.
+
 Eevee evolves into [Flareon][6]:
 -  When given a Fire Stone.
+
 Eevee evolves into [Espeon][7]:
 -  When Happy.
 -  During the day.
+
 Eevee evolves into [Umbreon][8]:
 -  When Happy.
 -  During Night.
+
 Eevee evolves into [Leafeon][9]:
 -  When given a Moss Stone.
+
 Eevee evolves into [Glaceon][10]:
 -  When given a Packed Ice.
+
 Eevee evolves into [Sylveon][11]:
 -  When given a Enigma Berry.
+
 
 ## Natural Moves List
 | Level | Move | 
@@ -90,8 +98,8 @@ Eevee evolves into [Sylveon][11]:
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sylveon
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zorua
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zoroark
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fennekin

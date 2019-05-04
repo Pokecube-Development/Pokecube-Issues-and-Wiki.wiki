@@ -13,6 +13,7 @@ Roggenrola is a Rock Pokémob.
 Roggenrola evolves into [Boldore][1]:
 -  At Level 25.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,8 +64,8 @@ Roggenrola evolves into [Boldore][1]:
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass

@@ -52,7 +52,7 @@ Primarina evolves from [Brionne][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Popplio][5]|[Brionne][2]| 
+|[Brionne][2]|[Popplio][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

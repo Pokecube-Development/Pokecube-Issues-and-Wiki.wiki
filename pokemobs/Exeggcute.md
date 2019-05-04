@@ -13,8 +13,10 @@ Exeggcute is a Grass/Psychic Pokémob.
 Exeggcute evolves into [[Exeggutor][1]][5]:
 -  When given a Leaf Stone.
 -  In [MushroomIslandShore, Beach, Stone Beach, Cold Beach].
+
 Exeggcute evolves into [[Exeggutor][1]][5]:
 -  When given a Leaf Stone.
+
 
 ## Natural Moves List
 | Level | Move | 

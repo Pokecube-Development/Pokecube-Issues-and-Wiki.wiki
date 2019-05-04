@@ -13,6 +13,7 @@ Swirlix is a Fairy Pokémob.
 Swirlix evolves into [Slurpuff][1]:
 -  After being traded.
 
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
