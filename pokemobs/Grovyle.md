@@ -9,8 +9,10 @@ Number: 253|
 
 ![][3]![][4]
 ## Description
-Grovyle is a Grass Pokemob. 
-Grovyle evolves into [Sceptile][1] at Level 36. Grovyle evolves from [Treecko][2].
+Grovyle is a Grass Pokémob. 
+Grovyle evolves into [Sceptile][1]:
+-  At Level 36.
+Grovyle evolves from [Treecko][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -68,7 +70,7 @@ Grovyle evolves into [Sceptile][1] at Level 36. Grovyle evolves from [Treecko][2
 |[Ferrothorn][47]|[Chespin][48]|[Quilladin][49]|[Chesnaught][50]| 
 |[Flabebe][51]|[Floette][52]|[Florges][53]|[Helioptile][54]| 
 |[Heliolisk][55]|[Phantump][56]|[Trevenant][57]|[Pumpkaboo][58]| 
-|[Gourgeist][59]|[Gloom][60]|[Oddish][61]| 
+|[Gourgeist][59]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,7 +81,7 @@ Grovyle evolves into [Sceptile][1] at Level 36. Grovyle evolves from [Treecko][2
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][62]-------[Home][63]
+[List of Pokemobs][60]-------[Home][61]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
@@ -140,7 +142,5 @@ Grovyle evolves into [Sceptile][1] at Level 36. Grovyle evolves from [Treecko][2
 [57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[62]: pokemobList
-[63]: Home
+[60]: pokemobList
+[61]: Home

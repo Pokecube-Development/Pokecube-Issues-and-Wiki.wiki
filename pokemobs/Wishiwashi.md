@@ -9,7 +9,7 @@ Number: 746|
 
 ![][3]![][4]
 ## Description
-Wishiwashi is a Water Pokemob. 
+Wishiwashi is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

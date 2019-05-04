@@ -9,7 +9,7 @@ Number: 685|
 
 ![][3]![][4]
 ## Description
-Slurpuff is a Fairy Pokemob. 
+Slurpuff is a Fairy Pokémob. 
 Slurpuff evolves from [Swirlix][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 637|
 
 ![][3]![][4]
 ## Description
-Volcarona is a Bug/Fire Pokemob. 
+Volcarona is a Bug/Fire Pokémob. 
 Volcarona evolves from [Larvesta][2].
 
 ## Natural Moves List
@@ -68,14 +68,14 @@ Volcarona evolves from [Larvesta][2].
 |[Vespiquen][41]|[Yanmega][42]|[Sewaddle][43]|[Swadloon][44]| 
 |[Leavanny][45]|[Dwebble][46]|[Crustle][47]|[Karrablast][48]| 
 |[Escavalier][49]|[Durant][50]|[Larvesta][2]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]|[Venonat][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | DesertHills| Mesa Plateau| Desert| Mesa Plateau F| 
 | Desert M| Mesa| cave| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cobalion
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvesta
@@ -131,5 +131,6 @@ Volcarona evolves from [Larvesta][2].
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: pokemobList
-[56]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[56]: pokemobList
+[57]: Home

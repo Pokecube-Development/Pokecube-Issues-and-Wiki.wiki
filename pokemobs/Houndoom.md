@@ -9,7 +9,7 @@ Number: 229|
 
 ![][3]![][4]
 ## Description
-Houndoom is a Dark/Fire Pokemob. 
+Houndoom is a Dark/Fire Pokémob. 
 Houndoom evolves from [Houndour][2].
 
 ## Natural Moves List

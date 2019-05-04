@@ -9,8 +9,11 @@ Number: 696|
 
 ![][3]![][4]
 ## Description
-Tyrunt is a Rock/Dragon Pokemob. 
-Tyrunt evolves into [Tyrantrum][1] at Level 39. 
+Tyrunt is a Rock/Dragon Pokémob. 
+Tyrunt evolves into [Tyrantrum][1]:
+-  At Level 39.
+-  During the day.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

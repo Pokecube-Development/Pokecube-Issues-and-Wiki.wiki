@@ -9,7 +9,7 @@ Number: 411|
 
 ![][3]![][4]
 ## Description
-Bastiodon is a Rock/Steel Pokemob. 
+Bastiodon is a Rock/Steel Pokémob. 
 Bastiodon evolves from [Shieldon][2].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 679|
 
 ![][3]![][4]
 ## Description
-Honedge is a Steel/Ghost Pokemob. 
-Honedge evolves into [Doublade][1] at Level 35. 
+Honedge is a Steel/Ghost Pokémob. 
+Honedge evolves into [Doublade][1]:
+-  At Level 35.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

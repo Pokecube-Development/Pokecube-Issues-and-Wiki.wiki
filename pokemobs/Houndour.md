@@ -9,8 +9,10 @@ Number: 228|
 
 ![][3]![][4]
 ## Description
-Houndour is a Dark/Fire Pokemob. 
-Houndour evolves into [Houndoom][1] at Level 24. 
+Houndour is a Dark/Fire Pokémob. 
+Houndour evolves into [Houndoom][1]:
+-  At Level 24.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

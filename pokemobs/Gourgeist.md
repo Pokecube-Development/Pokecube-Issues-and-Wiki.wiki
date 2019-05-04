@@ -9,7 +9,7 @@ Number: 711|
 
 ![][3]![][4]
 ## Description
-Gourgeist is a Ghost/Grass Pokemob. 
+Gourgeist is a Ghost/Grass Pokémob. 
 Gourgeist evolves from [Pumpkaboo][2].
 
 ## Natural Moves List
@@ -67,12 +67,16 @@ Gourgeist evolves from [Pumpkaboo][2].
 |[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]| 
 |[Quilladin][45]|[Chesnaught][46]|[Flabebe][47]|[Floette][48]| 
 |[Florges][49]|[Phantump][50]|[Trevenant][51]|[Pumpkaboo][2]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 ## Alternate Formes
+## Gourgeist
+| |
+| --- |
+| Type: Ghost/Grass |
+![][52]![][53]
 ## Gourgeist
 | |
 | --- |
@@ -83,13 +87,8 @@ Gourgeist evolves from [Pumpkaboo][2].
 | --- |
 | Type: Ghost/Grass |
 ![][56]![][57]
-## Gourgeist
-| |
-| --- |
-| Type: Ghost/Grass |
-![][58]![][59]
 
-[List of Pokemobs][60]-------[Home][61]
+[List of Pokemobs][58]-------[Home][59]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bergmite
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
@@ -112,8 +111,8 @@ Gourgeist evolves from [Pumpkaboo][2].
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -142,13 +141,11 @@ Gourgeist evolves from [Pumpkaboo][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phantump
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Large.png
-[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20LargeS.png
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Small.png
-[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20SmallS.png
-[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Super.png
-[59]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20SuperS.png
-[60]: pokemobList
-[61]: Home
+[52]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Large.png
+[53]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20LargeS.png
+[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Small.png
+[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20SmallS.png
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20Super.png
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gourgeist%20SuperS.png
+[58]: pokemobList
+[59]: Home

@@ -9,7 +9,7 @@ Number: 428|
 
 ![][3]![][4]
 ## Description
-Lopunny is a Normal Pokemob. 
+Lopunny is a Normal Pokémob. 
 Lopunny evolves from [Buneary][2].
 
 ## Natural Moves List
@@ -82,8 +82,8 @@ Lopunny evolves from [Buneary][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Lopunny.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LopunnyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bunnelby
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diggersby

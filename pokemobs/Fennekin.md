@@ -9,8 +9,10 @@ Number: 653|
 
 ![][3]![][4]
 ## Description
-Fennekin is a Fire Pokemob. 
-Fennekin evolves into [Braixen][1] at Level 16. 
+Fennekin is a Fire Pokémob. 
+Fennekin evolves into [Braixen][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -66,8 +68,8 @@ Fennekin evolves into [Braixen][1] at Level 16.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chesnaught
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Fennekin.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/FennekinS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee

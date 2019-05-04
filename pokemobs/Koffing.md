@@ -9,8 +9,10 @@ Number: 109|
 
 ![][3]![][4]
 ## Description
-Koffing is a Poison Pokemob. 
-Koffing evolves into [Weezing][1] at Level 35. 
+Koffing is a Poison Pokémob. 
+Koffing evolves into [Weezing][1]:
+-  At Level 35.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

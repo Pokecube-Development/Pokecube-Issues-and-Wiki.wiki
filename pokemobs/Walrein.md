@@ -9,7 +9,7 @@ Number: 365|
 
 ![][3]![][4]
 ## Description
-Walrein is a Ice/Water Pokemob. 
+Walrein is a Ice/Water Pokémob. 
 Walrein evolves from [Sealeo][2].
 
 ## Natural Moves List

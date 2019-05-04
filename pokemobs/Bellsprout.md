@@ -9,8 +9,10 @@ Number: 069|
 
 ![][3]![][4]
 ## Description
-Bellsprout is a Grass/Poison Pokemob. 
-Bellsprout evolves into [Weepinbell][1] at Level 21. 
+Bellsprout is a Grass/Poison Pokémob. 
+Bellsprout evolves into [Weepinbell][1]:
+-  At Level 21.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -57,13 +59,12 @@ Bellsprout evolves into [Weepinbell][1] at Level 21.
 |[Ferroseed][40]|[Ferrothorn][41]|[Chespin][42]|[Quilladin][43]| 
 |[Chesnaught][44]|[Flabebe][45]|[Floette][46]|[Florges][47]| 
 |[Phantump][48]|[Trevenant][49]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
@@ -116,7 +117,5 @@ Bellsprout evolves into [Weepinbell][1] at Level 21.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

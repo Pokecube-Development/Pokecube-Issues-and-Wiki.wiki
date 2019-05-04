@@ -9,8 +9,10 @@ Number: 747|
 
 ![][3]![][4]
 ## Description
-Mareanie is a Poison/Water Pokemob. 
-Mareanie evolves into [Toxapex][1] at Level 38. 
+Mareanie is a Poison/Water Pokémob. 
+Mareanie evolves into [Toxapex][1]:
+-  At Level 38.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

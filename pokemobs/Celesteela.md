@@ -9,7 +9,7 @@ Number: 797|
 
 ![][3]![][4]
 ## Description
-Celesteela is a Steel/Flying Pokemob. 
+Celesteela is a Steel/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 451|
 
 ![][3]![][4]
 ## Description
-Skorupi is a Poison/Bug Pokemob. 
-Skorupi evolves into [Drapion][1] at Level 40. 
+Skorupi is a Poison/Bug Pokémob. 
+Skorupi evolves into [Drapion][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 730|
 
 ![][3]![][4]
 ## Description
-Primarina is a Water/Fairy Pokemob. 
+Primarina is a Water/Fairy Pokémob. 
 Primarina evolves from [Brionne][2].
 
 ## Natural Moves List

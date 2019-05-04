@@ -9,7 +9,7 @@ Number: 500|
 
 ![][3]![][4]
 ## Description
-Emboar is a Fire/Fighting Pokemob. 
+Emboar is a Fire/Fighting Pokémob. 
 Emboar evolves from [Pignite][2].
 
 ## Natural Moves List

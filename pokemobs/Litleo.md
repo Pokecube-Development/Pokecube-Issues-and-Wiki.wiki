@@ -9,8 +9,10 @@ Number: 667|
 
 ![][3]![][4]
 ## Description
-Litleo is a Fire/Normal Pokemob. 
-Litleo evolves into [Pyroar][1] at Level 35. 
+Litleo is a Fire/Normal Pokémob. 
+Litleo evolves into [Pyroar][1]:
+-  At Level 35.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -62,10 +64,10 @@ Litleo evolves into [Pyroar][1] at Level 35.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Litleo.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LitleoS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty

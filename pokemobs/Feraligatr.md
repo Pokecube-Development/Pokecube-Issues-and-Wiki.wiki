@@ -9,7 +9,7 @@ Number: 160|
 
 ![][3]![][4]
 ## Description
-Feraligatr is a Water Pokemob. 
+Feraligatr is a Water Pokémob. 
 Feraligatr evolves from [Croconaw][2].
 
 ## Natural Moves List

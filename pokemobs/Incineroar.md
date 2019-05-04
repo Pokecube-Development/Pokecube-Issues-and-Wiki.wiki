@@ -9,7 +9,7 @@ Number: 727|
 
 ![][3]![][4]
 ## Description
-Incineroar is a Fire/Dark Pokemob. 
+Incineroar is a Fire/Dark Pokémob. 
 Incineroar evolves from [Torracat][2].
 
 ## Natural Moves List
@@ -58,7 +58,7 @@ Incineroar evolves from [Torracat][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Torracat][2]|[Litten][5]| 
+|[Litten][5]|[Torracat][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

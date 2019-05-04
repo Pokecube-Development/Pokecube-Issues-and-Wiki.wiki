@@ -9,8 +9,10 @@ Number: 498|
 
 ![][3]![][4]
 ## Description
-Tepig is a Fire Pokemob. 
-Tepig evolves into [Pignite][1] at Level 17. 
+Tepig is a Fire Pokémob. 
+Tepig evolves into [Pignite][1]:
+-  At Level 17.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

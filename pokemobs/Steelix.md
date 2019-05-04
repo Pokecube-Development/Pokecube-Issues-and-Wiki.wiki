@@ -9,7 +9,7 @@ Number: 208|
 
 ![][3]![][4]
 ## Description
-Steelix is a Steel/Ground Pokemob. 
+Steelix is a Steel/Ground Pokémob. 
 Steelix evolves from [Onix][5].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 263|
 
 ![][3]![][4]
 ## Description
-Zigzagoon is a Normal Pokemob. 
-Zigzagoon evolves into [Linoone][1] at Level 20. 
+Zigzagoon is a Normal Pokémob. 
+Zigzagoon evolves into [Linoone][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,7 +56,7 @@ Zigzagoon evolves into [Linoone][1] at Level 20.
 |[Linoone][1]|[Zangoose][9]|[Buizel][10]|[Floatzel][11]| 
 |[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]|[Sentret][21]| 
+|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,7 +66,7 @@ Zigzagoon evolves into [Linoone][1] at Level 20.
 | Birch Forest Hills| ForestHills| Birch Forest| Sunflower Plains| 
 | Birch Forest M| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Linoone
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mightyena
@@ -86,6 +88,5 @@ Zigzagoon evolves into [Linoone][1] at Level 20.
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

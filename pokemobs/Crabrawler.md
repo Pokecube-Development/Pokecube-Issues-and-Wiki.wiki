@@ -9,8 +9,10 @@ Number: 739|
 
 ![][3]![][4]
 ## Description
-Crabrawler is a Fighting Pokemob. 
-Crabrawler evolves into [Crabominable][1] when given a Air. 
+Crabrawler is a Fighting Pokémob. 
+Crabrawler evolves into [Crabominable][1]:
+-  In [cave].
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

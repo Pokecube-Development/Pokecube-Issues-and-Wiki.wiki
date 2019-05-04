@@ -9,7 +9,7 @@ Number: 809|
 
 ![][3]![][4]
 ## Description
-Melmetal is a Steel Pokemob. 
+Melmetal is a Steel Pokémob. 
 Melmetal evolves from [Meltan][2].
 
 ## Natural Moves List

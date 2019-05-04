@@ -9,8 +9,10 @@ Number: 035|
 
 ![][3]![][4]
 ## Description
-Clefairy is a Fairy Pokemob. 
-Clefairy evolves into [Clefable][1] when given a Moon Stone. Clefairy evolves from [Cleffa][5].
+Clefairy is a Fairy Pokémob. 
+Clefairy evolves into [Clefable][1]:
+-  When given a Moon Stone.
+Clefairy evolves from [Cleffa][5].
 
 ## Natural Moves List
 | Level | Move | 
@@ -71,8 +73,8 @@ Clefairy evolves into [Clefable][1] when given a Moon Stone. Clefairy evolves fr
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Clefable][1]|[Snubbull][6]|[Granbull][7]|[Flabebe][8]| 
-|[Floette][9]|[Florges][10]|[Cleffa][5]| 
+|[Clefable][1]|[Cleffa][5]|[Snubbull][6]|[Granbull][7]| 
+|[Flabebe][8]|[Floette][9]|[Florges][10]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

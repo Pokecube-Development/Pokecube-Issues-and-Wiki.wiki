@@ -9,8 +9,10 @@ Number: 247|
 
 ![][3]![][4]
 ## Description
-Pupitar is a Rock/Ground Pokemob. 
-Pupitar evolves into [Tyranitar][1] at Level 55. Pupitar evolves from [Larvitar][2].
+Pupitar is a Rock/Ground Pokémob. 
+Pupitar evolves into [Tyranitar][1]:
+-  At Level 55.
+Pupitar evolves from [Larvitar][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,7 +51,7 @@ Pupitar evolves into [Tyranitar][1] at Level 55. Pupitar evolves from [Larvitar]
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Larvitar][2]|[Tyranitar][1]| 
+|[Tyranitar][1]|[Larvitar][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

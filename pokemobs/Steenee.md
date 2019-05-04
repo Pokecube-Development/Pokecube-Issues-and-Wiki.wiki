@@ -9,8 +9,10 @@ Number: 762|
 
 ![][3]![][4]
 ## Description
-Steenee is a Grass Pokemob. 
-Steenee evolves into [Tsareena][1] when given a Air. Steenee evolves from [Bounsweet][2].
+Steenee is a Grass Pokémob. 
+Steenee evolves into [Tsareena][1]:
+-  And knows Stomp.
+Steenee evolves from [Bounsweet][2].
 
 ## Natural Moves List
 | Level | Move | 

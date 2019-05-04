@@ -9,8 +9,10 @@ Number: 033|
 
 ![][3]![][4]
 ## Description
-Nidorino is a Poison Pokemob. 
-Nidorino evolves into [Nidoking][1] when given a Moon Stone. Nidorino evolves from [NidoranM][2].
+Nidorino is a Poison Pokémob. 
+Nidorino evolves into [Nidoking][1]:
+-  When given a Moon Stone.
+Nidorino evolves from [NidoranM][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,18 +54,17 @@ Nidorino evolves into [Nidoking][1] when given a Moon Stone. Nidorino evolves fr
 |[Pikachu][9]|[Raichu][10]|[Raichu][11]|[Sandshrew][12]| 
 |[Sandshrew][13]|[Sandslash][14]|[Sandslash][15]|[NidoranF][16]| 
 |[Nidorina][17]|[Nidoqueen][18]|[NidoranM][2]|[Nidoking][1]| 
-|[Rhyhorn][19]|[Rhydon][20]|[Cyndaquil][21]|[Sentret][22]| 
-|[Pichu][23]|[Marill][24]|[Azumarill][25]|[Whismur][26]| 
-|[Loudred][27]|[Exploud][28]|[Azurill][29]|[Plusle][30]| 
-|[Minun][31]|[Bidoof][32]|[Bibarel][33]|[Pachirisu][34]| 
-|[Rhyperior][35]|[Excadrill][36]|[Minccino][37]|[Cinccino][38]| 
-|[Emolga][39]|[Dedenne][40]|[Drilbur][41]| 
+|[Rhyhorn][19]|[Cyndaquil][20]|[Sentret][21]|[Pichu][22]| 
+|[Marill][23]|[Azumarill][24]|[Whismur][25]|[Loudred][26]| 
+|[Exploud][27]|[Azurill][28]|[Plusle][29]|[Minun][30]| 
+|[Bidoof][31]|[Bibarel][32]|[Pachirisu][33]|[Minccino][34]| 
+|[Cinccino][35]|[Emolga][36]|[Dedenne][37]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][42]-------[Home][43]
+[List of Pokemobs][38]-------[Home][39]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranM
@@ -74,37 +75,33 @@ Nidorino evolves into [Nidoking][1] when given a Moon Stone. Nidorino evolves fr
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marill
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azumarill
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whismur
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Loudred
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exploud
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azurill
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Plusle
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minun
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bidoof
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
-[42]: pokemobList
-[43]: Home
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marill
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azumarill
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whismur
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Loudred
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exploud
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Azurill
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Plusle
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minun
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bidoof
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dedenne
+[38]: pokemobList
+[39]: Home

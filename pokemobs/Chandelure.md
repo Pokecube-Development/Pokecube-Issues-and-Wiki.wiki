@@ -9,7 +9,7 @@ Number: 609|
 
 ![][3]![][4]
 ## Description
-Chandelure is a Ghost/Fire Pokemob. 
+Chandelure is a Ghost/Fire Pokémob. 
 Chandelure evolves from [Lampent][2].
 
 ## Natural Moves List

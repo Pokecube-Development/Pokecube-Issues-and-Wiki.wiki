@@ -9,8 +9,10 @@ Number: 767|
 
 ![][3]![][4]
 ## Description
-Wimpod is a Bug/Water Pokemob. 
-Wimpod evolves into [Golisopod][1] at Level 30. 
+Wimpod is a Bug/Water Pokémob. 
+Wimpod evolves into [Golisopod][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

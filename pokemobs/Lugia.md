@@ -9,7 +9,7 @@ Number: 249|
 
 ![][3]![][4]
 ## Description
-Lugia is a Psychic/Flying Pokemob. 
+Lugia is a Psychic/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 449|
 
 ![][3]![][4]
 ## Description
-Hippopotas is a Ground Pokemob. 
-Hippopotas evolves into [Hippowdon][1] at Level 34. 
+Hippopotas is a Ground Pokémob. 
+Hippopotas evolves into [Hippowdon][1]:
+-  At Level 34.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

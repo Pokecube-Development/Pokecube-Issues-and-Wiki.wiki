@@ -9,7 +9,7 @@ Number: 232|
 
 ![][3]![][4]
 ## Description
-Donphan is a Ground Pokemob. 
+Donphan is a Ground Pokémob. 
 Donphan evolves from [Phanpy][2].
 
 ## Natural Moves List
@@ -50,7 +50,7 @@ Donphan evolves from [Phanpy][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Phanpy][2]|[Tyranitar][5]| 
+|[Tyranitar][5]|[Phanpy][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

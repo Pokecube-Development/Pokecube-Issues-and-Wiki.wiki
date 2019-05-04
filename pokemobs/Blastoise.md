@@ -9,7 +9,7 @@ Number: 009|
 
 ![][3]![][4]
 ## Description
-Blastoise is a Water Pokemob. 
+Blastoise is a Water Pokémob. 
 Blastoise evolves from [Wartortle][2].
 
 ## Natural Moves List

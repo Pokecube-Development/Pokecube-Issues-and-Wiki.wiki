@@ -9,7 +9,7 @@ Number: 145|
 
 ![][3]![][4]
 ## Description
-Zapdos is a Electric/Flying Pokemob. 
+Zapdos is a Electric/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

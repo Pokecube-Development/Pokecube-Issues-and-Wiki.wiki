@@ -9,7 +9,7 @@ Number: 211|
 
 ![][3]![][4]
 ## Description
-Qwilfish is a Water/Poison Pokemob. 
+Qwilfish is a Water/Poison Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -62,13 +62,13 @@ Qwilfish is a Water/Poison Pokemob.
 |[Barboach][13]|[Whiscash][14]|[Feebas][15]|[Huntail][16]| 
 |[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]|[Finneon][20]| 
 |[Lumineon][21]|[Basculin][22]|[Alomomola][23]|[Stunfisk][24]| 
-|[Skrelp][25]|[Dragalge][26]|[Finneon][27]| 
+|[Skrelp][25]|[Dragalge][26]|[Finneon][27]|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Deep Ocean| Ocean| 
 
-[List of Pokemobs][28]-------[Home][29]
+[List of Pokemobs][29]-------[Home][30]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scizor
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
@@ -97,5 +97,6 @@ Qwilfish is a Water/Poison Pokemob.
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[28]: pokemobList
-[29]: Home
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[29]: pokemobList
+[30]: Home

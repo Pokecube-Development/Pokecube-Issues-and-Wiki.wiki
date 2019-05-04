@@ -9,8 +9,10 @@ Number: 577|
 
 ![][3]![][4]
 ## Description
-Solosis is a Psychic Pokemob. 
-Solosis evolves into [Duosion][1] at Level 32. 
+Solosis is a Psychic Pokémob. 
+Solosis evolves into [Duosion][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,8 +65,8 @@ Solosis evolves into [Duosion][1] at Level 32.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Solosis.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SolosisS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform

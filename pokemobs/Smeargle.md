@@ -9,7 +9,7 @@ Number: 235|
 
 ![][3]![][4]
 ## Description
-Smeargle is a Normal Pokemob. 
+Smeargle is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

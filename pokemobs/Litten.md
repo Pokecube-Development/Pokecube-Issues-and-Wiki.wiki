@@ -9,8 +9,10 @@ Number: 725|
 
 ![][3]![][4]
 ## Description
-Litten is a Fire Pokemob. 
-Litten evolves into [Torracat][1] at Level 17. 
+Litten is a Fire Pokémob. 
+Litten evolves into [Torracat][1]:
+-  At Level 17.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 479|
 
 ![][3]![][4]
 ## Description
-Rotom is a Electric/Ghost Pokemob. 
+Rotom is a Electric/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

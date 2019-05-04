@@ -9,7 +9,7 @@ Number: 631|
 
 ![][3]![][4]
 ## Description
-Heatmor is a Fire Pokemob. 
+Heatmor is a Fire Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

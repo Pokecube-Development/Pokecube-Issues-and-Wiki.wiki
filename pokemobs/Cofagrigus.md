@@ -9,7 +9,7 @@ Number: 563|
 
 ![][3]![][4]
 ## Description
-Cofagrigus is a Ghost Pokemob. 
+Cofagrigus is a Ghost Pokémob. 
 Cofagrigus evolves from [Yamask][2].
 
 ## Natural Moves List

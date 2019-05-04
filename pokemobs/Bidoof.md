@@ -9,8 +9,10 @@ Number: 399|
 
 ![][3]![][4]
 ## Description
-Bidoof is a Normal Pokemob. 
-Bidoof evolves into [Bibarel][1] at Level 15. 
+Bidoof is a Normal Pokémob. 
+Bidoof evolves into [Bibarel][1]:
+-  At Level 15.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -69,17 +71,17 @@ Bidoof evolves into [Bibarel][1] at Level 15.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staraptor
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Bidoof.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BidoofS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen

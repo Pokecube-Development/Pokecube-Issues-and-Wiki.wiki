@@ -9,7 +9,7 @@ Number: 437|
 
 ![][3]![][4]
 ## Description
-Bronzong is a Steel/Psychic Pokemob. 
+Bronzong is a Steel/Psychic Pokémob. 
 Bronzong evolves from [Bronzor][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 770|
 
 ![][3]![][4]
 ## Description
-Palossand is a Ghost/Ground Pokemob. 
+Palossand is a Ghost/Ground Pokémob. 
 Palossand evolves from [Sandygast][2].
 
 ## Natural Moves List

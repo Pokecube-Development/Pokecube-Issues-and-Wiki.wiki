@@ -9,7 +9,7 @@ Number: 468|
 
 ![][3]![][4]
 ## Description
-Togekiss is a Fairy/Flying Pokemob. 
+Togekiss is a Fairy/Flying Pokémob. 
 Togekiss evolves from [Togetic][5].
 
 ## Natural Moves List
@@ -49,7 +49,7 @@ Togekiss evolves from [Togetic][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Togepi][6]|[Togetic][5]| 
+|[Togetic][5]|[Togepi][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

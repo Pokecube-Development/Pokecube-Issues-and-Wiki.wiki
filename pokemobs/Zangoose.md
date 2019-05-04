@@ -9,7 +9,7 @@ Number: 335|
 
 ![][3]![][4]
 ## Description
-Zangoose is a Normal Pokemob. 
+Zangoose is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -59,13 +59,13 @@ Zangoose is a Normal Pokemob.
 |[Zigzagoon][9]|[Linoone][10]|[Buizel][11]|[Floatzel][12]| 
 |[Stunky][13]|[Skuntank][14]|[Weavile][15]|[Oshawott][16]| 
 |[Dewott][17]|[Samurott][18]|[Patrat][19]|[Watchog][20]| 
-|[Cyndaquil][21]|[Sentret][22]| 
+|[Cyndaquil][21]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][23]-------[Home][24]
+[List of Pokemobs][22]-------[Home][23]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seviper
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
@@ -88,6 +88,5 @@ Zangoose is a Normal Pokemob.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[23]: pokemobList
-[24]: Home
+[22]: pokemobList
+[23]: Home

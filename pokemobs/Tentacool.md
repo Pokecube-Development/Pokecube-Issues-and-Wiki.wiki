@@ -9,8 +9,10 @@ Number: 072|
 
 ![][3]![][4]
 ## Description
-Tentacool is a Water/Poison Pokemob. 
-Tentacool evolves into [Tentacruel][1] at Level 30. 
+Tentacool is a Water/Poison Pokémob. 
+Tentacool evolves into [Tentacruel][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +53,7 @@ Tentacool evolves into [Tentacruel][1] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tentacruel][1]|[Frillish][5]|[Frillish][6]|[Jellicent][7]| 
+|[Tentacruel][1]|[Frillish][5]|[Jellicent][6]|[Frillish][7]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,8 +65,8 @@ Tentacool evolves into [Tentacruel][1] at Level 30.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tentacool.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/TentacoolS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Female
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Male
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jellicent%20Male
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Male
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jellicent%20Male
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frillish%20Female
 [8]: pokemobList
 [9]: Home

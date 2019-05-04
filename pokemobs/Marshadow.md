@@ -9,7 +9,7 @@ Number: 802|
 
 ![][3]![][4]
 ## Description
-Marshadow is a Fighting/Ghost Pokemob. 
+Marshadow is a Fighting/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

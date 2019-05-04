@@ -9,7 +9,7 @@ Number: 646|
 
 ![][3]![][4]
 ## Description
-Kyurem is a Dragon/Ice Pokemob. 
+Kyurem is a Dragon/Ice Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

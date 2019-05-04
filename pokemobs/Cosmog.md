@@ -9,8 +9,10 @@ Number: 789|
 
 ![][3]![][4]
 ## Description
-Cosmog is a Psychic Pokemob. 
-Cosmog evolves into [Cosmoem][1] at Level 43. 
+Cosmog is a Psychic Pokémob. 
+Cosmog evolves into [Cosmoem][1]:
+-  At Level 43.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

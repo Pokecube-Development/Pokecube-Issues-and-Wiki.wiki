@@ -9,7 +9,7 @@ Number: 549|
 
 ![][3]![][4]
 ## Description
-Lilligant is a Grass Pokemob. 
+Lilligant is a Grass Pokémob. 
 Lilligant evolves from [Petilil][2].
 
 ## Natural Moves List
@@ -53,7 +53,6 @@ Lilligant evolves from [Petilil][2].
 |[Ferroseed][40]|[Ferrothorn][41]|[Chespin][42]|[Quilladin][43]| 
 |[Chesnaught][44]|[Flabebe][45]|[Floette][46]|[Florges][47]| 
 |[Phantump][48]|[Trevenant][49]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -62,7 +61,7 @@ Lilligant evolves from [Petilil][2].
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| flower| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Petilil
@@ -85,8 +84,8 @@ Lilligant evolves from [Petilil][2].
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -115,7 +114,5 @@ Lilligant evolves from [Petilil][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

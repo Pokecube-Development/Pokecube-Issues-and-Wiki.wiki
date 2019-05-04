@@ -9,8 +9,10 @@ Number: 300|
 
 ![][3]![][4]
 ## Description
-Skitty is a Normal Pokemob. 
-Skitty evolves into [Delcatty][1] when given a Moon Stone. 
+Skitty is a Normal Pokémob. 
+Skitty evolves into [Delcatty][1]:
+-  When given a Moon Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -74,8 +76,8 @@ Skitty evolves into [Delcatty][1] when given a Moon Stone.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Skitty.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SkittyS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra

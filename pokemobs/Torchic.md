@@ -9,8 +9,10 @@ Number: 255|
 
 ![][3]![][4]
 ## Description
-Torchic is a Fire Pokemob. 
-Torchic evolves into [Combusken][1] at Level 16. 
+Torchic is a Fire Pokémob. 
+Torchic evolves into [Combusken][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -57,6 +59,7 @@ Torchic evolves into [Combusken][1] at Level 16.
 |[Archen][40]|[Archeops][41]|[Ducklett][42]|[Swanna][43]| 
 |[Rufflet][44]|[Braviary][45]|[Vullaby][46]|[Mandibuzz][47]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,7 +70,7 @@ Torchic evolves into [Combusken][1] at Level 16.
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
@@ -120,5 +123,6 @@ Torchic evolves into [Combusken][1] at Level 16.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

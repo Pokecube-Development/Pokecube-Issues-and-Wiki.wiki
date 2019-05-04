@@ -9,8 +9,10 @@ Number: 438|
 
 ![][3]![][4]
 ## Description
-Bonsly is a Rock Pokemob. 
-Bonsly evolves into [Sudowoodo][5] when given a Air. 
+Bonsly is a Rock Pokémob. 
+Bonsly evolves into [Sudowoodo][5]:
+-  And knows Mimic.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

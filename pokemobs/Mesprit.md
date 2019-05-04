@@ -9,7 +9,7 @@ Number: 481|
 
 ![][3]![][4]
 ## Description
-Mesprit is a Psychic Pokemob. 
+Mesprit is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

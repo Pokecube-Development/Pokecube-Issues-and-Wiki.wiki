@@ -9,7 +9,7 @@ Number: 199|
 
 ![][3]![][4]
 ## Description
-Slowking is a Water/Psychic Pokemob. 
+Slowking is a Water/Psychic Pokémob. 
 Slowking evolves from [Slowpoke][5].
 
 ## Natural Moves List
@@ -63,7 +63,7 @@ Slowking evolves from [Slowpoke][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Slowbro][6]|[Slowpoke][5]| 
+|[Slowpoke][5]|[Slowbro][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

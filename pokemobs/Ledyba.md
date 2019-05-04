@@ -9,8 +9,10 @@ Number: 165|
 
 ![][3]![][4]
 ## Description
-Ledyba is a Bug/Flying Pokemob. 
-Ledyba evolves into [Ledian][1] at Level 18. 
+Ledyba is a Bug/Flying Pokémob. 
+Ledyba evolves into [Ledian][1]:
+-  At Level 18.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -60,7 +62,7 @@ Ledyba evolves into [Ledian][1] at Level 18.
 |[Yanmega][40]|[Sewaddle][41]|[Swadloon][42]|[Leavanny][43]| 
 |[Dwebble][44]|[Crustle][45]|[Karrablast][46]|[Escavalier][47]| 
 |[Durant][48]|[Larvesta][49]|[Volcarona][50]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]|[Venonat][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -69,7 +71,7 @@ Ledyba evolves into [Ledian][1] at Level 18.
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ledian
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Noctowl
@@ -125,5 +127,6 @@ Ledyba evolves into [Ledian][1] at Level 18.
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: pokemobList
-[56]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[56]: pokemobList
+[57]: Home

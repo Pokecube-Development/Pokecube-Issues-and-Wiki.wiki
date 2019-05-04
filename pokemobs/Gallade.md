@@ -9,7 +9,7 @@ Number: 475|
 
 ![][3]![][4]
 ## Description
-Gallade is a Psychic/Fighting Pokemob. 
+Gallade is a Psychic/Fighting Pokémob. 
 Gallade evolves from [Kirlia][5].
 
 ## Natural Moves List
@@ -70,7 +70,7 @@ Gallade evolves from [Kirlia][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Gallade][6]|[Ralts][7]|[Gardevoir][8]|[Kirlia][5]| 
+|[Gallade][6]|[Gardevoir][7]|[Kirlia][5]|[Ralts][8]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -90,8 +90,8 @@ Gallade evolves from [Kirlia][5].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GalladeS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade%20Mega
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
 [9]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gallade%20Mega.png
 [10]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gallade%20MegaS.png
 [11]: pokemobList

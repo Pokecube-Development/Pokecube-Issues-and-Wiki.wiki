@@ -9,8 +9,10 @@ Number: 520|
 
 ![][3]![][4]
 ## Description
-Tranquill is a Normal/Flying Pokemob. 
-Tranquill evolves into [Unfezant][1] at Level 32. Tranquill evolves from [Pidove][2].
+Tranquill is a Normal/Flying Pokémob. 
+Tranquill evolves into [Unfezant][1]:
+-  At Level 32.
+Tranquill evolves from [Pidove][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -58,6 +60,7 @@ Tranquill evolves into [Unfezant][1] at Level 32. Tranquill evolves from [Pidove
 |[Archen][39]|[Archeops][40]|[Ducklett][41]|[Swanna][42]| 
 |[Rufflet][43]|[Braviary][44]|[Vullaby][45]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -67,7 +70,7 @@ Tranquill evolves into [Unfezant][1] at Level 32. Tranquill evolves from [Pidove
 | Birch Forest Hills| ForestHills| Birch Forest| Sunflower Plains| 
 | Birch Forest M| village| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Unfezant
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pidove
@@ -119,5 +122,6 @@ Tranquill evolves into [Unfezant][1] at Level 32. Tranquill evolves from [Pidove
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

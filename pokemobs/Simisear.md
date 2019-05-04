@@ -9,7 +9,7 @@ Number: 514|
 
 ![][3]![][4]
 ## Description
-Simisear is a Fire Pokemob. 
+Simisear is a Fire Pokémob. 
 Simisear evolves from [Pansear][2].
 
 ## Natural Moves List

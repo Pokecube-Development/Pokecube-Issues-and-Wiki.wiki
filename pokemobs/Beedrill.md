@@ -9,7 +9,7 @@ Number: 015|
 
 ![][3]![][4]
 ## Description
-Beedrill is a Bug/Poison Pokemob. 
+Beedrill is a Bug/Poison Pokémob. 
 Beedrill evolves from [Kakuna][2].
 
 ## Natural Moves List
@@ -52,18 +52,18 @@ Beedrill evolves from [Kakuna][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Caterpie][5]|[Metapod][6]|[Butterfree][7]|[Weedle][8]| 
-|[Kakuna][2]|[Venomoth][9]|[Scyther][10]|[Pinsir][11]| 
-|[Ledyba][12]|[Ledian][13]|[Yanma][14]|[Pineco][15]| 
-|[Forretress][16]|[Scizor][17]|[Heracross][18]|[Wurmple][19]| 
-|[Silcoon][20]|[Beautifly][21]|[Cascoon][22]|[Dustox][23]| 
-|[Surskit][24]|[Masquerain][25]|[Nincada][26]|[Ninjask][27]| 
-|[Shedinja][28]|[Volbeat][29]|[Illumise][30]|[Trapinch][31]| 
-|[Vibrava][32]|[Kricketot][33]|[Kricketune][34]|[Burmy][35]| 
-|[Wormadam][36]|[Mothim][37]|[Combee][38]|[Vespiquen][39]| 
-|[Yanmega][40]|[Sewaddle][41]|[Swadloon][42]|[Leavanny][43]| 
-|[Dwebble][44]|[Crustle][45]|[Karrablast][46]|[Escavalier][47]| 
-|[Durant][48]|[Larvesta][49]|[Volcarona][50]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Kakuna][2]|[Venonat][9]|[Venomoth][10]|[Scyther][11]| 
+|[Pinsir][12]|[Ledyba][13]|[Ledian][14]|[Yanma][15]| 
+|[Pineco][16]|[Forretress][17]|[Scizor][18]|[Heracross][19]| 
+|[Wurmple][20]|[Silcoon][21]|[Beautifly][22]|[Cascoon][23]| 
+|[Dustox][24]|[Surskit][25]|[Masquerain][26]|[Nincada][27]| 
+|[Ninjask][28]|[Shedinja][29]|[Volbeat][30]|[Illumise][31]| 
+|[Trapinch][32]|[Vibrava][33]|[Kricketot][34]|[Kricketune][35]| 
+|[Burmy][36]|[Wormadam][37]|[Mothim][38]|[Combee][39]| 
+|[Vespiquen][40]|[Yanmega][41]|[Sewaddle][42]|[Swadloon][43]| 
+|[Leavanny][44]|[Dwebble][45]|[Crustle][46]|[Karrablast][47]| 
+|[Escavalier][48]|[Durant][49]|[Larvesta][50]|[Volcarona][51]| 
+|[Genesect][52]|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,9 +77,9 @@ Beedrill evolves from [Kakuna][2].
 | |
 | --- |
 | Type: Bug/Poison |
-![][55]![][56]
+![][56]![][57]
 
-[List of Pokemobs][57]-------[Home][58]
+[List of Pokemobs][58]-------[Home][59]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pidgey
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kakuna
@@ -89,53 +89,54 @@ Beedrill evolves from [Kakuna][2].
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metapod
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Butterfree
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weedle
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venomoth
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scyther
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pinsir
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ledyba
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ledian
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Yanma
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pineco
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scizor
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heracross
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wurmple
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Silcoon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beautifly
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cascoon
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dustox
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Surskit
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Masquerain
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nincada
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninjask
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shedinja
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volbeat
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Illumise
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trapinch
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketot
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketune%20Male
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Burmy
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wormadam
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mothim
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combee
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vespiquen
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Yanmega
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sewaddle
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swadloon
-[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Leavanny
-[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dwebble
-[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crustle
-[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Karrablast
-[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Escavalier
-[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Durant
-[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvesta
-[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volcarona
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Beedrill%20Mega.png
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Beedrill%20MegaS.png
-[57]: pokemobList
-[58]: Home
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venomoth
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scyther
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pinsir
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ledyba
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ledian
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Yanma
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pineco
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scizor
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heracross
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wurmple
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Silcoon
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beautifly
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cascoon
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dustox
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Surskit
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Masquerain
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nincada
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninjask
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shedinja
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volbeat
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Illumise
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trapinch
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketot
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketune%20Male
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Burmy
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wormadam
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mothim
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combee
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vespiquen
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Yanmega
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sewaddle
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swadloon
+[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Leavanny
+[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dwebble
+[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crustle
+[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Karrablast
+[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Escavalier
+[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Durant
+[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvesta
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volcarona
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
+[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Beedrill%20Mega.png
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Beedrill%20MegaS.png
+[58]: pokemobList
+[59]: Home

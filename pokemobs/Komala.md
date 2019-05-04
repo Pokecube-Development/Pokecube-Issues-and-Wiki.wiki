@@ -9,7 +9,7 @@ Number: 775|
 
 ![][3]![][4]
 ## Description
-Komala is a Normal Pokemob. 
+Komala is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

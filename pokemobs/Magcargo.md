@@ -9,7 +9,7 @@ Number: 219|
 
 ![][3]![][4]
 ## Description
-Magcargo is a Fire/Rock Pokemob. 
+Magcargo is a Fire/Rock Pokémob. 
 Magcargo evolves from [Slugma][2].
 
 ## Natural Moves List

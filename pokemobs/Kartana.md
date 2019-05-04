@@ -9,7 +9,7 @@ Number: 798|
 
 ![][3]![][4]
 ## Description
-Kartana is a Grass/Steel Pokemob. 
+Kartana is a Grass/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

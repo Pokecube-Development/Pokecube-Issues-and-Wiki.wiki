@@ -9,7 +9,7 @@ Number: 262|
 
 ![][3]![][4]
 ## Description
-Mightyena is a Dark Pokemob. 
+Mightyena is a Dark Pokémob. 
 Mightyena evolves from [Poochyena][2].
 
 ## Natural Moves List

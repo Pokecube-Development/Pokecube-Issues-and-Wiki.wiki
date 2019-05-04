@@ -9,7 +9,7 @@ Number: 423|
 
 ![][3]![][4]
 ## Description
-Gastrodon is a Water/Ground Pokemob. 
+Gastrodon is a Water/Ground Pokémob. 
 Gastrodon evolves from [Shellos][2].
 
 ## Natural Moves List

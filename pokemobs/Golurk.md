@@ -9,7 +9,7 @@ Number: 623|
 
 ![][3]![][4]
 ## Description
-Golurk is a Ground/Ghost Pokemob. 
+Golurk is a Ground/Ghost Pokémob. 
 Golurk evolves from [Golett][2].
 
 ## Natural Moves List

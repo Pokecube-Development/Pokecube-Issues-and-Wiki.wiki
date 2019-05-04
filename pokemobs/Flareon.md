@@ -9,7 +9,7 @@ Number: 136|
 
 ![][3]![][4]
 ## Description
-Flareon is a Fire Pokemob. 
+Flareon is a Fire Pokémob. 
 Flareon evolves from [Eevee][5].
 
 ## Natural Moves List
@@ -68,10 +68,10 @@ Flareon evolves from [Eevee][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Flareon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/FlareonS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vaporeon
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Espeon
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Umbreon

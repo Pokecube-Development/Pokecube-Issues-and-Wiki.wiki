@@ -9,7 +9,7 @@ Number: 073|
 
 ![][3]![][4]
 ## Description
-Tentacruel is a Water/Poison Pokemob. 
+Tentacruel is a Water/Poison Pokémob. 
 Tentacruel evolves from [Tentacool][2].
 
 ## Natural Moves List

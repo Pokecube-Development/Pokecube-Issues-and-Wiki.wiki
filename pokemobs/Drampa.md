@@ -9,7 +9,7 @@ Number: 780|
 
 ![][3]![][4]
 ## Description
-Drampa is a Normal/Dragon Pokemob. 
+Drampa is a Normal/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

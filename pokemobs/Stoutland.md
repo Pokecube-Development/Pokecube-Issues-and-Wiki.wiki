@@ -9,7 +9,7 @@ Number: 508|
 
 ![][3]![][4]
 ## Description
-Stoutland is a Normal Pokemob. 
+Stoutland is a Normal Pokémob. 
 Stoutland evolves from [Herdier][2].
 
 ## Natural Moves List

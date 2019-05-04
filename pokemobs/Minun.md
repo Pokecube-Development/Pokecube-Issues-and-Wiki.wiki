@@ -9,7 +9,7 @@ Number: 312|
 
 ![][3]![][4]
 ## Description
-Minun is a Electric Pokemob. 
+Minun is a Electric Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -81,10 +81,10 @@ Minun is a Electric Pokemob.
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen

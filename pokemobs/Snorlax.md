@@ -9,7 +9,7 @@ Number: 143|
 
 ![][3]![][4]
 ## Description
-Snorlax is a Normal Pokemob. 
+Snorlax is a Normal Pokémob. 
 Snorlax evolves from [Munchlax][5].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 611|
 
 ![][3]![][4]
 ## Description
-Fraxure is a Dragon Pokemob. 
-Fraxure evolves into [Haxorus][1] at Level 48. Fraxure evolves from [Axew][2].
+Fraxure is a Dragon Pokémob. 
+Fraxure evolves into [Haxorus][1]:
+-  At Level 48.
+Fraxure evolves from [Axew][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,8 +59,8 @@ Fraxure evolves into [Haxorus][1] at Level 48. Fraxure evolves from [Axew][2].
 |[Bagon][17]|[Shelgon][18]|[Salamence][19]|[Salamence][20]| 
 |[Gible][21]|[Gabite][22]|[Garchomp][23]|[Axew][2]| 
 |[Haxorus][1]|[Druddigon][24]|[Deino][25]|[Zweilous][26]| 
-|[Hydreigon][27]|[Dragalge][28]|[Sliggoo][29]|[Goodra][30]| 
-|[Swablu][31]|[Vibrava][32]|[Skrelp][33]| 
+|[Hydreigon][27]|[Skrelp][28]|[Dragalge][29]|[Sliggoo][30]| 
+|[Goodra][31]|[Charmeleon][32]|[Swablu][33]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,8 +81,8 @@ Fraxure evolves into [Haxorus][1] at Level 48. Fraxure evolves from [Axew][2].
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
@@ -93,11 +95,11 @@ Fraxure evolves into [Haxorus][1] at Level 48. Fraxure evolves from [Axew][2].
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [34]: pokemobList
 [35]: Home

@@ -9,8 +9,10 @@ Number: 650|
 
 ![][3]![][4]
 ## Description
-Chespin is a Grass Pokemob. 
-Chespin evolves into [Quilladin][1] at Level 16. 
+Chespin is a Grass Pokémob. 
+Chespin evolves into [Quilladin][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,7 +65,6 @@ Chespin evolves into [Quilladin][1] at Level 16.
 |[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Quilladin][1]| 
 |[Chesnaught][44]|[Flabebe][45]|[Floette][46]|[Florges][47]| 
 |[Phantump][48]|[Trevenant][49]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,7 +75,7 @@ Chespin evolves into [Quilladin][1] at Level 16.
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilladin
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
@@ -97,8 +98,8 @@ Chespin evolves into [Quilladin][1] at Level 16.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -127,7 +128,5 @@ Chespin evolves into [Quilladin][1] at Level 16.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

@@ -9,7 +9,7 @@ Number: 621|
 
 ![][3]![][4]
 ## Description
-Druddigon is a Dragon Pokemob. 
+Druddigon is a Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -58,7 +58,7 @@ Druddigon is a Dragon Pokemob.
 |[Gible][21]|[Gabite][22]|[Garchomp][23]|[Axew][24]| 
 |[Fraxure][25]|[Haxorus][26]|[Deino][27]|[Zweilous][28]| 
 |[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]|[Goodra][32]| 
-|[Swablu][33]|[Vibrava][34]|[Skrelp][35]| 
+|[Skrelp][33]|[Charmeleon][34]|[Swablu][35]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,13 +81,13 @@ Druddigon is a Dragon Pokemob.
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
@@ -100,8 +100,8 @@ Druddigon is a Dragon Pokemob.
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [36]: pokemobList
 [37]: Home

@@ -9,7 +9,7 @@ Number: 184|
 
 ![][3]![][4]
 ## Description
-Azumarill is a Water/Fairy Pokemob. 
+Azumarill is a Water/Fairy Pokémob. 
 Azumarill evolves from [Marill][2].
 
 ## Natural Moves List
@@ -81,8 +81,8 @@ Azumarill evolves from [Marill][2].
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen

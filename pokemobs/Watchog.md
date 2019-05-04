@@ -9,7 +9,7 @@ Number: 505|
 
 ![][3]![][4]
 ## Description
-Watchog is a Normal Pokemob. 
+Watchog is a Normal Pokémob. 
 Watchog evolves from [Patrat][2].
 
 ## Natural Moves List
@@ -61,13 +61,13 @@ Watchog evolves from [Patrat][2].
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Oshawott][17]|[Dewott][18]|[Samurott][19]|[Patrat][2]| 
-|[Cyndaquil][20]|[Sentret][21]| 
+|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lillipup
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
@@ -89,6 +89,5 @@ Watchog evolves from [Patrat][2].
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

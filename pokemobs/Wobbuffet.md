@@ -9,7 +9,7 @@ Number: 202|
 
 ![][3]![][4]
 ## Description
-Wobbuffet is a Psychic Pokemob. 
+Wobbuffet is a Psychic Pokémob. 
 Wobbuffet evolves from [Wynaut][5].
 
 ## Natural Moves List

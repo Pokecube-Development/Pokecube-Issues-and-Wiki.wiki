@@ -9,8 +9,10 @@ Number: 343|
 
 ![][3]![][4]
 ## Description
-Baltoy is a Ground/Psychic Pokemob. 
-Baltoy evolves into [Claydol][1] at Level 36. 
+Baltoy is a Ground/Psychic Pokémob. 
+Baltoy evolves into [Claydol][1]:
+-  At Level 36.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

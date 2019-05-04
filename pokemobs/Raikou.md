@@ -9,7 +9,7 @@ Number: 243|
 
 ![][3]![][4]
 ## Description
-Raikou is a Electric Pokemob. 
+Raikou is a Electric Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

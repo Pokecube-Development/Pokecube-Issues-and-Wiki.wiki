@@ -9,8 +9,11 @@ Number: 207|
 
 ![][3]![][4]
 ## Description
-Gligar is a Ground/Flying Pokemob. 
-Gligar evolves into [Gliscor][5] when given a Iron Pickaxe. 
+Gligar is a Ground/Flying Pokémob. 
+Gligar evolves into [Gliscor][5]:
+-  When given a Iron Pickaxe.
+-  During Night.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

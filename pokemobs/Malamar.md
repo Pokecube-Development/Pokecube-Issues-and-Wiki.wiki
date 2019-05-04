@@ -9,7 +9,7 @@ Number: 687|
 
 ![][3]![][4]
 ## Description
-Malamar is a Dark/Psychic Pokemob. 
+Malamar is a Dark/Psychic Pokémob. 
 Malamar evolves from [Inkay][2].
 
 ## Natural Moves List
@@ -53,20 +53,19 @@ Malamar evolves from [Inkay][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Remoraid][5]|[Octillery][6]|[Inkay][2]| 
+|[Octillery][5]|[Inkay][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Beach| MushroomIslandShore| Deep Ocean| 
 | Stone Beach| Cold Beach| Ocean| 
 
-[List of Pokemobs][7]-------[Home][8]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Binacle
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Inkay
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Malamar.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MalamarS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
-[7]: pokemobList
-[8]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
+[6]: pokemobList
+[7]: Home

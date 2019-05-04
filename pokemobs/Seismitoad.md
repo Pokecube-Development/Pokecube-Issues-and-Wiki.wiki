@@ -9,7 +9,7 @@ Number: 537|
 
 ![][3]![][4]
 ## Description
-Seismitoad is a Water/Ground Pokemob. 
+Seismitoad is a Water/Ground Pokémob. 
 Seismitoad evolves from [Palpitoad][2].
 
 ## Natural Moves List

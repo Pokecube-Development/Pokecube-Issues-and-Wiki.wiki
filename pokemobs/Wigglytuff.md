@@ -9,7 +9,7 @@ Number: 040|
 
 ![][3]![][4]
 ## Description
-Wigglytuff is a Normal/Fairy Pokemob. 
+Wigglytuff is a Normal/Fairy Pokémob. 
 Wigglytuff evolves from [Jigglypuff][2].
 
 ## Natural Moves List

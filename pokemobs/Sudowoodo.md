@@ -9,7 +9,7 @@ Number: 185|
 
 ![][3]![][4]
 ## Description
-Sudowoodo is a Rock Pokemob. 
+Sudowoodo is a Rock Pokémob. 
 Sudowoodo evolves from [Bonsly][5].
 
 ## Natural Moves List

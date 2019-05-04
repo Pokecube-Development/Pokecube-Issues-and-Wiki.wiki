@@ -9,8 +9,10 @@ Number: 600|
 
 ![][3]![][4]
 ## Description
-Klang is a Steel Pokemob. 
-Klang evolves into [Klinklang][1] at Level 49. Klang evolves from [Klink][2].
+Klang is a Steel Pokémob. 
+Klang evolves into [[Klink][2]lang][1]:
+-  At Level 49.
+Klang evolves from [Klink][2].
 
 ## Natural Moves List
 | Level | Move | 

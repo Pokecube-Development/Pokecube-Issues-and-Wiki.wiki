@@ -9,8 +9,10 @@ Number: 058|
 
 ![][3]![][4]
 ## Description
-Growlithe is a Fire Pokemob. 
-Growlithe evolves into [Arcanine][1] when given a Fire Stone. 
+Growlithe is a Fire Pokémob. 
+Growlithe evolves into [Arcanine][1]:
+-  When given a Fire Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

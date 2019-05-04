@@ -9,8 +9,10 @@ Number: 046|
 
 ![][3]![][4]
 ## Description
-Paras is a Bug/Grass Pokemob. 
-Paras evolves into [Parasect][1] at Level 24. 
+Paras is a Bug/Grass Pokémob. 
+Paras evolves into [Parasect][1]:
+-  At Level 24.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

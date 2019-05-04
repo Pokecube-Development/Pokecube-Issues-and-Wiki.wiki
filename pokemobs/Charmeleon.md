@@ -9,8 +9,10 @@ Number: 005|
 
 ![][3]![][4]
 ## Description
-Charmeleon is a Fire Pokemob. 
-Charmeleon evolves into [Charizard][1] at Level 36. Charmeleon evolves from [Charmander][2].
+Charmeleon is a Fire Pokémob. 
+Charmeleon evolves into [Charizard][1]:
+-  At Level 36.
+Charmeleon evolves from [Charmander][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,9 +55,16 @@ Charmeleon evolves into [Charizard][1] at Level 36. Charmeleon evolves from [Cha
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Charmander][2]|[Charizard][1]|[Slowpoke][5]|[Slowbro][6]| 
-|[Slowbro][7]|[Treecko][8]|[Grovyle][9]|[Sceptile][10]| 
-|[Sceptile][11]|[Swablu][12]|[Kecleon][13]|[Deino][14]| 
-|[Helioptile][15]|[Heliolisk][16]| 
+|[Slowbro][7]|[Horsea][8]|[Seadra][9]|[Gyarados][10]| 
+|[Dratini][11]|[Dragonair][12]|[Dragonite][13]|[Kingdra][14]| 
+|[Treecko][15]|[Grovyle][16]|[Sceptile][17]|[Sceptile][18]| 
+|[Flygon][19]|[Altaria][20]|[Altaria][21]|[Milotic][22]| 
+|[Kecleon][23]|[Bagon][24]|[Shelgon][25]|[Salamence][26]| 
+|[Salamence][27]|[Gible][28]|[Gabite][29]|[Garchomp][30]| 
+|[Axew][31]|[Fraxure][32]|[Haxorus][33]|[Druddigon][34]| 
+|[Deino][35]|[Zweilous][36]|[Hydreigon][37]|[Skrelp][38]| 
+|[Dragalge][39]|[Helioptile][40]|[Heliolisk][41]|[Sliggoo][42]| 
+|[Goodra][43]|[Swablu][44]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -66,7 +75,7 @@ Charmeleon evolves into [Charizard][1] at Level 36. Charmeleon evolves from [Cha
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][17]-------[Home][18]
+[List of Pokemobs][45]-------[Home][46]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmander
@@ -75,14 +84,42 @@ Charmeleon evolves into [Charizard][1] at Level 36. Charmeleon evolves from [Cha
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
-[17]: pokemobList
-[18]: Home
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dratini
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonair
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[45]: pokemobList
+[46]: Home

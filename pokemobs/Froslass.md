@@ -9,7 +9,7 @@ Number: 478|
 
 ![][3]![][4]
 ## Description
-Froslass is a Ice/Ghost Pokemob. 
+Froslass is a Ice/Ghost Pokémob. 
 Froslass evolves from [Snorunt][5].
 
 ## Natural Moves List

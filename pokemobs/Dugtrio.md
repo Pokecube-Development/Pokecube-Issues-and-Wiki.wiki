@@ -9,7 +9,7 @@ Number: 051|
 
 ![][3]![][4]
 ## Description
-Dugtrio is a Ground Pokemob. 
+Dugtrio is a Ground Pokémob. 
 Dugtrio evolves from [Diglett][2].
 
 ## Natural Moves List
@@ -53,7 +53,7 @@ Dugtrio evolves from [Diglett][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Diglett][2]|[Diglett][5]|[Dugtrio][6]|[Drilbur][7]| 
+|[Diglett][5]|[Diglett][2]|[Dugtrio][6]|[Drilbur][7]| 
 |[Excadrill][8]| 
 ## Biomes Found in
 |  |  |  |  |

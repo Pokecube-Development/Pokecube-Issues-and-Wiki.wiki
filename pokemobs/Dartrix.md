@@ -9,8 +9,10 @@ Number: 723|
 
 ![][3]![][4]
 ## Description
-Dartrix is a Grass/Flying Pokemob. 
-Dartrix evolves into [Decidueye][1] at Level 34. Dartrix evolves from [Rowlet][2].
+Dartrix is a Grass/Flying Pokémob. 
+Dartrix evolves into [Decidueye][1]:
+-  At Level 34.
+Dartrix evolves from [Rowlet][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,7 +51,7 @@ Dartrix evolves into [Decidueye][1] at Level 34. Dartrix evolves from [Rowlet][2
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Rowlet][2]|[Decidueye][1]| 
+|[Decidueye][1]|[Rowlet][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

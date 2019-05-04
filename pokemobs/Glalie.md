@@ -9,7 +9,7 @@ Number: 362|
 
 ![][3]![][4]
 ## Description
-Glalie is a Ice Pokemob. 
+Glalie is a Ice Pokémob. 
 Glalie evolves from [Snorunt][2].
 
 ## Natural Moves List

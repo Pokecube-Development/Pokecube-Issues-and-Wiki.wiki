@@ -9,7 +9,7 @@ Number: 493|
 
 ![][3]![][4]
 ## Description
-Arceus is a Normal Pokemob. 
+Arceus is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

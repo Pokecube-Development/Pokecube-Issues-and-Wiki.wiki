@@ -9,8 +9,10 @@ Number: 425|
 
 ![][3]![][4]
 ## Description
-Drifloon is a Ghost/Flying Pokemob. 
-Drifloon evolves into [Drifblim][1] at Level 28. 
+Drifloon is a Ghost/Flying Pokémob. 
+Drifloon evolves into [Drifblim][1]:
+-  At Level 28.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

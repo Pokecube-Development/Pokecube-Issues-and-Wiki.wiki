@@ -9,8 +9,10 @@ Number: 554|
 
 ![][3]![][4]
 ## Description
-Darumaka is a Fire Pokemob. 
-Darumaka evolves into [Darmanitan][1] at Level 35. 
+Darumaka is a Fire Pokémob. 
+Darumaka evolves into [Darmanitan][1]:
+-  At Level 35.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

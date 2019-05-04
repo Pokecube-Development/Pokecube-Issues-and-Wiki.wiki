@@ -9,7 +9,7 @@ Number: 771|
 
 ![][3]![][4]
 ## Description
-Pyukumuku is a Water Pokemob. 
+Pyukumuku is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

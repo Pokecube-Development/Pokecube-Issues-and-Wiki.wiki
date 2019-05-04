@@ -9,7 +9,7 @@ Number: 484|
 
 ![][3]![][4]
 ## Description
-Palkia is a Water/Dragon Pokemob. 
+Palkia is a Water/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

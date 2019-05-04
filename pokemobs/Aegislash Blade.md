@@ -9,7 +9,7 @@ Number: 681|
 
 ![][3]![][4]
 ## Description
-Aegislash is a Steel/Ghost Pokemob. 
+Aegislash is a Steel/Ghost Pokémob. 
 Aegislash evolves from [Doublade][2].
 
 ## Natural Moves List

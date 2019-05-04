@@ -9,7 +9,7 @@ Number: 310|
 
 ![][3]![][4]
 ## Description
-Manectric is a Electric Pokemob. 
+Manectric is a Electric Pokémob. 
 Manectric evolves from [Electrike][2].
 
 ## Natural Moves List

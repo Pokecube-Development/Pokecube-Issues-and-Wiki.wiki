@@ -9,7 +9,7 @@ Number: 334|
 
 ![][3]![][4]
 ## Description
-Altaria is a Dragon/Flying Pokemob. 
+Altaria is a Dragon/Flying Pokémob. 
 Altaria evolves from [Swablu][2].
 
 ## Natural Moves List
@@ -66,7 +66,7 @@ Altaria evolves from [Swablu][2].
 |[Gabite][21]|[Garchomp][22]|[Axew][23]|[Fraxure][24]| 
 |[Haxorus][25]|[Druddigon][26]|[Deino][27]|[Zweilous][28]| 
 |[Hydreigon][29]|[Dragalge][30]|[Sliggoo][31]|[Goodra][32]| 
-|[Swablu][2]|[Vibrava][33]|[Skrelp][34]| 
+|[Skrelp][33]|[Charmeleon][34]|[Swablu][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -102,8 +102,8 @@ Altaria evolves from [Swablu][2].
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
@@ -117,8 +117,8 @@ Altaria evolves from [Swablu][2].
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
 [35]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20Mega.png
 [36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Altaria%20MegaS.png
 [37]: pokemobList

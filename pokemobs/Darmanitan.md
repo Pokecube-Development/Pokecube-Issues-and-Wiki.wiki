@@ -9,7 +9,7 @@ Number: 555|
 
 ![][3]![][4]
 ## Description
-Darmanitan is a Fire/Psychic Pokemob. 
+Darmanitan is a Fire/Psychic Pokémob. 
 Darmanitan evolves from [Darumaka][2].
 
 ## Natural Moves List

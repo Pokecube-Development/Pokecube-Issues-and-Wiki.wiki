@@ -9,7 +9,7 @@ Number: 248|
 
 ![][3]![][4]
 ## Description
-Tyranitar is a Rock/Dark Pokemob. 
+Tyranitar is a Rock/Dark Pokémob. 
 Tyranitar evolves from [Pupitar][2].
 
 ## Natural Moves List
@@ -64,7 +64,7 @@ Tyranitar evolves from [Pupitar][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Donphan][5]|[Larvitar][6]|[Pupitar][2]| 
+|[Phanpy][5]|[Donphan][6]|[Larvitar][7]|[Pupitar][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,17 +77,18 @@ Tyranitar evolves from [Pupitar][2].
 | |
 | --- |
 | Type: Rock/Dark |
-![][7]![][8]
+![][8]![][9]
 
-[List of Pokemobs][9]-------[Home][10]
+[List of Pokemobs][10]-------[Home][11]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lugia
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pupitar
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tyranitar.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/TyranitarS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Donphan
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvitar
-[7]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tyranitar%20Mega.png
-[8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tyranitar%20MegaS.png
-[9]: pokemobList
-[10]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phanpy
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Donphan
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvitar
+[8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tyranitar%20Mega.png
+[9]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Tyranitar%20MegaS.png
+[10]: pokemobList
+[11]: Home

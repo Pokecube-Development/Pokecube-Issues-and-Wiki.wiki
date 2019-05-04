@@ -9,8 +9,11 @@ Number: 440|
 
 ![][3]![][4]
 ## Description
-Happiny is a Normal Pokemob. 
-Happiny evolves into [Chansey][5] when given a Oval Stone. 
+Happiny is a Normal Pokémob. 
+Happiny evolves into [Chansey][5]:
+-  When given a Oval Stone.
+-  During the day.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

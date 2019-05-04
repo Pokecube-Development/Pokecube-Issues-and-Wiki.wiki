@@ -9,7 +9,7 @@ Number: 571|
 
 ![][3]![][4]
 ## Description
-Zoroark is a Dark Pokemob. 
+Zoroark is a Dark Pokémob. 
 Zoroark evolves from [Zorua][2].
 
 ## Natural Moves List
@@ -72,8 +72,8 @@ Zoroark evolves from [Zorua][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zorua
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zoroark.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ZoroarkS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee

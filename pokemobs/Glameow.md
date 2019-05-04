@@ -9,8 +9,10 @@ Number: 431|
 
 ![][3]![][4]
 ## Description
-Glameow is a Normal Pokemob. 
-Glameow evolves into [Purugly][1] at Level 38. 
+Glameow is a Normal Pokémob. 
+Glameow evolves into [Purugly][1]:
+-  At Level 38.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,10 +66,10 @@ Glameow evolves into [Purugly][1] at Level 38.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Honchkrow
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Glameow.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GlameowS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty

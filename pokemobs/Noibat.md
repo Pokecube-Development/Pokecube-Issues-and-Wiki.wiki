@@ -9,8 +9,10 @@ Number: 714|
 
 ![][3]![][4]
 ## Description
-Noibat is a Flying/Dragon Pokemob. 
-Noibat evolves into [Noivern][1] at Level 48. 
+Noibat is a Flying/Dragon Pokémob. 
+Noibat evolves into [Noivern][1]:
+-  At Level 48.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

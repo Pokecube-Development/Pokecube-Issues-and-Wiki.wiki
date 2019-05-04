@@ -9,7 +9,7 @@ Number: 026|
 
 ![][3]![][4]
 ## Description
-Raichu is a Electric Pokemob. 
+Raichu is a Electric Pokémob. 
 Raichu evolves from [Pikachu][2].
 
 ## Natural Moves List

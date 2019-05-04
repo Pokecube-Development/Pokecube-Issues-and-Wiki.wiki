@@ -9,7 +9,7 @@ Number: 470|
 
 ![][3]![][4]
 ## Description
-Leafeon is a Grass Pokemob. 
+Leafeon is a Grass Pokémob. 
 Leafeon evolves from [Eevee][5].
 
 ## Natural Moves List
@@ -67,8 +67,8 @@ Leafeon evolves from [Eevee][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Leafeon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/LeafeonS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vaporeon

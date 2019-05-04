@@ -9,8 +9,10 @@ Number: 276|
 
 ![][3]![][4]
 ## Description
-Taillow is a Normal/Flying Pokemob. 
-Taillow evolves into [Swellow][1] at Level 22. 
+Taillow is a Normal/Flying Pokémob. 
+Taillow evolves into [Swellow][1]:
+-  At Level 22.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

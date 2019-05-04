@@ -9,7 +9,7 @@ Number: 773|
 
 ![][3]![][4]
 ## Description
-Silvally is a Normal Pokemob. 
+Silvally is a Normal Pokémob. 
 Silvally evolves from [Type: Null][2].
 
 ## Natural Moves List

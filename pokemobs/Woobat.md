@@ -9,8 +9,10 @@ Number: 527|
 
 ![][3]![][4]
 ## Description
-Woobat is a Psychic/Flying Pokemob. 
-Woobat evolves into [Swoobat][1] when given a Air. 
+Woobat is a Psychic/Flying Pokémob. 
+Woobat evolves into [Swoobat][1]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

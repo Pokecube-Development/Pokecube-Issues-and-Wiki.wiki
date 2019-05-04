@@ -9,7 +9,7 @@ Number: 144|
 
 ![][3]![][4]
 ## Description
-Articuno is a Ice/Flying Pokemob. 
+Articuno is a Ice/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

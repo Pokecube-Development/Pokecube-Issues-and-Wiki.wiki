@@ -9,7 +9,7 @@ Number: 699|
 
 ![][3]![][4]
 ## Description
-Aurorus is a Rock/Ice Pokemob. 
+Aurorus is a Rock/Ice Pokémob. 
 Aurorus evolves from [Amaura][2].
 
 ## Natural Moves List

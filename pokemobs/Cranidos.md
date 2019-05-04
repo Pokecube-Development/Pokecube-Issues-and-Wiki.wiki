@@ -9,8 +9,10 @@ Number: 408|
 
 ![][3]![][4]
 ## Description
-Cranidos is a Rock Pokemob. 
-Cranidos evolves into [Rampardos][1] at Level 30. 
+Cranidos is a Rock Pokémob. 
+Cranidos evolves into [Rampardos][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

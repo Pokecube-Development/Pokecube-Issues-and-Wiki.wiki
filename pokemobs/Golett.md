@@ -9,8 +9,10 @@ Number: 622|
 
 ![][3]![][4]
 ## Description
-Golett is a Ground/Ghost Pokemob. 
-Golett evolves into [Golurk][1] at Level 43. 
+Golett is a Ground/Ghost Pokémob. 
+Golett evolves into [Golurk][1]:
+-  At Level 43.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 168|
 
 ![][3]![][4]
 ## Description
-Ariados is a Bug/Poison Pokemob. 
+Ariados is a Bug/Poison Pokémob. 
 Ariados evolves from [Spinarak][2].
 
 ## Natural Moves List

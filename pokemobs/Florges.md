@@ -9,7 +9,7 @@ Number: 671|
 
 ![][3]![][4]
 ## Description
-Florges is a Fairy Pokemob. 
+Florges is a Fairy Pokémob. 
 Florges evolves from [Floette][2].
 
 ## Natural Moves List
@@ -58,13 +58,12 @@ Florges evolves from [Floette][2].
 |[Lilligant][45]|[Ferroseed][46]|[Ferrothorn][47]|[Chespin][48]| 
 |[Quilladin][49]|[Chesnaught][50]|[Flabebe][51]|[Floette][2]| 
 |[Phantump][52]|[Trevenant][53]|[Pumpkaboo][54]|[Gourgeist][55]| 
-|[Gloom][56]|[Cleffa][57]|[Oddish][58]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | flower| 
 
-[List of Pokemobs][59]-------[Home][60]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skiddo
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
@@ -91,8 +90,8 @@ Florges evolves from [Floette][2].
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -121,8 +120,5 @@ Florges evolves from [Floette][2].
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
-[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[59]: pokemobList
-[60]: Home
+[56]: pokemobList
+[57]: Home

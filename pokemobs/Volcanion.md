@@ -9,7 +9,7 @@ Number: 721|
 
 ![][3]![][4]
 ## Description
-Volcanion is a Fire/Water Pokemob. 
+Volcanion is a Fire/Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

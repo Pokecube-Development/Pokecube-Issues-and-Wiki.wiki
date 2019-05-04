@@ -9,8 +9,10 @@ Number: 167|
 
 ![][3]![][4]
 ## Description
-Spinarak is a Bug/Poison Pokemob. 
-Spinarak evolves into [Ariados][1] at Level 22. 
+Spinarak is a Bug/Poison Pokémob. 
+Spinarak evolves into [Ariados][1]:
+-  At Level 22.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 339|
 
 ![][3]![][4]
 ## Description
-Barboach is a Water/Ground Pokemob. 
-Barboach evolves into [Whiscash][1] at Level 30. 
+Barboach is a Water/Ground Pokémob. 
+Barboach evolves into [Whiscash][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,14 +51,14 @@ Barboach evolves into [Whiscash][1] at Level 30.
 |[Sharpedo][13]|[Whiscash][1]|[Feebas][14]|[Huntail][15]| 
 |[Gorebyss][16]|[Relicanth][17]|[Luvdisc][18]|[Finneon][19]| 
 |[Finneon][20]|[Lumineon][21]|[Basculin][22]|[Alomomola][23]| 
-|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]| 
+|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]|[Clamperl][27]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| Swampland M| Swampland| 
 | lake| 
 
-[List of Pokemobs][27]-------[Home][28]
+[List of Pokemobs][28]-------[Home][29]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Solrock
@@ -84,5 +86,6 @@ Barboach evolves into [Whiscash][1] at Level 30.
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[27]: pokemobList
-[28]: Home
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[28]: pokemobList
+[29]: Home

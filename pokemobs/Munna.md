@@ -9,8 +9,10 @@ Number: 517|
 
 ![][3]![][4]
 ## Description
-Munna is a Psychic Pokemob. 
-Munna evolves into [Musharna][1] when given a Moon Stone. 
+Munna is a Psychic Pokémob. 
+Munna evolves into [Musharna][1]:
+-  When given a Moon Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

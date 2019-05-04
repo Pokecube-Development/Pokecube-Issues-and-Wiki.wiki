@@ -9,7 +9,7 @@ Number: 241|
 
 ![][3]![][4]
 ## Description
-Miltank is a Normal Pokemob. 
+Miltank is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

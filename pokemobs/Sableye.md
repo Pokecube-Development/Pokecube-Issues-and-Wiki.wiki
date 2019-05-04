@@ -9,7 +9,7 @@ Number: 302|
 
 ![][3]![][4]
 ## Description
-Sableye is a Dark/Ghost Pokemob. 
+Sableye is a Dark/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

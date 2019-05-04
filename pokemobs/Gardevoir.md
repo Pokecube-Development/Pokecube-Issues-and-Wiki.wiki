@@ -9,7 +9,7 @@ Number: 282|
 
 ![][3]![][4]
 ## Description
-Gardevoir is a Psychic/Fairy Pokemob. 
+Gardevoir is a Psychic/Fairy Pokémob. 
 Gardevoir evolves from [Kirlia][2].
 
 ## Natural Moves List
@@ -68,7 +68,7 @@ Gardevoir evolves from [Kirlia][2].
 |[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
 |[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Ralts][12]| 
 |[Kirlia][2]|[Gothita][13]|[Gothorita][14]|[Gothitelle][15]| 
-|[Gallade][16]|[Smoochum][17]|[Mime Jr.][18]| 
+|[Mime Jr.][16]|[Abra][17]|[Gallade][18]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -97,9 +97,9 @@ Gardevoir evolves from [Kirlia][2].
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gallade
 [19]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gardevoir%20Mega.png
 [20]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gardevoir%20MegaS.png
 [21]: pokemobList

@@ -9,8 +9,10 @@ Number: 605|
 
 ![][3]![][4]
 ## Description
-Elgyem is a Psychic Pokemob. 
-Elgyem evolves into [Beheeyem][1] at Level 42. 
+Elgyem is a Psychic Pokémob. 
+Elgyem evolves into [Beheeyem][1]:
+-  At Level 42.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

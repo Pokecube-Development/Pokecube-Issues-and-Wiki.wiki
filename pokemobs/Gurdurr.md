@@ -9,8 +9,10 @@ Number: 533|
 
 ![][3]![][4]
 ## Description
-Gurdurr is a Fighting Pokemob. 
-Gurdurr evolves into [Conkeldurr][1] when given a Air. Gurdurr evolves from [Timburr][2].
+Gurdurr is a Fighting Pokémob. 
+Gurdurr evolves into [Conkeldurr][1]:
+-  After being traded.
+Gurdurr evolves from [Timburr][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -51,10 +53,10 @@ Gurdurr evolves into [Conkeldurr][1] when given a Air. Gurdurr evolves from [Tim
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Tyrogue][10]|[Combusken][11]|[Blaziken][12]| 
-|[Breloom][13]|[Makuhita][14]|[Hariyama][15]|[Meditite][16]| 
-|[Medicham][17]|[Timburr][2]|[Conkeldurr][1]|[Throh][18]| 
-|[Sawk][19]|[Mienfoo][20]|[Mienshao][21]|[Hawlucha][22]| 
+|[Hitmonchan][9]|[Blaziken][10]|[Breloom][11]|[Makuhita][12]| 
+|[Hariyama][13]|[Meditite][14]|[Medicham][15]|[Timburr][2]| 
+|[Conkeldurr][1]|[Throh][16]|[Sawk][17]|[Mienfoo][18]| 
+|[Mienshao][19]|[Hawlucha][20]|[Combusken][21]|[Meditite][22]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,18 +76,18 @@ Gurdurr evolves into [Conkeldurr][1] when given a Air. Gurdurr evolves from [Tim
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
 [23]: pokemobList
 [24]: Home

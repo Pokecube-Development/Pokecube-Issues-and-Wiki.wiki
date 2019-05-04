@@ -9,8 +9,10 @@ Number: 098|
 
 ![][3]![][4]
 ## Description
-Krabby is a Water Pokemob. 
-Krabby evolves into [Kingler][1] at Level 29. 
+Krabby is a Water Pokémob. 
+Krabby evolves into [Kingler][1]:
+-  At Level 29.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +53,7 @@ Krabby evolves into [Kingler][1] at Level 29.
 | --- | --- | --- | --- |
 |[Slowbro][5]|[Slowbro][6]|[Kingler][1]|[Corphish][7]| 
 |[Crawdaunt][8]|[Dwebble][9]|[Crustle][10]|[Binacle][11]| 
-|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]|[Slowpoke][15]| 
+|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,7 +61,7 @@ Krabby evolves into [Kingler][1] at Level 29.
 | Stone Beach| Cold Beach| Ocean| lake| 
 | cave| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][15]-------[Home][16]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hypno
@@ -75,6 +77,5 @@ Krabby evolves into [Kingler][1] at Level 29.
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: pokemobList
-[17]: Home
+[15]: pokemobList
+[16]: Home

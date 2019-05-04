@@ -9,8 +9,10 @@ Number: 624|
 
 ![][3]![][4]
 ## Description
-Pawniard is a Dark/Steel Pokemob. 
-Pawniard evolves into [Bisharp][1] at Level 52. 
+Pawniard is a Dark/Steel Pokémob. 
+Pawniard evolves into [Bisharp][1]:
+-  At Level 52.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

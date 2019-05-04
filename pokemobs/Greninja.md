@@ -9,7 +9,7 @@ Number: 658|
 
 ![][3]![][4]
 ## Description
-Greninja is a Water/Dark Pokemob. 
+Greninja is a Water/Dark Pokémob. 
 Greninja evolves from [Frogadier][2].
 
 ## Natural Moves List

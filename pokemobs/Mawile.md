@@ -9,7 +9,7 @@ Number: 303|
 
 ![][3]![][4]
 ## Description
-Mawile is a Steel/Fairy Pokemob. 
+Mawile is a Steel/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

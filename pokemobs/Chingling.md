@@ -9,8 +9,11 @@ Number: 433|
 
 ![][3]![][4]
 ## Description
-Chingling is a Psychic Pokemob. 
-Chingling evolves into [Chimecho][5] when given a Air. 
+Chingling is a Psychic Pokémob. 
+Chingling evolves into [Chimecho][5]:
+-  When Happy.
+-  During Night.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

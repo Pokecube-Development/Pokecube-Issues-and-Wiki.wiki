@@ -9,7 +9,7 @@ Number: 486|
 
 ![][3]![][4]
 ## Description
-Regigigas is a Normal Pokemob. 
+Regigigas is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

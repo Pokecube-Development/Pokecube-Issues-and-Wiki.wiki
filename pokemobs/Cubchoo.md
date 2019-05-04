@@ -9,8 +9,10 @@ Number: 613|
 
 ![][3]![][4]
 ## Description
-Cubchoo is a Ice Pokemob. 
-Cubchoo evolves into [Beartic][1] at Level 37. 
+Cubchoo is a Ice Pokémob. 
+Cubchoo evolves into [Beartic][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

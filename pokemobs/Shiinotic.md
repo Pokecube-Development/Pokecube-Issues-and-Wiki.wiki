@@ -9,7 +9,7 @@ Number: 756|
 
 ![][3]![][4]
 ## Description
-Shiinotic is a Grass/Fairy Pokemob. 
+Shiinotic is a Grass/Fairy Pokémob. 
 Shiinotic evolves from [Morelull][2].
 
 ## Natural Moves List

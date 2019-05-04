@@ -9,8 +9,10 @@ Number: 081|
 
 ![][3]![][4]
 ## Description
-Magnemite is a Electric/Steel Pokemob. 
-Magnemite evolves into [Magneton][1] at Level 30. 
+Magnemite is a Electric/Steel Pokémob. 
+Magnemite evolves into [Magneton][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

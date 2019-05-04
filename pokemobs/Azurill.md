@@ -9,8 +9,10 @@ Number: 298|
 
 ![][3]![][4]
 ## Description
-Azurill is a Normal/Fairy Pokemob. 
-Azurill evolves into [Marill][5] when given a Air. 
+Azurill is a Normal/Fairy Pokémob. 
+Azurill evolves into [Marill][5]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -60,15 +62,15 @@ Azurill evolves into [Marill][5] when given a Air.
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Marill
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rattata
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raticate%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandshrew%20Alola
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sandslash%20Alola
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranF
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen

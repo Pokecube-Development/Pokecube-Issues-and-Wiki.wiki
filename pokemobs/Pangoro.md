@@ -9,7 +9,7 @@ Number: 675|
 
 ![][3]![][4]
 ## Description
-Pangoro is a Fighting/Dark Pokemob. 
+Pangoro is a Fighting/Dark Pokémob. 
 Pangoro evolves from [Pancham][2].
 
 ## Natural Moves List

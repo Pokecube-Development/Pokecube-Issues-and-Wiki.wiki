@@ -9,8 +9,10 @@ Number: 077|
 
 ![][3]![][4]
 ## Description
-Ponyta is a Fire Pokemob. 
-Ponyta evolves into [Rapidash][1] at Level 40. 
+Ponyta is a Fire Pokémob. 
+Ponyta evolves into [Rapidash][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

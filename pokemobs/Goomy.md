@@ -9,8 +9,10 @@ Number: 704|
 
 ![][3]![][4]
 ## Description
-Goomy is a Dragon Pokemob. 
-Goomy evolves into [Sliggoo][1] at Level 40. 
+Goomy is a Dragon Pokémob. 
+Goomy evolves into [Sliggoo][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -54,8 +56,8 @@ Goomy evolves into [Sliggoo][1] at Level 40.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Goomy.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GoomyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gulpin
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swalot
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform

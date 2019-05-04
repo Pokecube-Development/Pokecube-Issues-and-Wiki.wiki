@@ -9,7 +9,7 @@ Number: 617|
 
 ![][3]![][4]
 ## Description
-Accelgor is a Bug Pokemob. 
+Accelgor is a Bug Pokémob. 
 Accelgor evolves from [Shelmet][2].
 
 ## Natural Moves List

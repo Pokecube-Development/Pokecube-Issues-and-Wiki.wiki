@@ -9,8 +9,10 @@ Number: 682|
 
 ![][3]![][4]
 ## Description
-Spritzee is a Fairy Pokemob. 
-Spritzee evolves into [Aromatisse][1] when given a Air. 
+Spritzee is a Fairy Pokémob. 
+Spritzee evolves into [Aromatisse][1]:
+-  After being traded.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 664|
 
 ![][3]![][4]
 ## Description
-Scatterbug is a Bug Pokemob. 
-Scatterbug evolves into [Spewpa][1] at Level 9. 
+Scatterbug is a Bug Pokémob. 
+Scatterbug evolves into [Spewpa][1]:
+-  At Level 9.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -36,13 +38,13 @@ Scatterbug evolves into [Spewpa][1] at Level 9.
 |[Genesect][53]|[Spewpa][1]|[Vivillon][54]|[Vivillon][55]| 
 |[Vivillon][56]|[Vivillon][57]|[Vivillon][58]|[Vivillon][59]| 
 |[Vivillon][60]|[Vivillon][61]|[Vivillon][62]|[Vivillon][63]| 
-|[Vivillon][64]|[Vivillon][65]| 
+|[Vivillon][64]|[Vivillon][65]|[Venonat][66]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | all| 
 
-[List of Pokemobs][66]-------[Home][67]
+[List of Pokemobs][67]-------[Home][68]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
@@ -97,17 +99,18 @@ Scatterbug evolves into [Spewpa][1] at Level 9.
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvesta
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volcarona
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Highplains
-[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Modern
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sun
-[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Monsoon
-[59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20IcySnow
-[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Elegant
-[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20End
-[62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Hell
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Hell
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20End
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sandstorm
+[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Elegant
+[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Ocean
+[59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Modern
+[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Highplains
+[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
+[62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sun
 [63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Polar
-[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sandstorm
-[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Ocean
-[66]: pokemobList
-[67]: Home
+[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20IcySnow
+[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Monsoon
+[66]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[67]: pokemobList
+[68]: Home

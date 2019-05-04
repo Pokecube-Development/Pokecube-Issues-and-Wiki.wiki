@@ -9,7 +9,7 @@ Number: 700|
 
 ![][3]![][4]
 ## Description
-Sylveon is a Fairy Pokemob. 
+Sylveon is a Fairy Pokémob. 
 Sylveon evolves from [Eevee][5].
 
 ## Natural Moves List
@@ -66,10 +66,10 @@ Sylveon evolves from [Eevee][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sylveon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SylveonS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vaporeon
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jolteon
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flareon

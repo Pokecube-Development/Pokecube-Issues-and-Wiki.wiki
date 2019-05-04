@@ -9,7 +9,7 @@ Number: 078|
 
 ![][3]![][4]
 ## Description
-Rapidash is a Fire Pokemob. 
+Rapidash is a Fire Pokémob. 
 Rapidash evolves from [Ponyta][2].
 
 ## Natural Moves List

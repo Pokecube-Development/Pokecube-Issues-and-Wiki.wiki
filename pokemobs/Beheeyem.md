@@ -9,7 +9,7 @@ Number: 606|
 
 ![][3]![][4]
 ## Description
-Beheeyem is a Psychic Pokemob. 
+Beheeyem is a Psychic Pokémob. 
 Beheeyem evolves from [Elgyem][2].
 
 ## Natural Moves List

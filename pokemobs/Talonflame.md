@@ -9,7 +9,7 @@ Number: 663|
 
 ![][3]![][4]
 ## Description
-Talonflame is a Fire/Flying Pokemob. 
+Talonflame is a Fire/Flying Pokémob. 
 Talonflame evolves from [Fletchinder][2].
 
 ## Natural Moves List
@@ -63,6 +63,7 @@ Talonflame evolves from [Fletchinder][2].
 |[Sigilyph][41]|[Archen][42]|[Archeops][43]|[Ducklett][44]| 
 |[Swanna][45]|[Rufflet][46]|[Braviary][47]|[Vullaby][48]| 
 |[Mandibuzz][49]|[Fletchling][50]|[Fletchinder][2]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -71,7 +72,7 @@ Talonflame evolves from [Fletchinder][2].
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
@@ -124,5 +125,6 @@ Talonflame evolves from [Fletchinder][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mandibuzz
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchling
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

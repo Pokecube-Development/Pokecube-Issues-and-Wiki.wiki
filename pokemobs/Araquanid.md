@@ -9,7 +9,7 @@ Number: 752|
 
 ![][3]![][4]
 ## Description
-Araquanid is a Water/Bug Pokemob. 
+Araquanid is a Water/Bug Pokémob. 
 Araquanid evolves from [Dewpider][2].
 
 ## Natural Moves List

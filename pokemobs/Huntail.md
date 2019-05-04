@@ -9,7 +9,7 @@ Number: 367|
 
 ![][3]![][4]
 ## Description
-Huntail is a Water Pokemob. 
+Huntail is a Water Pokémob. 
 Huntail evolves from [Clamperl][2].
 
 ## Natural Moves List
@@ -50,9 +50,9 @@ Huntail evolves from [Clamperl][2].
 |[Goldeen][5]|[Seaking][6]|[Magikarp][7]|[Chinchou][8]| 
 |[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
 |[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Feebas][16]| 
-|[Clamperl][2]|[Gorebyss][1]|[Relicanth][17]|[Luvdisc][18]| 
-|[Finneon][19]|[Finneon][20]|[Lumineon][21]|[Basculin][22]| 
-|[Alomomola][23]|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]| 
+|[Gorebyss][1]|[Relicanth][17]|[Luvdisc][18]|[Finneon][19]| 
+|[Finneon][20]|[Lumineon][21]|[Basculin][22]|[Alomomola][23]| 
+|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]|[Clamperl][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -78,8 +78,8 @@ Huntail evolves from [Clamperl][2].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola

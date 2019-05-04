@@ -9,7 +9,7 @@ Number: 257|
 
 ![][3]![][4]
 ## Description
-Blaziken is a Fire/Fighting Pokemob. 
+Blaziken is a Fire/Fighting Pokémob. 
 Blaziken evolves from [Combusken][2].
 
 ## Natural Moves List
@@ -77,7 +77,7 @@ Blaziken evolves from [Combusken][2].
 |[Archeops][56]|[Ducklett][57]|[Swanna][58]|[Mienfoo][59]| 
 |[Mienshao][60]|[Rufflet][61]|[Braviary][62]|[Vullaby][63]| 
 |[Mandibuzz][64]|[Fletchling][65]|[Fletchinder][66]|[Talonflame][67]| 
-|[Hawlucha][68]|[Tyrogue][69]| 
+|[Hawlucha][68]|[Murkrow][69]|[Meditite][70]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -92,9 +92,9 @@ Blaziken evolves from [Combusken][2].
 | |
 | --- |
 | Type: Fire/Fighting |
-![][70]![][71]
+![][71]![][72]
 
-[List of Pokemobs][72]-------[Home][73]
+[List of Pokemobs][73]-------[Home][74]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mudkip
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
@@ -164,8 +164,9 @@ Blaziken evolves from [Combusken][2].
 [66]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [67]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[70]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20Mega.png
-[71]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20MegaS.png
-[72]: pokemobList
-[73]: Home
+[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
+[71]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20Mega.png
+[72]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blaziken%20MegaS.png
+[73]: pokemobList
+[74]: Home

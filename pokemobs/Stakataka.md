@@ -9,7 +9,7 @@ Number: 805|
 
 ![][3]![][4]
 ## Description
-Stakataka is a Rock/Steel Pokemob. 
+Stakataka is a Rock/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

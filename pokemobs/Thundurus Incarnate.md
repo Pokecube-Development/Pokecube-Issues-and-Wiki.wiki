@@ -9,7 +9,7 @@ Number: 642|
 
 ![][3]![][4]
 ## Description
-Thundurus is a Electric/Flying Pokemob. 
+Thundurus is a Electric/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,7 +9,7 @@ Number: 217|
 
 ![][3]![][4]
 ## Description
-Ursaring is a Normal Pokemob. 
+Ursaring is a Normal Pokémob. 
 Ursaring evolves from [Teddiursa][2].
 
 ## Natural Moves List

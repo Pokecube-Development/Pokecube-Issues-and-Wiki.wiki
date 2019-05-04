@@ -9,7 +9,7 @@ Number: 091|
 
 ![][3]![][4]
 ## Description
-Cloyster is a Water/Ice Pokemob. 
+Cloyster is a Water/Ice Pokémob. 
 Cloyster evolves from [Shellder][2].
 
 ## Natural Moves List

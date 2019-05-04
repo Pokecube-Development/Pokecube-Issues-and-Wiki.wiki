@@ -9,7 +9,7 @@ Number: 368|
 
 ![][3]![][4]
 ## Description
-Gorebyss is a Water Pokemob. 
+Gorebyss is a Water Pokémob. 
 Gorebyss evolves from [Clamperl][5].
 
 ## Natural Moves List
@@ -50,9 +50,9 @@ Gorebyss evolves from [Clamperl][5].
 |[Goldeen][6]|[Seaking][7]|[Magikarp][8]|[Chinchou][9]| 
 |[Lanturn][10]|[Qwilfish][11]|[Remoraid][12]|[Carvanha][13]| 
 |[Sharpedo][14]|[Barboach][15]|[Whiscash][16]|[Feebas][17]| 
-|[Clamperl][5]|[Huntail][2]|[Relicanth][1]|[Luvdisc][18]| 
-|[Finneon][19]|[Finneon][20]|[Lumineon][21]|[Basculin][22]| 
-|[Alomomola][23]|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]| 
+|[Huntail][2]|[Relicanth][1]|[Luvdisc][18]|[Finneon][19]| 
+|[Lumineon][20]|[Basculin][21]|[Alomomola][22]|[Stunfisk][23]| 
+|[Skrelp][24]|[Dragalge][25]|[Finneon][26]|[Clamperl][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,12 +79,12 @@ Gorebyss evolves from [Clamperl][5].
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [27]: pokemobList
 [28]: Home

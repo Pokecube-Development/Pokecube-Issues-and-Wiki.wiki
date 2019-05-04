@@ -9,7 +9,7 @@ Number: 317|
 
 ![][3]![][4]
 ## Description
-Swalot is a Poison Pokemob. 
+Swalot is a Poison Pokémob. 
 Swalot evolves from [Gulpin][2].
 
 ## Natural Moves List
@@ -72,8 +72,8 @@ Swalot evolves from [Gulpin][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Swalot.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SwalotS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grimer
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Muk%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Castform
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor

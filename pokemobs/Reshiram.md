@@ -9,7 +9,7 @@ Number: 643|
 
 ![][3]![][4]
 ## Description
-Reshiram is a Dragon/Fire Pokemob. 
+Reshiram is a Dragon/Fire Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

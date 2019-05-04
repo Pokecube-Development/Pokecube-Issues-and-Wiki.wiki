@@ -9,7 +9,7 @@ Number: 793|
 
 ![][3]![][4]
 ## Description
-Nihilego is a Rock/Poison Pokemob. 
+Nihilego is a Rock/Poison Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

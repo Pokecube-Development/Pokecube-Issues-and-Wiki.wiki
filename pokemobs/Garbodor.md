@@ -9,7 +9,7 @@ Number: 569|
 
 ![][3]![][4]
 ## Description
-Garbodor is a Poison Pokemob. 
+Garbodor is a Poison Pokémob. 
 Garbodor evolves from [Trubbish][2].
 
 ## Natural Moves List

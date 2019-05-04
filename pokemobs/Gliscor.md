@@ -9,7 +9,7 @@ Number: 472|
 
 ![][3]![][4]
 ## Description
-Gliscor is a Ground/Flying Pokemob. 
+Gliscor is a Ground/Flying Pokémob. 
 Gliscor evolves from [Gligar][5].
 
 ## Natural Moves List

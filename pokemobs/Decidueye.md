@@ -9,7 +9,7 @@ Number: 724|
 
 ![][3]![][4]
 ## Description
-Decidueye is a Grass/Ghost Pokemob. 
+Decidueye is a Grass/Ghost Pokémob. 
 Decidueye evolves from [Dartrix][2].
 
 ## Natural Moves List
@@ -56,7 +56,7 @@ Decidueye evolves from [Dartrix][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Rowlet][5]|[Dartrix][2]| 
+|[Dartrix][2]|[Rowlet][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

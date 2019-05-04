@@ -9,7 +9,7 @@ Number: 105|
 
 ![][3]![][4]
 ## Description
-Marowak is a Ground Pokemob. 
+Marowak is a Ground Pokémob. 
 Marowak evolves from [Cubone][2].
 
 ## Natural Moves List

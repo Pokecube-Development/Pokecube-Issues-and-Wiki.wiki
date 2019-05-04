@@ -9,8 +9,10 @@ Number: 540|
 
 ![][3]![][4]
 ## Description
-Sewaddle is a Bug/Grass Pokemob. 
-Sewaddle evolves into [Swadloon][1] at Level 20. 
+Sewaddle is a Bug/Grass Pokémob. 
+Sewaddle evolves into [Swadloon][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,7 +53,7 @@ Sewaddle evolves into [Swadloon][1] at Level 20.
 |[Yanmega][45]|[Swadloon][1]|[Leavanny][46]|[Dwebble][47]| 
 |[Crustle][48]|[Karrablast][49]|[Escavalier][50]|[Durant][51]| 
 |[Larvesta][52]|[Volcarona][53]|[Genesect][54]|[Scatterbug][55]| 
-|[Spewpa][56]|[Vivillon][57]| 
+|[Spewpa][56]|[Vivillon][57]|[Venonat][58]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,7 +63,7 @@ Sewaddle evolves into [Swadloon][1] at Level 20.
 | ForestHills| Jungle| JungleEdge M| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][58]-------[Home][59]
+[List of Pokemobs][59]-------[Home][60]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swadloon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
@@ -120,5 +122,6 @@ Sewaddle evolves into [Swadloon][1] at Level 20.
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[58]: pokemobList
-[59]: Home
+[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[59]: pokemobList
+[60]: Home

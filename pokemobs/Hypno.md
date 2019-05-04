@@ -9,7 +9,7 @@ Number: 097|
 
 ![][3]![][4]
 ## Description
-Hypno is a Psychic Pokemob. 
+Hypno is a Psychic Pokémob. 
 Hypno evolves from [Drowzee][2].
 
 ## Natural Moves List

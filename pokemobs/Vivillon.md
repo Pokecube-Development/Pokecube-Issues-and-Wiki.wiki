@@ -9,7 +9,7 @@ Number: 666|
 
 ![][3]
 ## Description
-Vivillon is a Bug/Flying Pokemob. 
+Vivillon is a Bug/Flying Pokémob. 
 Vivillon evolves from [Spewpa][2].
 
 ## Natural Moves List
@@ -63,7 +63,7 @@ Vivillon evolves from [Spewpa][2].
 |[Genesect][52]|[Scatterbug][53]|[Spewpa][2]|[Vivillon][54]| 
 |[Vivillon][55]|[Vivillon][56]|[Vivillon][57]|[Vivillon][58]| 
 |[Vivillon][59]|[Vivillon][60]|[Vivillon][61]|[Vivillon][62]| 
-|[Vivillon][63]|[Vivillon][64]| 
+|[Vivillon][63]|[Vivillon][64]|[Venonat][65]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,59 +73,59 @@ Vivillon evolves from [Spewpa][2].
 | |
 | --- |
 | Type: Bug/Flying |
-![][65]![][66]
+![][66]![][67]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][67]![][68]
+![][68]![][69]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][69]![][70]
+![][70]![][71]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][71]![][72]
+![][72]![][73]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][73]![][74]
+![][74]![][75]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][75]![][76]
+![][76]![][77]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][77]![][78]
+![][78]![][79]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][79]![][80]
+![][80]![][81]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][81]![][82]
+![][82]![][83]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][83]![][84]
+![][84]![][85]
 ## Vivillon
 | |
 | --- |
 | Type: Bug/Flying |
-![][85]![][86]
+![][86]![][87]
 
-[List of Pokemobs][87]-------[Home][88]
+[List of Pokemobs][88]-------[Home][89]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Litleo
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
@@ -180,38 +180,39 @@ Vivillon evolves from [Spewpa][2].
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volcarona
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Hell
-[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20End
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Elegant
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Ocean
 [56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sandstorm
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Elegant
-[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Ocean
+[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Hell
+[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20End
 [59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Polar
-[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Modern
-[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Highplains
+[60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20IcySnow
+[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Monsoon
 [62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Sun
-[63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20IcySnow
-[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Monsoon
-[65]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Elegant.png
-[66]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20ElegantS.png
-[67]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20End.png
-[68]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20EndS.png
-[69]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Hell.png
-[70]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20HellS.png
-[71]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Highplains.png
-[72]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20HighplainsS.png
-[73]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20IcySnow.png
-[74]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20IcySnowS.png
-[75]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Modern.png
-[76]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20ModernS.png
-[77]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Monsoon.png
-[78]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20MonsoonS.png
-[79]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Ocean.png
-[80]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20OceanS.png
-[81]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Polar.png
-[82]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20PolarS.png
-[83]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Sandstorm.png
-[84]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20SandstormS.png
-[85]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Sun.png
-[86]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20SunS.png
-[87]: pokemobList
-[88]: Home
+[63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Modern
+[64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon%20Highplains
+[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[66]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Elegant.png
+[67]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20ElegantS.png
+[68]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20End.png
+[69]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20EndS.png
+[70]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Hell.png
+[71]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20HellS.png
+[72]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Highplains.png
+[73]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20HighplainsS.png
+[74]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20IcySnow.png
+[75]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20IcySnowS.png
+[76]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Modern.png
+[77]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20ModernS.png
+[78]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Monsoon.png
+[79]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20MonsoonS.png
+[80]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Ocean.png
+[81]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20OceanS.png
+[82]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Polar.png
+[83]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20PolarS.png
+[84]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Sandstorm.png
+[85]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20SandstormS.png
+[86]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20Sun.png
+[87]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vivillon%20SunS.png
+[88]: pokemobList
+[89]: Home

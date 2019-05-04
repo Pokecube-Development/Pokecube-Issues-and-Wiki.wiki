@@ -9,8 +9,13 @@ Number: 061|
 
 ![][3]![][4]
 ## Description
-Poliwhirl is a Water Pokemob. 
-Poliwhirl evolves into [Poliwrath][1] when given a Water Stone. Poliwhirl evolves into [Politoed][5] when given a King's Rock. Poliwhirl evolves from [Poliwag][2].
+Poliwhirl is a Water Pokémob. 
+Poliwhirl evolves into [Poliwrath][1]:
+-  When given a Water Stone.
+Poliwhirl evolves into [Politoed][5]:
+-  After being traded.
+-  When given a King's Rock.
+Poliwhirl evolves from [Poliwag][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -52,24 +57,22 @@ Poliwhirl evolves into [Poliwrath][1] when given a Water Stone. Poliwhirl evolve
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Bulbasaur][6]|[Poliwag][2]|[Poliwrath][1]|[Politoed][5]| 
-|[Tympole][7]|[Palpitoad][8]|[Seismitoad][9]|[Froakie][10]| 
+|[Poliwag][2]|[Poliwrath][1]|[Politoed][5]|[Tympole][6]| 
+|[Palpitoad][7]|[Seismitoad][8]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| Swampland M| Swampland| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][9]-------[Home][10]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwrath
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwag
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Poliwhirl.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PoliwhirlS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Politoed
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bulbasaur
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tympole
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Palpitoad
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seismitoad
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Froakie
-[11]: pokemobList
-[12]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tympole
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Palpitoad
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seismitoad
+[9]: pokemobList
+[10]: Home

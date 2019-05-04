@@ -9,8 +9,10 @@ Number: 564|
 
 ![][3]![][4]
 ## Description
-Tirtouga is a Water/Rock Pokemob. 
-Tirtouga evolves into [Carracosta][1] at Level 37. 
+Tirtouga is a Water/Rock Pokémob. 
+Tirtouga evolves into [Carracosta][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

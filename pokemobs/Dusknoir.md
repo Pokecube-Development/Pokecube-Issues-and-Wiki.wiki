@@ -9,7 +9,7 @@ Number: 477|
 
 ![][3]![][4]
 ## Description
-Dusknoir is a Ghost Pokemob. 
+Dusknoir is a Ghost Pokémob. 
 Dusknoir evolves from [Dusclops][5].
 
 ## Natural Moves List

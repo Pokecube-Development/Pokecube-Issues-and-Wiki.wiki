@@ -9,8 +9,10 @@ Number: 656|
 
 ![][3]![][4]
 ## Description
-Froakie is a Water Pokemob. 
-Froakie evolves into [Frogadier][1] at Level 16. 
+Froakie is a Water Pokémob. 
+Froakie evolves into [Frogadier][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,13 +48,12 @@ Froakie evolves into [Frogadier][1] at Level 16.
 | --- | --- | --- | --- |
 |[Bulbasaur][5]|[Ivysaur][6]|[Venusaur][7]|[Politoed][8]| 
 |[Croagunk][9]|[Toxicroak][10]|[Frogadier][1]|[Greninja][11]| 
-|[Poliwhirl][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Swampland M| Swampland| 
 
-[List of Pokemobs][13]-------[Home][14]
+[List of Pokemobs][12]-------[Home][13]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Frogadier
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delphox
@@ -65,6 +66,5 @@ Froakie evolves into [Frogadier][1] at Level 16.
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Croagunk
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Toxicroak
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Greninja
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwhirl
-[13]: pokemobList
-[14]: Home
+[12]: pokemobList
+[13]: Home

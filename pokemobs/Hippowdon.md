@@ -9,7 +9,7 @@ Number: 450|
 
 ![][3]![][4]
 ## Description
-Hippowdon is a Ground Pokemob. 
+Hippowdon is a Ground Pokémob. 
 Hippowdon evolves from [Hippopotas][2].
 
 ## Natural Moves List
@@ -70,8 +70,8 @@ Hippowdon evolves from [Hippopotas][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Hippowdon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/HippowdonS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mareep
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flaaffy
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ampharos

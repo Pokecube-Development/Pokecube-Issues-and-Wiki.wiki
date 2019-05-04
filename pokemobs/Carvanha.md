@@ -9,8 +9,10 @@ Number: 318|
 
 ![][3]![][4]
 ## Description
-Carvanha is a Water/Dark Pokemob. 
-Carvanha evolves into [Sharpedo][1] at Level 30. 
+Carvanha is a Water/Dark Pokémob. 
+Carvanha evolves into [Sharpedo][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

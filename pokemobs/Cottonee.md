@@ -9,8 +9,10 @@ Number: 546|
 
 ![][3]![][4]
 ## Description
-Cottonee is a Grass/Fairy Pokemob. 
-Cottonee evolves into [Whimsicott][1] when given a Sun Stone. 
+Cottonee is a Grass/Fairy Pokémob. 
+Cottonee evolves into [Whimsicott][1]:
+-  When given a Sun Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 596|
 
 ![][3]![][4]
 ## Description
-Galvantula is a Bug/Electric Pokemob. 
+Galvantula is a Bug/Electric Pokémob. 
 Galvantula evolves from [Joltik][2].
 
 ## Natural Moves List

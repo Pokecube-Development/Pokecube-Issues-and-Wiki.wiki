@@ -9,8 +9,10 @@ Number: 174|
 
 ![][3]![][4]
 ## Description
-Igglybuff is a Normal/Fairy Pokemob. 
-Igglybuff evolves into [Jigglypuff][5] when given a Air. 
+Igglybuff is a Normal/Fairy Pokémob. 
+Igglybuff evolves into [Jigglypuff][5]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

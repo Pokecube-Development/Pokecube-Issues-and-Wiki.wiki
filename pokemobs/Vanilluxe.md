@@ -9,7 +9,7 @@ Number: 584|
 
 ![][3]![][4]
 ## Description
-Vanilluxe is a Ice Pokemob. 
+Vanilluxe is a Ice Pokémob. 
 Vanilluxe evolves from [Vanillish][2].
 
 ## Natural Moves List

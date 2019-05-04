@@ -9,7 +9,7 @@ Number: 601|
 
 ![][3]![][4]
 ## Description
-Klinklang is a Steel Pokemob. 
+Klinklang is a Steel Pokémob. 
 Klinklang evolves from [Klang][2].
 
 ## Natural Moves List

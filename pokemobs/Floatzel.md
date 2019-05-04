@@ -9,7 +9,7 @@ Number: 419|
 
 ![][3]![][4]
 ## Description
-Floatzel is a Water Pokemob. 
+Floatzel is a Water Pokémob. 
 Floatzel evolves from [Buizel][2].
 
 ## Natural Moves List
@@ -57,14 +57,14 @@ Floatzel evolves from [Buizel][2].
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][2]| 
 |[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]|[Sentret][21]| 
+|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| River| 
 | lake| cave| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherubi
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buizel
@@ -86,6 +86,5 @@ Floatzel evolves from [Buizel][2].
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

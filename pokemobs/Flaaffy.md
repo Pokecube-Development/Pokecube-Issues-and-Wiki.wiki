@@ -9,8 +9,10 @@ Number: 180|
 
 ![][3]![][4]
 ## Description
-Flaaffy is a Electric Pokemob. 
-Flaaffy evolves into [Ampharos][1] at Level 30. Flaaffy evolves from [Mareep][2].
+Flaaffy is a Electric Pokémob. 
+Flaaffy evolves into [Ampharos][1]:
+-  At Level 30.
+Flaaffy evolves from [Mareep][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -68,8 +70,8 @@ Flaaffy evolves into [Ampharos][1] at Level 30. Flaaffy evolves from [Mareep][2]
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Flaaffy.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/FlaaffyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Girafarig
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Numel

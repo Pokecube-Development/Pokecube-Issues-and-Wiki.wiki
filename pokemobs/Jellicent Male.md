@@ -9,7 +9,7 @@ Number: 593|
 
 ![][3]![][4]
 ## Description
-Jellicent is a Water/Ghost Pokemob. 
+Jellicent is a Water/Ghost Pokémob. 
 Jellicent evolves from [Frillish][5].
 
 ## Natural Moves List
@@ -51,12 +51,7 @@ Jellicent evolves from [Frillish][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Tentacool][6]|[Tentacruel][7]|[Frillish][5]|[Frillish][2]| 
-## Biomes Found in
-|  |  |  |  |
-| --- | --- | --- | --- |
-| FrozenOcean| Beach| MushroomIslandShore| Deep Ocean| 
-| Stone Beach| Cold Beach| Ocean| 
+|[Tentacool][6]|[Tentacruel][7]|[Frillish][2]|[Frillish][5]| 
 ## Alternate Formes
 ## Jellicent
 | |

@@ -9,7 +9,7 @@ Number: 553|
 
 ![][3]![][4]
 ## Description
-Krookodile is a Ground/Dark Pokemob. 
+Krookodile is a Ground/Dark Pokémob. 
 Krookodile evolves from [Krokorok][2].
 
 ## Natural Moves List

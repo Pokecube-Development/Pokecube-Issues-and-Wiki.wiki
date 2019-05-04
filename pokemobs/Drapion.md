@@ -9,7 +9,7 @@ Number: 452|
 
 ![][3]![][4]
 ## Description
-Drapion is a Poison/Dark Pokemob. 
+Drapion is a Poison/Dark Pokémob. 
 Drapion evolves from [Skorupi][2].
 
 ## Natural Moves List

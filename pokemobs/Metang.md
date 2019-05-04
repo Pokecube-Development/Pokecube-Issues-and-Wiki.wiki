@@ -9,8 +9,10 @@ Number: 375|
 
 ![][3]![][4]
 ## Description
-Metang is a Steel/Psychic Pokemob. 
-Metang evolves into [Metagross][1] at Level 45. Metang evolves from [Beldum][2].
+Metang is a Steel/Psychic Pokémob. 
+Metang evolves into [Metagross][1]:
+-  At Level 45.
+Metang evolves from [Beldum][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,7 +52,7 @@ Metang evolves into [Metagross][1] at Level 45. Metang evolves from [Beldum][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Beldum][2]|[Metagross][1]| 
+|[Metagross][1]|[Beldum][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,8 +9,10 @@ Number: 307|
 
 ![][3]![][4]
 ## Description
-Meditite is a Fighting/Psychic Pokemob. 
-Meditite evolves into [Medicham][1] at Level 37. 
+Meditite is a Fighting/Psychic Pokémob. 
+Meditite evolves into [Medicham][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,11 +57,11 @@ Meditite evolves into [Medicham][1] at Level 37.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Tyrogue][10]|[Combusken][11]|[Blaziken][12]| 
-|[Breloom][13]|[Makuhita][14]|[Hariyama][15]|[Meditite][16]| 
-|[Meditite][17]|[Medicham][1]|[Timburr][18]|[Gurdurr][19]| 
-|[Conkeldurr][20]|[Throh][21]|[Sawk][22]|[Mienfoo][23]| 
-|[Mienshao][24]|[Hawlucha][25]| 
+|[Hitmonchan][9]|[Combusken][10]|[Blaziken][11]|[Breloom][12]| 
+|[Makuhita][13]|[Hariyama][14]|[Meditite][15]|[Meditite][16]| 
+|[Medicham][1]|[Timburr][17]|[Gurdurr][18]|[Conkeldurr][19]| 
+|[Throh][20]|[Sawk][21]|[Mienfoo][22]|[Mienshao][23]| 
+|[Hawlucha][24]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,9 +75,9 @@ Meditite evolves into [Medicham][1] at Level 37.
 | |
 | --- |
 | Type: Fighting/Psychic |
-![][26]![][27]
+![][25]![][26]
 
-[List of Pokemobs][28]-------[Home][29]
+[List of Pokemobs][27]-------[Home][28]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Aggron
@@ -86,23 +88,22 @@ Meditite evolves into [Medicham][1] at Level 37.
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[26]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Meditite%20Female.png
-[27]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Meditite%20FemaleS.png
-[28]: pokemobList
-[29]: Home
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[25]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Meditite%20Female.png
+[26]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Meditite%20FemaleS.png
+[27]: pokemobList
+[28]: Home

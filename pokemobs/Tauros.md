@@ -9,7 +9,7 @@ Number: 128|
 
 ![][3]![][4]
 ## Description
-Tauros is a Normal Pokemob. 
+Tauros is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

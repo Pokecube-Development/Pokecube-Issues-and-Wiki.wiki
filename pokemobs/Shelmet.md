@@ -9,8 +9,10 @@ Number: 616|
 
 ![][3]![][4]
 ## Description
-Shelmet is a Bug Pokemob. 
-Shelmet evolves into [Accelgor][1] when given a Air. 
+Shelmet is a Bug Pokémob. 
+Shelmet evolves into [Accelgor][1]:
+-  After being traded.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

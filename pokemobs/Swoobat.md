@@ -9,7 +9,7 @@ Number: 528|
 
 ![][3]![][4]
 ## Description
-Swoobat is a Psychic/Flying Pokemob. 
+Swoobat is a Psychic/Flying Pokémob. 
 Swoobat evolves from [Woobat][2].
 
 ## Natural Moves List

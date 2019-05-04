@@ -9,7 +9,7 @@ Number: 402|
 
 ![][3]![][4]
 ## Description
-Kricketune is a Bug Pokemob. 
+Kricketune is a Bug Pokémob. 
 Kricketune evolves from [Kricketot][2].
 
 ## Natural Moves List
@@ -60,7 +60,7 @@ Kricketune evolves from [Kricketot][2].
 |[Yanmega][40]|[Sewaddle][41]|[Swadloon][42]|[Leavanny][43]| 
 |[Dwebble][44]|[Crustle][45]|[Karrablast][46]|[Escavalier][47]| 
 |[Durant][48]|[Larvesta][49]|[Volcarona][50]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]|[Venonat][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -73,9 +73,9 @@ Kricketune evolves from [Kricketot][2].
 | |
 | --- |
 | Type: Bug |
-![][55]![][56]
+![][56]![][57]
 
-[List of Pokemobs][57]-------[Home][58]
+[List of Pokemobs][58]-------[Home][59]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shinx
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketot
@@ -131,7 +131,8 @@ Kricketune evolves from [Kricketot][2].
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Kricketune%20Female.png
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Kricketune%20FemaleS.png
-[57]: pokemobList
-[58]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Kricketune%20Female.png
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Kricketune%20FemaleS.png
+[58]: pokemobList
+[59]: Home

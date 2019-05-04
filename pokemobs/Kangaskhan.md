@@ -9,7 +9,7 @@ Number: 115|
 
 ![][3]![][4]
 ## Description
-Kangaskhan is a Normal Pokemob. 
+Kangaskhan is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

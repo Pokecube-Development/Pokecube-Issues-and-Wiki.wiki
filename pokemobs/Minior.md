@@ -9,7 +9,7 @@ Number: 774|
 
 ![][3]![][4]
 ## Description
-Minior is a Rock/Flying Pokemob. 
+Minior is a Rock/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

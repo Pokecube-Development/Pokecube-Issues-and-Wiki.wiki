@@ -9,7 +9,7 @@ Number: 162|
 
 ![][3]![][4]
 ## Description
-Furret is a Normal Pokemob. 
+Furret is a Normal Pokémob. 
 Furret evolves from [Sentret][2].
 
 ## Natural Moves List
@@ -56,11 +56,11 @@ Furret evolves from [Sentret][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Quilava][5]|[Typhlosion][6]|[Sneasel][7]|[Zigzagoon][8]| 
-|[Linoone][9]|[Zangoose][10]|[Buizel][11]|[Floatzel][12]| 
-|[Stunky][13]|[Skuntank][14]|[Weavile][15]|[Oshawott][16]| 
-|[Dewott][17]|[Samurott][18]|[Patrat][19]|[Watchog][20]| 
-|[Cyndaquil][21]|[Sentret][2]| 
+|[Quilava][5]|[Typhlosion][6]|[Sentret][2]|[Sneasel][7]| 
+|[Zigzagoon][8]|[Linoone][9]|[Zangoose][10]|[Buizel][11]| 
+|[Floatzel][12]|[Stunky][13]|[Skuntank][14]|[Weavile][15]| 
+|[Oshawott][16]|[Dewott][17]|[Samurott][18]|[Patrat][19]| 
+|[Watchog][20]|[Cyndaquil][21]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

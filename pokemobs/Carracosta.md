@@ -9,7 +9,7 @@ Number: 565|
 
 ![][3]![][4]
 ## Description
-Carracosta is a Water/Rock Pokemob. 
+Carracosta is a Water/Rock Pokémob. 
 Carracosta evolves from [Tirtouga][2].
 
 ## Natural Moves List

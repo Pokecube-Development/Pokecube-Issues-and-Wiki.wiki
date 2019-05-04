@@ -9,8 +9,11 @@ Number: 125|
 
 ![][3]![][4]
 ## Description
-Electabuzz is a Electric Pokemob. 
-Electabuzz evolves into [Electivire][5] when given a Electirizer. Electabuzz evolves from [Elekid][6].
+Electabuzz is a Electric Pokémob. 
+Electabuzz evolves into [Electivire][5]:
+-  After being traded.
+-  When given a Electirizer.
+Electabuzz evolves from [Elekid][6].
 
 ## Natural Moves List
 | Level | Move | 

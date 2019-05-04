@@ -9,7 +9,7 @@ Number: 796|
 
 ![][3]![][4]
 ## Description
-Xurkitree is a Electric Pokemob. 
+Xurkitree is a Electric Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

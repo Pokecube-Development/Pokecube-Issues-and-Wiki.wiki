@@ -9,7 +9,7 @@ Number: 648|
 
 ![][3]![][4]
 ## Description
-Meloetta is a Normal/Psychic Pokemob. 
+Meloetta is a Normal/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

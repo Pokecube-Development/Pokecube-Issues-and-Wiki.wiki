@@ -9,7 +9,7 @@ Number: 735|
 
 ![][3]![][4]
 ## Description
-Gumshoos is a Normal Pokemob. 
+Gumshoos is a Normal Pokémob. 
 Gumshoos evolves from [Yungoos][2].
 
 ## Natural Moves List

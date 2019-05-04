@@ -9,7 +9,7 @@ Number: 716|
 
 ![][3]![][4]
 ## Description
-Xerneas is a Fairy Pokemob. 
+Xerneas is a Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

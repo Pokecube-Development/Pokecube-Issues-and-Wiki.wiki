@@ -9,7 +9,7 @@ Number: 547|
 
 ![][3]![][4]
 ## Description
-Whimsicott is a Grass/Fairy Pokemob. 
+Whimsicott is a Grass/Fairy Pokémob. 
 Whimsicott evolves from [Cottonee][2].
 
 ## Natural Moves List

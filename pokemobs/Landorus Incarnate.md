@@ -9,7 +9,7 @@ Number: 645|
 
 ![][3]![][4]
 ## Description
-Landorus is a Ground/Flying Pokemob. 
+Landorus is a Ground/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

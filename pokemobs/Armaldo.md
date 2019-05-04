@@ -9,7 +9,7 @@ Number: 348|
 
 ![][3]![][4]
 ## Description
-Armaldo is a Rock/Bug Pokemob. 
+Armaldo is a Rock/Bug Pokémob. 
 Armaldo evolves from [Anorith][2].
 
 ## Natural Moves List

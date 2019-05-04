@@ -9,8 +9,10 @@ Number: 456|
 
 ![][3]![][4]
 ## Description
-Finneon is a Water Pokemob. 
-Finneon evolves into [Lumineon][1] at Level 31. 
+Finneon is a Water Pokémob. 
+Finneon evolves into [Lumineon][1]:
+-  At Level 31.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -85,8 +87,8 @@ Finneon evolves into [Lumineon][1] at Level 31.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk

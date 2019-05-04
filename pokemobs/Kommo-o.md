@@ -9,7 +9,7 @@ Number: 784|
 
 ![][3]![][4]
 ## Description
-Kommo-o is a Dragon/Fighting Pokemob. 
+Kommo-o is a Dragon/Fighting Pokémob. 
 Kommo-o evolves from [Hakamo-o][2].
 
 ## Natural Moves List

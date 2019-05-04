@@ -9,7 +9,7 @@ Number: 413|
 
 ![][3]![][4]
 ## Description
-Wormadam is a Bug/Ground Pokemob. 
+Wormadam is a Bug/Ground Pokémob. 
 Wormadam evolves from [Burmy][2].
 
 ## Natural Moves List
@@ -66,7 +66,7 @@ Wormadam evolves from [Burmy][2].
 |[Yanmega][39]|[Sewaddle][40]|[Swadloon][41]|[Leavanny][42]| 
 |[Dwebble][43]|[Crustle][44]|[Karrablast][45]|[Escavalier][46]| 
 |[Durant][47]|[Larvesta][48]|[Volcarona][49]|[Genesect][50]| 
-|[Scatterbug][51]|[Spewpa][52]|[Vivillon][53]| 
+|[Scatterbug][51]|[Spewpa][52]|[Vivillon][53]|[Venonat][54]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -81,14 +81,14 @@ Wormadam evolves from [Burmy][2].
 | |
 | --- |
 | Type: Bug/Ground |
-![][54]![][55]
+![][55]![][56]
 ## Wormadam
 | |
 | --- |
 | Type: Bug/Steel |
-![][56]![][57]
+![][57]![][58]
 
-[List of Pokemobs][58]-------[Home][59]
+[List of Pokemobs][59]-------[Home][60]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mothim
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Burmy
@@ -143,9 +143,10 @@ Wormadam evolves from [Burmy][2].
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20Sandy.png
-[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20SandyS.png
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20Trash.png
-[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20TrashS.png
-[58]: pokemobList
-[59]: Home
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20Sandy.png
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20SandyS.png
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20Trash.png
+[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wormadam%20TrashS.png
+[59]: pokemobList
+[60]: Home

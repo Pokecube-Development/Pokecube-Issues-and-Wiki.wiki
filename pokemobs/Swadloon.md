@@ -9,8 +9,10 @@ Number: 541|
 
 ![][3]![][4]
 ## Description
-Swadloon is a Bug/Grass Pokemob. 
-Swadloon evolves into [Leavanny][1] when given a Air. Swadloon evolves from [Sewaddle][2].
+Swadloon is a Bug/Grass Pokémob. 
+Swadloon evolves into [Leavanny][1]:
+-  When Happy.
+Swadloon evolves from [Sewaddle][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -50,7 +52,7 @@ Swadloon evolves into [Leavanny][1] when given a Air. Swadloon evolves from [Sew
 |[Yanmega][45]|[Sewaddle][2]|[Leavanny][1]|[Dwebble][46]| 
 |[Crustle][47]|[Karrablast][48]|[Escavalier][49]|[Durant][50]| 
 |[Larvesta][51]|[Volcarona][52]|[Genesect][53]|[Scatterbug][54]| 
-|[Spewpa][55]|[Vivillon][56]| 
+|[Spewpa][55]|[Vivillon][56]|[Venonat][57]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -60,7 +62,7 @@ Swadloon evolves into [Leavanny][1] when given a Air. Swadloon evolves from [Sew
 | ForestHills| Jungle| JungleEdge M| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][57]-------[Home][58]
+[List of Pokemobs][58]-------[Home][59]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Leavanny
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sewaddle
@@ -118,5 +120,6 @@ Swadloon evolves into [Leavanny][1] when given a Air. Swadloon evolves from [Sew
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[57]: pokemobList
-[58]: Home
+[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[58]: pokemobList
+[59]: Home

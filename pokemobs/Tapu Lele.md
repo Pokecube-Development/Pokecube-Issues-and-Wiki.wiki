@@ -9,7 +9,7 @@ Number: 786|
 
 ![][3]![][4]
 ## Description
-Tapu Lele is a Psychic/Fairy Pokemob. 
+Tapu Lele is a Psychic/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 220|
 
 ![][3]![][4]
 ## Description
-Swinub is a Ice/Ground Pokemob. 
-Swinub evolves into [Piloswine][1] at Level 33. 
+Swinub is a Ice/Ground Pokémob. 
+Swinub evolves into [Piloswine][1]:
+-  At Level 33.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

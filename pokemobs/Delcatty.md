@@ -9,7 +9,7 @@ Number: 301|
 
 ![][3]![][4]
 ## Description
-Delcatty is a Normal Pokemob. 
+Delcatty is a Normal Pokémob. 
 Delcatty evolves from [Skitty][2].
 
 ## Natural Moves List
@@ -65,8 +65,8 @@ Delcatty evolves from [Skitty][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Delcatty.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/DelcattyS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra

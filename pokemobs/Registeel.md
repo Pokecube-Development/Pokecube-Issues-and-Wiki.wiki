@@ -9,7 +9,7 @@ Number: 379|
 
 ![][3]![][4]
 ## Description
-Registeel is a Steel Pokemob. 
+Registeel is a Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

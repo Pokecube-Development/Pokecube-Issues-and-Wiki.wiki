@@ -9,8 +9,10 @@ Number: 507|
 
 ![][3]![][4]
 ## Description
-Herdier is a Normal Pokemob. 
-Herdier evolves into [Stoutland][1] at Level 32. Herdier evolves from [Lillipup][2].
+Herdier is a Normal Pokémob. 
+Herdier evolves into [Stoutland][1]:
+-  At Level 32.
+Herdier evolves from [Lillipup][2].
 
 ## Natural Moves List
 | Level | Move | 

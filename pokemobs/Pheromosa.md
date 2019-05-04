@@ -9,7 +9,7 @@ Number: 795|
 
 ![][3]![][4]
 ## Description
-Pheromosa is a Bug/Fighting Pokemob. 
+Pheromosa is a Bug/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 086|
 
 ![][3]![][4]
 ## Description
-Seel is a Water Pokemob. 
-Seel evolves into [Dewgong][1] at Level 34. 
+Seel is a Water Pokémob. 
+Seel evolves into [Dewgong][1]:
+-  At Level 34.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 516|
 
 ![][3]![][4]
 ## Description
-Simipour is a Water Pokemob. 
+Simipour is a Water Pokémob. 
 Simipour evolves from [Panpour][2].
 
 ## Natural Moves List

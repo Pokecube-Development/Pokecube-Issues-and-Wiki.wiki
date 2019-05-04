@@ -9,8 +9,10 @@ Number: 221|
 
 ![][3]![][4]
 ## Description
-Piloswine is a Ice/Ground Pokemob. 
-Piloswine evolves into [Mamoswine][5] when given a Air. Piloswine evolves from [Swinub][2].
+Piloswine is a Ice/Ground Pokémob. 
+Piloswine evolves into [Mamoswine][5]:
+-  And knows Ancient Power.
+Piloswine evolves from [Swinub][2].
 
 ## Natural Moves List
 | Level | Move | 

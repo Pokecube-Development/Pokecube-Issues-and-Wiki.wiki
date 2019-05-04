@@ -9,7 +9,7 @@ Number: 488|
 
 ![][3]![][4]
 ## Description
-Cresselia is a Psychic Pokemob. 
+Cresselia is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

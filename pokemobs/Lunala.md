@@ -9,7 +9,7 @@ Number: 792|
 
 ![][3]![][4]
 ## Description
-Lunala is a Psychic/Ghost Pokemob. 
+Lunala is a Psychic/Ghost Pokémob. 
 Lunala evolves from [Cosmoem][5].
 
 ## Natural Moves List
@@ -51,7 +51,7 @@ Lunala evolves from [Cosmoem][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Cosmog][6]|[Solgaleo][2]|[Cosmoem][5]| 
+|[Cosmog][6]|[Cosmoem][5]|[Solgaleo][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

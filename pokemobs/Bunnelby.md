@@ -9,8 +9,10 @@ Number: 659|
 
 ![][3]![][4]
 ## Description
-Bunnelby is a Normal Pokemob. 
-Bunnelby evolves into [Diggersby][1] at Level 20. 
+Bunnelby is a Normal Pokémob. 
+Bunnelby evolves into [Diggersby][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -62,8 +64,8 @@ Bunnelby evolves into [Diggersby][1] at Level 20.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Bunnelby.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BunnelbyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny

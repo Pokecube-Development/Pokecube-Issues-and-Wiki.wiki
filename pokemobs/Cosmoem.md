@@ -9,8 +9,14 @@ Number: 790|
 
 ![][3]![][4]
 ## Description
-Cosmoem is a Psychic Pokemob. 
-Cosmoem evolves into [Solgaleo][1] at Level 53. Cosmoem evolves into [Lunala][5] at Level 53. Cosmoem evolves from [Cosmog][2].
+Cosmoem is a Psychic Pokémob. 
+Cosmoem evolves into [Solgaleo][1]:
+-  At Level 53.
+-  During the day.
+Cosmoem evolves into [Lunala][5]:
+-  At Level 53.
+-  During Night.
+Cosmoem evolves from [Cosmog][2].
 
 ## Natural Moves List
 | Level | Move | 

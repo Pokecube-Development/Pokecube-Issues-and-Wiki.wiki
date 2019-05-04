@@ -9,8 +9,10 @@ Number: 309|
 
 ![][3]![][4]
 ## Description
-Electrike is a Electric Pokemob. 
-Electrike evolves into [Manectric][1] at Level 26. 
+Electrike is a Electric Pokémob. 
+Electrike evolves into [Manectric][1]:
+-  At Level 26.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

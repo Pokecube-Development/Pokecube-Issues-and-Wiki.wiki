@@ -9,7 +9,7 @@ Number: 467|
 
 ![][3]![][4]
 ## Description
-Magmortar is a Fire Pokemob. 
+Magmortar is a Fire Pokémob. 
 Magmortar evolves from [Magmar][5].
 
 ## Natural Moves List

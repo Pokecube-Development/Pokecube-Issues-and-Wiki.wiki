@@ -9,8 +9,10 @@ Number: 054|
 
 ![][3]![][4]
 ## Description
-Psyduck is a Water Pokemob. 
-Psyduck evolves into [Golduck][1] at Level 33. 
+Psyduck is a Water Pokémob. 
+Psyduck evolves into [Golduck][1]:
+-  At Level 33.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -66,13 +68,14 @@ Psyduck evolves into [Golduck][1] at Level 33.
 |[Archen][40]|[Archeops][41]|[Ducklett][42]|[Swanna][43]| 
 |[Rufflet][44]|[Braviary][45]|[Vullaby][46]|[Mandibuzz][47]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| River| 
 | lake| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golduck
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
@@ -125,5 +128,6 @@ Psyduck evolves into [Golduck][1] at Level 33.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

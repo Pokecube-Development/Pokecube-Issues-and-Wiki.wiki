@@ -9,7 +9,7 @@ Number: 673|
 
 ![][3]![][4]
 ## Description
-Gogoat is a Grass Pokemob. 
+Gogoat is a Grass Pokémob. 
 Gogoat evolves from [Skiddo][2].
 
 ## Natural Moves List

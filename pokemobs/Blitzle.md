@@ -9,8 +9,10 @@ Number: 522|
 
 ![][3]![][4]
 ## Description
-Blitzle is a Electric Pokemob. 
-Blitzle evolves into [Zebstrika][1] at Level 27. 
+Blitzle is a Electric Pokémob. 
+Blitzle evolves into [Zebstrika][1]:
+-  At Level 27.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -40,7 +42,7 @@ Blitzle evolves into [Zebstrika][1] at Level 27.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Electabuzz][5]|[Electivire][6]|[Zebstrika][1]| 
+|[Electabuzz][5]|[Elekid][6]|[Zebstrika][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -53,6 +55,6 @@ Blitzle evolves into [Zebstrika][1] at Level 27.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Blitzle.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BlitzleS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electivire
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
 [7]: pokemobList
 [8]: Home

@@ -9,8 +9,10 @@ Number: 513|
 
 ![][3]![][4]
 ## Description
-Pansear is a Fire Pokemob. 
-Pansear evolves into [Simisear][1] when given a Leaf Stone. 
+Pansear is a Fire Pokémob. 
+Pansear evolves into [Simisear][1]:
+-  When given a Leaf Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

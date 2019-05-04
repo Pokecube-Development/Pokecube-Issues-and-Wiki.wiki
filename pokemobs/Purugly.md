@@ -9,7 +9,7 @@ Number: 432|
 
 ![][3]![][4]
 ## Description
-Purugly is a Normal Pokemob. 
+Purugly is a Normal Pokémob. 
 Purugly evolves from [Glameow][2].
 
 ## Natural Moves List
@@ -68,8 +68,8 @@ Purugly evolves from [Glameow][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Glameow
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Purugly.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PuruglyS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra

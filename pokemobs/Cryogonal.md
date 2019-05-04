@@ -9,7 +9,7 @@ Number: 615|
 
 ![][3]![][4]
 ## Description
-Cryogonal is a Ice Pokemob. 
+Cryogonal is a Ice Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

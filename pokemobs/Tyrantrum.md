@@ -9,7 +9,7 @@ Number: 697|
 
 ![][3]![][4]
 ## Description
-Tyrantrum is a Rock/Dragon Pokemob. 
+Tyrantrum is a Rock/Dragon Pokémob. 
 Tyrantrum evolves from [Tyrunt][2].
 
 ## Natural Moves List

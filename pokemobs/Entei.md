@@ -9,7 +9,7 @@ Number: 244|
 
 ![][3]![][4]
 ## Description
-Entei is a Fire Pokemob. 
+Entei is a Fire Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

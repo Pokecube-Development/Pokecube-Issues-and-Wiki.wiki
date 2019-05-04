@@ -9,8 +9,10 @@ Number: 305|
 
 ![][3]![][4]
 ## Description
-Lairon is a Steel/Rock Pokemob. 
-Lairon evolves into [Aggron][1] at Level 42. Lairon evolves from [Aron][2].
+Lairon is a Steel/Rock Pokémob. 
+Lairon evolves into [Aggron][1]:
+-  At Level 42.
+Lairon evolves from [Aron][2].
 
 ## Natural Moves List
 | Level | Move | 

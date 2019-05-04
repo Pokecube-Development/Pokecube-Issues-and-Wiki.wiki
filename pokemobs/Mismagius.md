@@ -9,7 +9,7 @@ Number: 429|
 
 ![][3]![][4]
 ## Description
-Mismagius is a Ghost Pokemob. 
+Mismagius is a Ghost Pokémob. 
 Mismagius evolves from [Misdreavus][5].
 
 ## Natural Moves List

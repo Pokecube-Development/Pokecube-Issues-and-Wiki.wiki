@@ -9,8 +9,10 @@ Number: 388|
 
 ![][3]![][4]
 ## Description
-Grotle is a Grass Pokemob. 
-Grotle evolves into [Torterra][1] at Level 32. Grotle evolves from [Turtwig][2].
+Grotle is a Grass Pokémob. 
+Grotle evolves into [Torterra][1]:
+-  At Level 32.
+Grotle evolves from [Turtwig][2].
 
 ## Natural Moves List
 | Level | Move | 

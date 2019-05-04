@@ -9,7 +9,7 @@ Number: 579|
 
 ![][3]![][4]
 ## Description
-Reuniclus is a Psychic Pokemob. 
+Reuniclus is a Psychic Pokémob. 
 Reuniclus evolves from [Duosion][2].
 
 ## Natural Moves List

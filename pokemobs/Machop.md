@@ -9,8 +9,10 @@ Number: 066|
 
 ![][3]![][4]
 ## Description
-Machop is a Fighting Pokemob. 
-Machop evolves into [Machoke][1] at Level 28. 
+Machop is a Fighting Pokémob. 
+Machop evolves into [Machoke][1]:
+-  At Level 28.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,12 +58,12 @@ Machop evolves into [Machoke][1] at Level 28.
 | --- | --- | --- | --- |
 |[Kadabra][5]|[Alakazam][2]|[Machoke][1]|[Machamp][6]| 
 |[Hitmonlee][7]|[Hitmonchan][8]|[Mr. Mime][9]|[Jynx][10]| 
-|[Tyrogue][11]|[Combusken][12]|[Blaziken][13]|[Ralts][14]| 
-|[Kirlia][15]|[Gardevoir][16]|[Breloom][17]|[Makuhita][18]| 
-|[Hariyama][19]|[Meditite][20]|[Medicham][21]|[Timburr][22]| 
-|[Gurdurr][23]|[Conkeldurr][24]|[Throh][25]|[Sawk][26]| 
-|[Gothita][27]|[Gothorita][28]|[Gothitelle][29]|[Mienfoo][30]| 
-|[Mienshao][31]|[Hawlucha][32]|[Smoochum][33]|[Mime Jr.][34]| 
+|[Blaziken][11]|[Ralts][12]|[Kirlia][13]|[Gardevoir][14]| 
+|[Breloom][15]|[Makuhita][16]|[Hariyama][17]|[Meditite][18]| 
+|[Medicham][19]|[Timburr][20]|[Gurdurr][21]|[Conkeldurr][22]| 
+|[Throh][23]|[Sawk][24]|[Gothita][25]|[Gothorita][26]| 
+|[Gothitelle][27]|[Mienfoo][28]|[Mienshao][29]|[Hawlucha][30]| 
+|[Combusken][31]|[Mime Jr.][32]|[Meditite][33]|[Abra][34]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -82,29 +84,29 @@ Machop evolves into [Machoke][1] at Level 28.
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [35]: pokemobList
 [36]: Home

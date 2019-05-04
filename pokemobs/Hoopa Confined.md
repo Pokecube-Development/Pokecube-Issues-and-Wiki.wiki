@@ -9,7 +9,7 @@ Number: 720|
 
 ![][3]![][4]
 ## Description
-Hoopa is a Psychic/Ghost Pokemob. 
+Hoopa is a Psychic/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

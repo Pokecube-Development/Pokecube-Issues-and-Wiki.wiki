@@ -9,8 +9,10 @@ Number: 240|
 
 ![][3]![][4]
 ## Description
-Magby is a Fire Pokemob. 
-Magby evolves into [Magmar][5] at Level 30. 
+Magby is a Fire Pokémob. 
+Magby evolves into [Magmar][5]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

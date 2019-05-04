@@ -9,7 +9,7 @@ Number: 395|
 
 ![][3]![][4]
 ## Description
-Empoleon is a Water/Steel Pokemob. 
+Empoleon is a Water/Steel Pokémob. 
 Empoleon evolves from [Prinplup][2].
 
 ## Natural Moves List
@@ -67,12 +67,13 @@ Empoleon evolves from [Prinplup][2].
 |[Archen][39]|[Archeops][40]|[Ducklett][41]|[Swanna][42]| 
 |[Rufflet][43]|[Braviary][44]|[Vullaby][45]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| Cold Beach| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Starly
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Prinplup
@@ -124,5 +125,6 @@ Empoleon evolves from [Prinplup][2].
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

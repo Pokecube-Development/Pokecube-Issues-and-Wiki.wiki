@@ -9,7 +9,7 @@ Number: 717|
 
 ![][3]![][4]
 ## Description
-Yveltal is a Dark/Flying Pokemob. 
+Yveltal is a Dark/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

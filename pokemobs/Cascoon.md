@@ -9,8 +9,10 @@ Number: 268|
 
 ![][3]![][4]
 ## Description
-Cascoon is a Bug Pokemob. 
-Cascoon evolves into [Dustox][1] at Level 10. Cascoon evolves from [Wurmple][5].
+Cascoon is a Bug Pokémob. 
+Cascoon evolves into [Dustox][1]:
+-  At Level 10.
+Cascoon evolves from [Wurmple][5].
 
 ## Natural Moves List
 | Level | Move | 
@@ -36,7 +38,7 @@ Cascoon evolves into [Dustox][1] at Level 10. Cascoon evolves from [Wurmple][5].
 |[Yanmega][39]|[Sewaddle][40]|[Swadloon][41]|[Leavanny][42]| 
 |[Dwebble][43]|[Crustle][44]|[Karrablast][45]|[Escavalier][46]| 
 |[Durant][47]|[Larvesta][48]|[Volcarona][49]|[Genesect][50]| 
-|[Scatterbug][51]|[Spewpa][52]|[Vivillon][53]| 
+|[Scatterbug][51]|[Spewpa][52]|[Vivillon][53]|[Venonat][54]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -46,7 +48,7 @@ Cascoon evolves into [Dustox][1] at Level 10. Cascoon evolves from [Wurmple][5].
 | ForestHills| Jungle| Birch Forest| Swampland| 
 | Birch Forest M| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][55]-------[Home][56]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dustox
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beautifly
@@ -101,5 +103,6 @@ Cascoon evolves into [Dustox][1] at Level 10. Cascoon evolves from [Wurmple][5].
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[54]: pokemobList
-[55]: Home
+[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[55]: pokemobList
+[56]: Home

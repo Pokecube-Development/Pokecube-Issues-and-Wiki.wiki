@@ -9,7 +9,7 @@ Number: 201|
 
 ![][3]![][4]
 ## Description
-Unown is a Psychic Pokemob. 
+Unown is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

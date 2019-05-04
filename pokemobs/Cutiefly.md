@@ -9,8 +9,10 @@ Number: 742|
 
 ![][3]![][4]
 ## Description
-Cutiefly is a Bug/Fairy Pokemob. 
-Cutiefly evolves into [Ribombee][1] at Level 25. 
+Cutiefly is a Bug/Fairy Pokémob. 
+Cutiefly evolves into [Ribombee][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

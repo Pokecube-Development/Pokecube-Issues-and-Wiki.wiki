@@ -9,8 +9,11 @@ Number: 112|
 
 ![][3]![][4]
 ## Description
-Rhydon is a Ground/Rock Pokemob. 
-Rhydon evolves into [Rhyperior][5] when given a Protector. Rhydon evolves from [Rhyhorn][2].
+Rhydon is a Ground/Rock Pokémob. 
+Rhydon evolves into [Rhyperior][5]:
+-  After being traded.
+-  When given a Protector.
+Rhydon evolves from [Rhyhorn][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -64,7 +67,7 @@ Rhydon evolves into [Rhyperior][5] when given a Protector. Rhydon evolves from [
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Nidoqueen][6]|[Nidoking][7]|[Rhyperior][5]|[Excadrill][8]| 
-|[Rhyhorn][2]|[Nidorino][9]|[Drilbur][10]| 
+|[Rhyhorn][2]|[Drilbur][9]|[Nidorina][10]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -84,7 +87,7 @@ Rhydon evolves into [Rhyperior][5] when given a Protector. Rhydon evolves from [
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [11]: pokemobList
 [12]: Home

@@ -9,7 +9,7 @@ Number: 386|
 
 ![][3]![][4]
 ## Description
-Deoxys is a Psychic Pokemob. 
+Deoxys is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

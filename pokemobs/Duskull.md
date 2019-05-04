@@ -9,8 +9,10 @@ Number: 355|
 
 ![][3]![][4]
 ## Description
-Duskull is a Ghost Pokemob. 
-Duskull evolves into [Dusclops][1] at Level 37. 
+Duskull is a Ghost Pokémob. 
+Duskull evolves into [Dusclops][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

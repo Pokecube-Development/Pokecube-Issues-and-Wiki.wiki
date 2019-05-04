@@ -9,7 +9,7 @@ Number: 101|
 
 ![][3]![][4]
 ## Description
-Electrode is a Electric Pokemob. 
+Electrode is a Electric Pokémob. 
 Electrode evolves from [Voltorb][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 381|
 
 ![][3]![][4]
 ## Description
-Latios is a Dragon/Psychic Pokemob. 
+Latios is a Dragon/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

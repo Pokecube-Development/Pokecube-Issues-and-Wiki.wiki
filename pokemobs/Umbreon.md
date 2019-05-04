@@ -9,7 +9,7 @@ Number: 197|
 
 ![][3]![][4]
 ## Description
-Umbreon is a Dark Pokemob. 
+Umbreon is a Dark Pokémob. 
 Umbreon evolves from [Eevee][5].
 
 ## Natural Moves List
@@ -68,10 +68,10 @@ Umbreon evolves from [Eevee][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Umbreon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/UmbreonS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vaporeon
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jolteon
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flareon

@@ -9,7 +9,7 @@ Number: 567|
 
 ![][3]![][4]
 ## Description
-Archeops is a Rock/Flying Pokemob. 
+Archeops is a Rock/Flying Pokémob. 
 Archeops evolves from [Archen][2].
 
 ## Natural Moves List
@@ -66,8 +66,9 @@ Archeops evolves from [Archen][2].
 |[Sigilyph][41]|[Archen][2]|[Ducklett][42]|[Swanna][43]| 
 |[Rufflet][44]|[Braviary][45]|[Vullaby][46]|[Mandibuzz][47]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trubbish
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Archen
@@ -120,5 +121,6 @@ Archeops evolves from [Archen][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

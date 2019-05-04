@@ -9,7 +9,7 @@ Number: 628|
 
 ![][3]![][4]
 ## Description
-Braviary is a Normal/Flying Pokemob. 
+Braviary is a Normal/Flying Pokémob. 
 Braviary evolves from [Rufflet][2].
 
 ## Natural Moves List
@@ -64,6 +64,7 @@ Braviary evolves from [Rufflet][2].
 |[Sigilyph][41]|[Archen][42]|[Archeops][43]|[Ducklett][44]| 
 |[Swanna][45]|[Rufflet][2]|[Vullaby][1]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,7 +75,7 @@ Braviary evolves from [Rufflet][2].
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vullaby
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rufflet
@@ -126,5 +127,6 @@ Braviary evolves from [Rufflet][2].
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

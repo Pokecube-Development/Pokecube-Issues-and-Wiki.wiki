@@ -9,8 +9,13 @@ Number: 025|
 
 ![][3]![][4]
 ## Description
-Pikachu is a Electric Pokemob. 
-Pikachu evolves into [Raichu][5] when given a Thunder Stone. Pikachu evolves into [Raichu][1] when given a Thunder Stone. Pikachu evolves from [Pichu][6].
+Pikachu is a Electric Pokémob. 
+Pikachu evolves into [[Raichu][1]][5]:
+-  When given a Thunder Stone.
+-  In [MushroomIslandShore, Beach, Stone Beach, Cold Beach].
+Pikachu evolves into [[Raichu][1]][5]:
+-  When given a Thunder Stone.
+Pikachu evolves from [Pichu][6].
 
 ## Natural Moves List
 | Level | Move | 
@@ -118,8 +123,8 @@ Pikachu evolves into [Raichu][5] when given a Thunder Stone. Pikachu evolves int
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bibarel
 [33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
 [34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
 [37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Minccino
 [38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cinccino
 [39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emolga

@@ -9,8 +9,10 @@ Number: 007|
 
 ![][3]![][4]
 ## Description
-Squirtle is a Water Pokemob. 
-Squirtle evolves into [Wartortle][1] at Level 16. 
+Squirtle is a Water Pokémob. 
+Squirtle evolves into [Wartortle][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

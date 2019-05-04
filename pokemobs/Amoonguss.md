@@ -9,7 +9,7 @@ Number: 591|
 
 ![][3]![][4]
 ## Description
-Amoonguss is a Grass/Poison Pokemob. 
+Amoonguss is a Grass/Poison Pokémob. 
 Amoonguss evolves from [Foongus][2].
 
 ## Natural Moves List

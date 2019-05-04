@@ -9,7 +9,7 @@ Number: 169|
 
 ![][3]![][4]
 ## Description
-Crobat is a Poison/Flying Pokemob. 
+Crobat is a Poison/Flying Pokémob. 
 Crobat evolves from [Golbat][5].
 
 ## Natural Moves List

@@ -9,8 +9,8 @@ Number: 141|
 
 ![][3]![][4]
 ## Description
-Kabutops is a Rock/Water Pokemob. 
-Kabutops evolves from [Kabuto][2].
+[Kabuto][2]ps is a Rock/Water Pokémob. 
+[Kabuto][2]ps evolves from [Kabuto][2].
 
 ## Natural Moves List
 | Level | Move | 

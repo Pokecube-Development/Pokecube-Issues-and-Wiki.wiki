@@ -9,7 +9,7 @@ Number: 644|
 
 ![][3]![][4]
 ## Description
-Zekrom is a Dragon/Electric Pokemob. 
+Zekrom is a Dragon/Electric Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

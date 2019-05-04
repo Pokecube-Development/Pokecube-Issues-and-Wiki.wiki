@@ -9,8 +9,10 @@ Number: 261|
 
 ![][3]![][4]
 ## Description
-Poochyena is a Dark Pokemob. 
-Poochyena evolves into [Mightyena][1] at Level 18. 
+Poochyena is a Dark Pokémob. 
+Poochyena evolves into [Mightyena][1]:
+-  At Level 18.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 336|
 
 ![][3]![][4]
 ## Description
-Seviper is a Poison Pokemob. 
+Seviper is a Poison Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

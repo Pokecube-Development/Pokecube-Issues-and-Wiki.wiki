@@ -9,8 +9,10 @@ Number: 755|
 
 ![][3]![][4]
 ## Description
-Morelull is a Grass/Fairy Pokemob. 
-Morelull evolves into [Shiinotic][1] at Level 24. 
+Morelull is a Grass/Fairy Pokémob. 
+Morelull evolves into [Shiinotic][1]:
+-  At Level 24.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

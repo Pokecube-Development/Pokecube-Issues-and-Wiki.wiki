@@ -9,7 +9,7 @@ Number: 426|
 
 ![][3]![][4]
 ## Description
-Drifblim is a Ghost/Flying Pokemob. 
+Drifblim is a Ghost/Flying Pokémob. 
 Drifblim evolves from [Drifloon][2].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 360|
 
 ![][3]![][4]
 ## Description
-Wynaut is a Psychic Pokemob. 
-Wynaut evolves into [Wobbuffet][5] at Level 15. 
+Wynaut is a Psychic Pokémob. 
+Wynaut evolves into [Wobbuffet][5]:
+-  At Level 15.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,11 @@ Number: 757|
 
 ![][3]![][4]
 ## Description
-Salandit is a Poison/Fire Pokemob. 
-Salandit evolves into [Salazzle][1] at Level 33. 
+Salandit is a Poison/Fire Pokémob. 
+Salandit evolves into [Salazzle][1]:
+-  At Level 33.
+-  When female.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

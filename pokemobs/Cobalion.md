@@ -9,7 +9,7 @@ Number: 638|
 
 ![][3]![][4]
 ## Description
-Cobalion is a Steel/Fighting Pokemob. 
+Cobalion is a Steel/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

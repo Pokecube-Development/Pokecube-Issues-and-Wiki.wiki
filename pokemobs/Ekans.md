@@ -9,8 +9,10 @@ Number: 023|
 
 ![][3]![][4]
 ## Description
-Ekans is a Poison Pokemob. 
-Ekans evolves into [Arbok][1] at Level 22. 
+Ekans is a Poison Pokémob. 
+Ekans evolves into [Arbok][1]:
+-  At Level 22.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

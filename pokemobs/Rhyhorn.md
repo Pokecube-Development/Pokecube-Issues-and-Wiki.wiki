@@ -9,8 +9,10 @@ Number: 111|
 
 ![][3]![][4]
 ## Description
-Rhyhorn is a Ground/Rock Pokemob. 
-Rhyhorn evolves into [Rhydon][1] at Level 42. 
+Rhyhorn is a Ground/Rock Pokémob. 
+Rhyhorn evolves into [Rhydon][1]:
+-  At Level 42.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -53,7 +55,8 @@ Rhyhorn evolves into [Rhydon][1] at Level 42.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Nidoqueen][5]|[Nidoking][6]|[Rhydon][1]|[Rhyperior][7]| 
-|[Excadrill][8]|[Nidorino][9]|[Drilbur][10]| 
+|[Excadrill][8]|[Nidorino][9]|[Drilbur][10]|[NidoranM][11]| 
+|[Nidorina][12]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -63,7 +66,7 @@ Rhyhorn evolves into [Rhydon][1] at Level 42.
 | Jungle M| Birch Forest Hills M| Savanna M| Cold Taiga M| 
 | Taiga M| cave| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][13]-------[Home][14]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weezing
@@ -75,5 +78,7 @@ Rhyhorn evolves into [Rhydon][1] at Level 42.
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
-[11]: pokemobList
-[12]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/NidoranM
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
+[13]: pokemobList
+[14]: Home

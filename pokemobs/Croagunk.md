@@ -9,8 +9,10 @@ Number: 453|
 
 ![][3]![][4]
 ## Description
-Croagunk is a Poison/Fighting Pokemob. 
-Croagunk evolves into [Toxicroak][1] at Level 37. 
+Croagunk is a Poison/Fighting Pokémob. 
+Croagunk evolves into [Toxicroak][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 491|
 
 ![][3]![][4]
 ## Description
-Darkrai is a Dark Pokemob. 
+Darkrai is a Dark Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

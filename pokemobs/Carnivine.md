@@ -9,7 +9,7 @@ Number: 455|
 
 ![][3]![][4]
 ## Description
-Carnivine is a Grass Pokemob. 
+Carnivine is a Grass Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,26 +46,25 @@ Carnivine is a Grass Pokemob.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Bulbasaur][5]|[Ivysaur][6]|[Venusaur][7]|[Oddish][8]| 
-|[Gloom][9]|[Vileplume][10]|[Bellsprout][11]|[Weepinbell][12]| 
-|[Victreebel][13]|[Exeggcute][14]|[Exeggutor][15]|[Tangela][16]| 
-|[Bellossom][17]|[Sunkern][18]|[Sunflora][19]|[Pineco][20]| 
-|[Forretress][21]|[Treecko][22]|[Grovyle][23]|[Sceptile][24]| 
-|[Sceptile][25]|[Lotad][26]|[Lombre][27]|[Ludicolo][28]| 
-|[Seedot][29]|[Nuzleaf][30]|[Shiftry][31]|[Roselia][32]| 
-|[Tropius][33]|[Budew][34]|[Roserade][35]|[Cherubi][36]| 
-|[Cherrim][37]|[Snover][38]|[Abomasnow][39]|[Tangrowth][40]| 
-|[Petilil][41]|[Lilligant][42]|[Ferroseed][43]|[Ferrothorn][44]| 
-|[Chespin][45]|[Quilladin][46]|[Chesnaught][47]|[Flabebe][48]| 
-|[Floette][49]|[Florges][50]|[Phantump][51]|[Trevenant][52]| 
-|[Pumpkaboo][53]|[Gourgeist][54]| 
+|[Bulbasaur][5]|[Ivysaur][6]|[Venusaur][7]|[Vileplume][8]| 
+|[Bellsprout][9]|[Weepinbell][10]|[Victreebel][11]|[Exeggcute][12]| 
+|[Exeggutor][13]|[Tangela][14]|[Bellossom][15]|[Sunkern][16]| 
+|[Sunflora][17]|[Pineco][18]|[Forretress][19]|[Treecko][20]| 
+|[Grovyle][21]|[Sceptile][22]|[Sceptile][23]|[Lotad][24]| 
+|[Lombre][25]|[Ludicolo][26]|[Seedot][27]|[Nuzleaf][28]| 
+|[Shiftry][29]|[Roselia][30]|[Tropius][31]|[Budew][32]| 
+|[Roserade][33]|[Cherubi][34]|[Cherrim][35]|[Snover][36]| 
+|[Abomasnow][37]|[Tangrowth][38]|[Petilil][39]|[Lilligant][40]| 
+|[Ferroseed][41]|[Ferrothorn][42]|[Chespin][43]|[Quilladin][44]| 
+|[Chesnaught][45]|[Flabebe][46]|[Floette][47]|[Florges][48]| 
+|[Phantump][49]|[Trevenant][50]|[Pumpkaboo][51]|[Gourgeist][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleEdge| JungleHills| Jungle M| Jungle| 
 | JungleEdge M| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Toxicroak
@@ -74,52 +73,50 @@ Carnivine is a Grass Pokemob.
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bulbasaur
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ivysaur
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venusaur
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vileplume
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellsprout
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggcute
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggutor
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellossom
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sunkern
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sunflora
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pineco
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seedot
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nuzleaf
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shiftry
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roselia
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tropius
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Budew
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roserade
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherubi
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherrim
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snover
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abomasnow
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangrowth
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Petilil
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lilligant
-[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferroseed
-[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferrothorn
-[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chespin
-[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilladin
-[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chesnaught
-[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
-[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
-[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phantump
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[55]: pokemobList
-[56]: Home
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vileplume
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellsprout
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggcute
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggutor
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bellossom
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sunkern
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sunflora
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pineco
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seedot
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nuzleaf
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shiftry
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roselia
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tropius
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Budew
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roserade
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherubi
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cherrim
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snover
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abomasnow
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangrowth
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Petilil
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lilligant
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferroseed
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferrothorn
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chespin
+[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilladin
+[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chesnaught
+[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
+[47]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
+[49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phantump
+[50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
+[53]: pokemobList
+[54]: Home

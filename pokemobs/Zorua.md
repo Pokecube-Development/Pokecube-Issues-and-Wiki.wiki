@@ -9,8 +9,10 @@ Number: 570|
 
 ![][3]![][4]
 ## Description
-Zorua is a Dark Pokemob. 
-Zorua evolves into [Zoroark][1] at Level 30. 
+Zorua is a Dark Pokémob. 
+Zorua evolves into [Zoroark][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,10 +65,10 @@ Zorua evolves into [Zoroark][1] at Level 30.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garbodor
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zorua.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ZoruaS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vaporeon
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jolteon

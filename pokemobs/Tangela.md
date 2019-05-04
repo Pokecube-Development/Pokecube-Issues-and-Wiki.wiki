@@ -9,8 +9,10 @@ Number: 114|
 
 ![][3]![][4]
 ## Description
-Tangela is a Grass Pokemob. 
-Tangela evolves into [Tangrowth][5] when given a Air. 
+Tangela is a Grass Pokémob. 
+Tangela evolves into [Tangrowth][5]:
+-  And knows Ancient Power.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,14 +66,13 @@ Tangela evolves into [Tangrowth][5] when given a Air.
 |[Ferroseed][41]|[Ferrothorn][42]|[Chespin][43]|[Quilladin][44]| 
 |[Chesnaught][45]|[Flabebe][46]|[Floette][47]|[Florges][48]| 
 |[Phantump][49]|[Trevenant][50]|[Pumpkaboo][51]|[Gourgeist][52]| 
-|[Gloom][53]|[Oddish][54]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | JungleEdge| JungleHills| Jungle M| Jungle| 
 | JungleEdge M| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kangaskhan
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chansey
@@ -94,8 +95,8 @@ Tangela evolves into [Tangrowth][5] when given a Air.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -125,7 +126,5 @@ Tangela evolves into [Tangrowth][5] when given a Air.
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[55]: pokemobList
-[56]: Home
+[53]: pokemobList
+[54]: Home

@@ -9,7 +9,7 @@ Number: 124|
 
 ![][3]![][4]
 ## Description
-Jynx is a Ice/Psychic Pokemob. 
+Jynx is a Ice/Psychic Pokémob. 
 Jynx evolves from [Smoochum][5].
 
 ## Natural Moves List
@@ -66,9 +66,9 @@ Jynx evolves from [Smoochum][5].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Kadabra][6]|[Alakazam][7]|[Machop][8]|[Machoke][9]| 
-|[Machamp][10]|[Mr. Mime][11]|[Ralts][12]|[Kirlia][13]| 
-|[Gardevoir][14]|[Gothita][15]|[Gothorita][16]|[Gothitelle][17]| 
-|[Smoochum][5]|[Mime Jr.][18]| 
+|[Machamp][10]|[Mr. Mime][11]|[Smoochum][5]|[Ralts][12]| 
+|[Kirlia][13]|[Gardevoir][14]|[Gothita][15]|[Gothorita][16]| 
+|[Gothitelle][17]|[Mime Jr.][18]|[Abra][19]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ Jynx evolves from [Smoochum][5].
 | Ice Mountains| The End| Ice Plains| Cold Taiga Hills| 
 | Cold Taiga M| Cold Taiga| Taiga M| cave| 
 
-[List of Pokemobs][19]-------[Home][20]
+[List of Pokemobs][20]-------[Home][21]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scyther
@@ -97,5 +97,6 @@ Jynx evolves from [Smoochum][5].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[19]: pokemobList
-[20]: Home
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[20]: pokemobList
+[21]: Home

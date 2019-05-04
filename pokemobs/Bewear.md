@@ -9,7 +9,7 @@ Number: 760|
 
 ![][3]![][4]
 ## Description
-Bewear is a Normal/Fighting Pokemob. 
+Bewear is a Normal/Fighting Pokémob. 
 Bewear evolves from [Stufful][2].
 
 ## Natural Moves List

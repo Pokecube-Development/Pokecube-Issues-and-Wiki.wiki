@@ -9,8 +9,10 @@ Number: 271|
 
 ![][3]![][4]
 ## Description
-Lombre is a Water/Grass Pokemob. 
-Lombre evolves into [Ludicolo][1] when given a Water Stone. Lombre evolves from [Lotad][2].
+Lombre is a Water/Grass Pokémob. 
+Lombre evolves into [Ludicolo][1]:
+-  When given a Water Stone.
+Lombre evolves from [Lotad][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -91,8 +93,8 @@ Lombre evolves into [Ludicolo][1] when given a Water Stone. Lombre evolves from 
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seedot
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nuzleaf
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shiftry

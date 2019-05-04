@@ -9,7 +9,7 @@ Number: 586|
 
 ![][3]![][4]
 ## Description
-Sawsbuck is a Normal/Grass Pokemob. 
+Sawsbuck is a Normal/Grass Pokémob. 
 Sawsbuck evolves from [Deerling][2].
 
 ## Natural Moves List

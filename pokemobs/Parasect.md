@@ -9,8 +9,8 @@ Number: 047|
 
 ![][3]![][4]
 ## Description
-Parasect is a Bug/Grass Pokemob. 
-Parasect evolves from [Paras][2].
+[Paras][2]ect is a Bug/Grass Pokémob. 
+[Paras][2]ect evolves from [Paras][2].
 
 ## Natural Moves List
 | Level | Move | 

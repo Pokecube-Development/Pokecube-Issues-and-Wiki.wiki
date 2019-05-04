@@ -9,7 +9,7 @@ Number: 389|
 
 ![][3]![][4]
 ## Description
-Torterra is a Grass/Ground Pokemob. 
+Torterra is a Grass/Ground Pokémob. 
 Torterra evolves from [Grotle][2].
 
 ## Natural Moves List

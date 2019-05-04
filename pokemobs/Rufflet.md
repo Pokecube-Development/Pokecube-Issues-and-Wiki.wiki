@@ -9,8 +9,10 @@ Number: 627|
 
 ![][3]![][4]
 ## Description
-Rufflet is a Normal/Flying Pokemob. 
-Rufflet evolves into [Braviary][1] at Level 54. 
+Rufflet is a Normal/Flying Pokémob. 
+Rufflet evolves into [Braviary][1]:
+-  At Level 54.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

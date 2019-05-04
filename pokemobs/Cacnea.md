@@ -9,8 +9,10 @@ Number: 331|
 
 ![][3]![][4]
 ## Description
-Cacnea is a Grass Pokemob. 
-Cacnea evolves into [Cacturne][1] at Level 32. 
+Cacnea is a Grass Pokémob. 
+Cacnea evolves into [Cacturne][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 383|
 
 ![][3]![][4]
 ## Description
-Groudon is a Ground Pokemob. 
+Groudon is a Ground Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

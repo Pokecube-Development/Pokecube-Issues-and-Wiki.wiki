@@ -9,7 +9,7 @@ Number: 647|
 
 ![][3]![][4]
 ## Description
-Keldeo is a Water/Fighting Pokemob. 
+Keldeo is a Water/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

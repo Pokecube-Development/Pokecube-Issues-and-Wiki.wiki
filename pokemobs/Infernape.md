@@ -9,7 +9,7 @@ Number: 392|
 
 ![][3]![][4]
 ## Description
-Infernape is a Fire/Fighting Pokemob. 
+Infernape is a Fire/Fighting Pokémob. 
 Infernape evolves from [Monferno][2].
 
 ## Natural Moves List

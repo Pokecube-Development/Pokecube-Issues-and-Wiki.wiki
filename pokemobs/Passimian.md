@@ -9,7 +9,7 @@ Number: 766|
 
 ![][3]![][4]
 ## Description
-Passimian is a Fighting Pokemob. 
+Passimian is a Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

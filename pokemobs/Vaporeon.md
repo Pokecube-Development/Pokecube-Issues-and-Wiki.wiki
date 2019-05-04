@@ -9,7 +9,7 @@ Number: 134|
 
 ![][3]![][4]
 ## Description
-Vaporeon is a Water Pokemob. 
+Vaporeon is a Water Pokémob. 
 Vaporeon evolves from [Eevee][2].
 
 ## Natural Moves List
@@ -68,8 +68,8 @@ Vaporeon evolves from [Eevee][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Vaporeon.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/VaporeonS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flareon

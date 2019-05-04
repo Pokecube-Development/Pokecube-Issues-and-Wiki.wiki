@@ -9,7 +9,7 @@ Number: 487|
 
 ![][3]![][4]
 ## Description
-Giratina is a Ghost/Dragon Pokemob. 
+Giratina is a Ghost/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

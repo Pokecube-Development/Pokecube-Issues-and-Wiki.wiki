@@ -9,7 +9,7 @@ Number: 057|
 
 ![][3]![][4]
 ## Description
-Primeape is a Fighting Pokemob. 
+Primeape is a Fighting Pokémob. 
 Primeape evolves from [Mankey][2].
 
 ## Natural Moves List

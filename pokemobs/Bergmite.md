@@ -9,8 +9,10 @@ Number: 712|
 
 ![][3]![][4]
 ## Description
-Bergmite is a Ice Pokemob. 
-Bergmite evolves into [Avalugg][1] at Level 37. 
+Bergmite is a Ice Pokémob. 
+Bergmite evolves into [Avalugg][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,11 @@ Number: 137|
 
 ![][3]![][4]
 ## Description
-Porygon is a Normal Pokemob. 
-Porygon evolves into [Porygon2][5] when given a Up grade. 
+Porygon is a Normal Pokémob. 
+Porygon evolves into [Porygon2][5]:
+-  After being traded.
+-  When given a Up grade.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

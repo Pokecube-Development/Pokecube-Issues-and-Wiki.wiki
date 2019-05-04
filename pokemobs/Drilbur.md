@@ -9,8 +9,10 @@ Number: 529|
 
 ![][3]![][4]
 ## Description
-Drilbur is a Ground Pokemob. 
-Drilbur evolves into [Excadrill][1] at Level 31. 
+Drilbur is a Ground Pokémob. 
+Drilbur evolves into [Excadrill][1]:
+-  At Level 31.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,9 +45,9 @@ Drilbur evolves into [Excadrill][1] at Level 31.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Nidoqueen][5]|[Nidorino][6]|[Nidoking][7]|[Diglett][8]| 
-|[Diglett][9]|[Dugtrio][10]|[Dugtrio][11]|[Rhyhorn][12]| 
-|[Rhydon][13]|[Rhyperior][14]|[Excadrill][1]| 
+|[Nidoqueen][5]|[Nidoking][6]|[Diglett][7]|[Diglett][8]| 
+|[Dugtrio][9]|[Dugtrio][10]|[Rhyhorn][11]|[Rhydon][12]| 
+|[Rhyperior][13]|[Excadrill][1]|[Nidorina][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -61,14 +63,14 @@ Drilbur evolves into [Excadrill][1] at Level 31.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Drilbur.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/DrilburS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [15]: pokemobList
 [16]: Home

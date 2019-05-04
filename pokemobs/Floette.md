@@ -9,8 +9,10 @@ Number: 670|
 
 ![][3]![][4]
 ## Description
-Floette is a Fairy Pokemob. 
-Floette evolves into [Florges][1] when given a Shiny Stone. Floette evolves from [Flabebe][2].
+Floette is a Fairy Pokémob. 
+Floette evolves into [Florges][1]:
+-  When given a Shiny Stone.
+Floette evolves from [Flabebe][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -60,7 +62,7 @@ Floette evolves into [Florges][1] when given a Shiny Stone. Floette evolves from
 |[Lilligant][45]|[Ferroseed][46]|[Ferrothorn][47]|[Chespin][48]| 
 |[Quilladin][49]|[Chesnaught][50]|[Flabebe][2]|[Florges][1]| 
 |[Phantump][51]|[Trevenant][52]|[Pumpkaboo][53]|[Gourgeist][54]| 
-|[Gloom][55]|[Cleffa][56]|[Oddish][57]| 
+|[Cleffa][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,9 +72,9 @@ Floette evolves into [Florges][1] when given a Shiny Stone. Floette evolves from
 | |
 | --- |
 | Type: Fairy |
-![][58]![][59]
+![][56]![][57]
 
-[List of Pokemobs][60]-------[Home][61]
+[List of Pokemobs][58]-------[Home][59]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
@@ -99,8 +101,8 @@ Floette evolves into [Florges][1] when given a Shiny Stone. Floette evolves from
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -128,10 +130,8 @@ Floette evolves into [Florges][1] when given a Shiny Stone. Floette evolves from
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Floette%20Eternal.png
-[59]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Floette%20EternalS.png
-[60]: pokemobList
-[61]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Floette%20Eternal.png
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Floette%20EternalS.png
+[58]: pokemobList
+[59]: Home

@@ -9,7 +9,7 @@ Number: 380|
 
 ![][3]![][4]
 ## Description
-Latias is a Dragon/Psychic Pokemob. 
+Latias is a Dragon/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

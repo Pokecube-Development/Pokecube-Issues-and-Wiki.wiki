@@ -9,8 +9,10 @@ Number: 708|
 
 ![][3]![][4]
 ## Description
-Phantump is a Ghost/Grass Pokemob. 
-Phantump evolves into [Trevenant][1] when given a Air. 
+Phantump is a Ghost/Grass Pokémob. 
+Phantump evolves into [Trevenant][1]:
+-  After being traded.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,13 +61,12 @@ Phantump evolves into [Trevenant][1] when given a Air.
 |[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]| 
 |[Quilladin][45]|[Chesnaught][46]|[Flabebe][47]|[Floette][48]| 
 |[Florges][49]|[Trevenant][1]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Klefki
@@ -88,8 +89,8 @@ Phantump evolves into [Trevenant][1] when given a Air.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -118,7 +119,5 @@ Phantump evolves into [Trevenant][1] when given a Air.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

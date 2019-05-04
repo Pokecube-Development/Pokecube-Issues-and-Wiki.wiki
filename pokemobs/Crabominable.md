@@ -9,7 +9,7 @@ Number: 740|
 
 ![][3]![][4]
 ## Description
-Crabominable is a Fighting/Ice Pokemob. 
+Crabominable is a Fighting/Ice Pokémob. 
 Crabominable evolves from [Crabrawler][2].
 
 ## Natural Moves List

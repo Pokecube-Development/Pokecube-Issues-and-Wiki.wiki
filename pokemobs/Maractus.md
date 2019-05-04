@@ -9,7 +9,7 @@ Number: 556|
 
 ![][3]![][4]
 ## Description
-Maractus is a Grass Pokemob. 
+Maractus is a Grass Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

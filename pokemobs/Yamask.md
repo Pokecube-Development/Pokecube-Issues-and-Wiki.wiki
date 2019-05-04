@@ -9,8 +9,10 @@ Number: 562|
 
 ![][3]![][4]
 ## Description
-Yamask is a Ghost Pokemob. 
-Yamask evolves into [Cofagrigus][1] at Level 34. 
+Yamask is a Ghost Pokémob. 
+Yamask evolves into [Cofagrigus][1]:
+-  At Level 34.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

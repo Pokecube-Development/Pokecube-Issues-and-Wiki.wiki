@@ -9,8 +9,10 @@ Number: 749|
 
 ![][3]![][4]
 ## Description
-Mudbray is a Ground Pokemob. 
-Mudbray evolves into [Mudsdale][1] at Level 30. 
+Mudbray is a Ground Pokémob. 
+Mudbray evolves into [Mudsdale][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

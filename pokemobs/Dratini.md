@@ -9,8 +9,10 @@ Number: 147|
 
 ![][3]![][4]
 ## Description
-Dratini is a Dragon Pokemob. 
-Dratini evolves into [Dragonair][1] at Level 30. 
+Dratini is a Dragon Pokémob. 
+Dratini evolves into [Dragonair][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -56,7 +58,7 @@ Dratini evolves into [Dragonair][1] at Level 30.
 |[Gabite][20]|[Garchomp][21]|[Axew][22]|[Fraxure][23]| 
 |[Haxorus][24]|[Druddigon][25]|[Deino][26]|[Zweilous][27]| 
 |[Hydreigon][28]|[Dragalge][29]|[Sliggoo][30]|[Goodra][31]| 
-|[Swablu][32]|[Vibrava][33]|[Skrelp][34]| 
+|[Skrelp][32]|[Charmeleon][33]|[Swablu][34]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,13 +77,13 @@ Dratini evolves into [Dragonair][1] at Level 30.
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
@@ -95,8 +97,8 @@ Dratini evolves into [Dragonair][1] at Level 30.
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [35]: pokemobList
 [36]: Home

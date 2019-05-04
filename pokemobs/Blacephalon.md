@@ -9,7 +9,7 @@ Number: 806|
 
 ![][3]![][4]
 ## Description
-Blacephalon is a Fire/Ghost Pokemob. 
+Blacephalon is a Fire/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

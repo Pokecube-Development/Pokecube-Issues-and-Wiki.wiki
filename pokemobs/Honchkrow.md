@@ -9,7 +9,7 @@ Number: 430|
 
 ![][3]![][4]
 ## Description
-Honchkrow is a Dark/Flying Pokemob. 
+Honchkrow is a Dark/Flying Pokémob. 
 Honchkrow evolves from [Murkrow][5].
 
 ## Natural Moves List
@@ -51,16 +51,16 @@ Honchkrow evolves from [Murkrow][5].
 |[Pidgey][6]|[Pidgeotto][7]|[Pidgeot][8]|[Spearow][9]| 
 |[Fearow][10]|[Psyduck][11]|[Golduck][12]|[Farfetch'd][13]| 
 |[Doduo][14]|[Dodrio][15]|[Aerodactyl][16]|[Hoothoot][17]| 
-|[Noctowl][18]|[Natu][19]|[Xatu][20]|[Murkrow][5]| 
-|[Delibird][21]|[Skarmory][22]|[Torchic][23]|[Combusken][24]| 
-|[Blaziken][25]|[Taillow][26]|[Swellow][27]|[Wingull][28]| 
-|[Pelipper][29]|[Swablu][30]|[Piplup][31]|[Prinplup][32]| 
-|[Empoleon][33]|[Starly][34]|[Staravia][35]|[Staraptor][36]| 
-|[Chatot][37]|[Pidove][38]|[Tranquill][39]|[Unfezant][40]| 
-|[Sigilyph][41]|[Archen][42]|[Archeops][43]|[Ducklett][44]| 
-|[Swanna][45]|[Rufflet][46]|[Braviary][47]|[Vullaby][48]| 
-|[Mandibuzz][49]|[Fletchling][50]|[Fletchinder][51]|[Talonflame][52]| 
-|[Hawlucha][53]| 
+|[Noctowl][18]|[Natu][19]|[Xatu][20]|[Delibird][21]| 
+|[Skarmory][22]|[Torchic][23]|[Combusken][24]|[Blaziken][25]| 
+|[Taillow][26]|[Swellow][27]|[Wingull][28]|[Pelipper][29]| 
+|[Swablu][30]|[Piplup][31]|[Prinplup][32]|[Empoleon][33]| 
+|[Starly][34]|[Staravia][35]|[Staraptor][36]|[Chatot][37]| 
+|[Pidove][38]|[Tranquill][39]|[Unfezant][40]|[Sigilyph][41]| 
+|[Archen][42]|[Archeops][43]|[Ducklett][44]|[Swanna][45]| 
+|[Rufflet][46]|[Braviary][47]|[Vullaby][48]|[Mandibuzz][49]| 
+|[Fletchling][50]|[Fletchinder][51]|[Talonflame][52]|[Hawlucha][53]| 
+|[Murkrow][5]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

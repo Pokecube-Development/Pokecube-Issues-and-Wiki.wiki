@@ -9,7 +9,7 @@ Number: 640|
 
 ![][3]![][4]
 ## Description
-Virizion is a Grass/Fighting Pokemob. 
+Virizion is a Grass/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

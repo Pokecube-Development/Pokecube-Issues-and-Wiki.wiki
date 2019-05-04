@@ -9,7 +9,7 @@ Number: 489|
 
 ![][3]![][4]
 ## Description
-Phione is a Water Pokemob. 
+Phione is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

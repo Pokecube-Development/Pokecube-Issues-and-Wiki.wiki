@@ -9,7 +9,7 @@ Number: 741|
 
 ![][3]![][4]
 ## Description
-Oricorio is a Fire/Flying Pokemob. 
+Oricorio is a Fire/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

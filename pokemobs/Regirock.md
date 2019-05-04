@@ -9,7 +9,7 @@ Number: 377|
 
 ![][3]![][4]
 ## Description
-Regirock is a Rock Pokemob. 
+Regirock is a Rock Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

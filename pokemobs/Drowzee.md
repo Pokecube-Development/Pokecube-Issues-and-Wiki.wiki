@@ -9,8 +9,10 @@ Number: 096|
 
 ![][3]![][4]
 ## Description
-Drowzee is a Psychic Pokemob. 
-Drowzee evolves into [Hypno][1] at Level 26. 
+Drowzee is a Psychic Pokémob. 
+Drowzee evolves into [Hypno][1]:
+-  At Level 26.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

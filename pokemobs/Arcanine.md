@@ -9,7 +9,7 @@ Number: 059|
 
 ![][3]![][4]
 ## Description
-Arcanine is a Fire Pokemob. 
+Arcanine is a Fire Pokémob. 
 Arcanine evolves from [Growlithe][2].
 
 ## Natural Moves List

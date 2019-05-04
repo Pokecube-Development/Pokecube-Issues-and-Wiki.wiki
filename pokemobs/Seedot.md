@@ -9,8 +9,10 @@ Number: 273|
 
 ![][3]![][4]
 ## Description
-Seedot is a Grass Pokemob. 
-Seedot evolves into [Nuzleaf][1] at Level 14. 
+Seedot is a Grass Pokémob. 
+Seedot evolves into [Nuzleaf][1]:
+-  At Level 14.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,7 +52,6 @@ Seedot evolves into [Nuzleaf][1] at Level 14.
 |[Ferroseed][39]|[Ferrothorn][40]|[Chespin][41]|[Quilladin][42]| 
 |[Chesnaught][43]|[Flabebe][44]|[Floette][45]|[Florges][46]| 
 |[Phantump][47]|[Trevenant][48]|[Pumpkaboo][49]|[Gourgeist][50]| 
-|[Gloom][51]|[Oddish][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -59,7 +60,7 @@ Seedot evolves into [Nuzleaf][1] at Level 14.
 | Redwood Taiga Hills M| Birch Forest Hills| ForestHills| Birch Forest| 
 | Birch Forest M| 
 
-[List of Pokemobs][53]-------[Home][54]
+[List of Pokemobs][51]-------[Home][52]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nuzleaf
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ludicolo
@@ -82,8 +83,8 @@ Seedot evolves into [Nuzleaf][1] at Level 14.
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Forretress
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lotad
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lombre
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shiftry
@@ -111,7 +112,5 @@ Seedot evolves into [Nuzleaf][1] at Level 14.
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[53]: pokemobList
-[54]: Home
+[51]: pokemobList
+[52]: Home

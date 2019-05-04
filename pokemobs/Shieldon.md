@@ -9,8 +9,10 @@ Number: 410|
 
 ![][3]![][4]
 ## Description
-Shieldon is a Rock/Steel Pokemob. 
-Shieldon evolves into [Bastiodon][1] at Level 30. 
+Shieldon is a Rock/Steel Pokémob. 
+Shieldon evolves into [Bastiodon][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

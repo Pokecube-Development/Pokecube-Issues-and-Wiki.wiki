@@ -9,7 +9,7 @@ Number: 234|
 
 ![][3]![][4]
 ## Description
-Stantler is a Normal Pokemob. 
+Stantler is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

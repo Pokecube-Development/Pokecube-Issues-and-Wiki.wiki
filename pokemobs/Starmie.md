@@ -9,7 +9,7 @@ Number: 121|
 
 ![][3]![][4]
 ## Description
-Starmie is a Water/Psychic Pokemob. 
+Starmie is a Water/Psychic Pokémob. 
 Starmie evolves from [Staryu][2].
 
 ## Natural Moves List

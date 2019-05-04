@@ -9,8 +9,10 @@ Number: 568|
 
 ![][3]![][4]
 ## Description
-Trubbish is a Poison Pokemob. 
-Trubbish evolves into [Garbodor][1] at Level 36. 
+Trubbish is a Poison Pokémob. 
+Trubbish evolves into [Garbodor][1]:
+-  At Level 36.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 153|
 
 ![][3]![][4]
 ## Description
-Bayleef is a Grass Pokemob. 
-Bayleef evolves into [Meganium][1] at Level 32. Bayleef evolves from [Chikorita][2].
+Bayleef is a Grass Pokémob. 
+Bayleef evolves into [Meganium][1]:
+-  At Level 32.
+Bayleef evolves from [Chikorita][2].
 
 ## Natural Moves List
 | Level | Move | 

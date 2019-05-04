@@ -9,8 +9,10 @@ Number: 808|
 
 ![][3]![][4]
 ## Description
-Meltan is a Steel Pokemob. 
-Meltan evolves into [Melmetal][1] at Level 32. 
+Meltan is a Steel Pokémob. 
+Meltan evolves into [Melmetal][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

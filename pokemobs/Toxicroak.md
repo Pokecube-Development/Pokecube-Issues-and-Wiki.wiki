@@ -9,7 +9,7 @@ Number: 454|
 
 ![][3]![][4]
 ## Description
-Toxicroak is a Poison/Fighting Pokemob. 
+Toxicroak is a Poison/Fighting Pokémob. 
 Toxicroak evolves from [Croagunk][2].
 
 ## Natural Moves List

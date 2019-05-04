@@ -9,8 +9,43 @@ Number: 665|
 
 ![][3]![][4]
 ## Description
-Spewpa is a Bug Pokemob. 
-Spewpa evolves into [Vivillon][5] at Level 12. Spewpa evolves into [Vivillon][6] at Level 12. Spewpa evolves into [Vivillon][7] at Level 12. Spewpa evolves into [Vivillon][8] at Level 12. Spewpa evolves into [Vivillon][9] at Level 12. Spewpa evolves into [Vivillon][10] at Level 12. Spewpa evolves into [Vivillon][11] at Level 12. Spewpa evolves into [Vivillon][12] at Level 12. Spewpa evolves into [Vivillon][13] at Level 12. Spewpa evolves into [Vivillon][14] at Level 12. Spewpa evolves into [Vivillon][15] at Level 12. Spewpa evolves into [Vivillon][1] at Level 12. Spewpa evolves from [Scatterbug][2].
+Spewpa is a Bug Pokémob. 
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Plains, Sunflower Plains, Forest, ForestHills, Birch Forest, Birch Forest Hills, Roofed Forest, Flower Forest, Birch Forest M, Mega Spruce Taiga, Redwood Taiga Hills M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [MushroomIslandShore, Beach, Stone Beach, Ocean, Deep Ocean].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Desert, DesertHills, Mesa, Mesa Plateau F, Mesa Plateau, Desert M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Hell].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [The End].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Ice Plains Spikes].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Taiga, The End, FrozenOcean, FrozenRiver, Ice Plains, Ice Mountains, TaigaHills, Cold Beach, Cold Taiga, Cold Taiga Hills, Mega Taiga, Mega Taiga Hills, Taiga M, Ice Plains Spikes, Cold Taiga M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Jungle, JungleHills, JungleEdge, Jungle M, JungleEdge M, Swampland, Swampland M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Savanna, Savanna Plateau, Savanna M, Savanna Plateau M, Mesa (Bryce), Mesa Plateau M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [village].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+-  In [Extreme Hills, Ice Mountains, Extreme Hills Edge, Extreme Hills+, Extreme Hills M, Taiga M, Jungle M, Birch Forest Hills M, Roofed Forest M, Cold Taiga M, Extreme Hills+ M, Savanna M, Mesa (Bryce), Mesa Plateau M].
+Spewpa evolves into [[[[[[[[[[[[Vivillon][1]][15]][14]][13]][12]][11]][10]][9]][8]][7]][6]][5]:
+-  At Level 12.
+Spewpa evolves from [Scatterbug][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -36,16 +71,16 @@ Spewpa evolves into [Vivillon][5] at Level 12. Spewpa evolves into [Vivillon][6]
 |[Vespiquen][52]|[Yanmega][53]|[Sewaddle][54]|[Swadloon][55]| 
 |[Leavanny][56]|[Dwebble][57]|[Crustle][58]|[Karrablast][59]| 
 |[Escavalier][60]|[Durant][61]|[Larvesta][62]|[Volcarona][63]| 
-|[Genesect][64]|[Scatterbug][2]|[Vivillon][8]|[Vivillon][9]| 
-|[Vivillon][5]|[Vivillon][6]|[Vivillon][7]|[Vivillon][10]| 
-|[Vivillon][14]|[Vivillon][15]|[Vivillon][1]|[Vivillon][11]| 
-|[Vivillon][12]|[Vivillon][13]| 
+|[Genesect][64]|[Scatterbug][2]|[Vivillon][13]|[Vivillon][1]| 
+|[Vivillon][15]|[Vivillon][10]|[Vivillon][11]|[Vivillon][12]| 
+|[Vivillon][6]|[Vivillon][7]|[Vivillon][9]|[Vivillon][14]| 
+|[Vivillon][8]|[Vivillon][5]|[Venonat][65]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | all| 
 
-[List of Pokemobs][65]-------[Home][66]
+[List of Pokemobs][66]-------[Home][67]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
@@ -111,5 +146,6 @@ Spewpa evolves into [Vivillon][5] at Level 12. Spewpa evolves into [Vivillon][6]
 [62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Larvesta
 [63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Volcarona
 [64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Genesect
-[65]: pokemobList
-[66]: Home
+[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[66]: pokemobList
+[67]: Home

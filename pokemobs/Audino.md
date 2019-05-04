@@ -9,7 +9,7 @@ Number: 531|
 
 ![][3]![][4]
 ## Description
-Audino is a Normal Pokemob. 
+Audino is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

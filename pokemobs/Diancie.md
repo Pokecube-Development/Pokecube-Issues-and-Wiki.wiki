@@ -9,7 +9,7 @@ Number: 719|
 
 ![][3]![][4]
 ## Description
-Diancie is a Rock/Fairy Pokemob. 
+Diancie is a Rock/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

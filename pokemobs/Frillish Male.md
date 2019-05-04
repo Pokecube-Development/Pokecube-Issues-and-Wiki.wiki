@@ -9,8 +9,10 @@ Number: 592|
 
 ![][3]![][4]
 ## Description
-Frillish is a Water/Ghost Pokemob. 
-Frillish evolves into [Jellicent][1] at Level 40. 
+Frillish is a Water/Ghost Pokémob. 
+Frillish evolves into [Jellicent][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

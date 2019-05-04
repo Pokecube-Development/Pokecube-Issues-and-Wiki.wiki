@@ -9,8 +9,10 @@ Number: 504|
 
 ![][3]![][4]
 ## Description
-Patrat is a Normal Pokemob. 
-Patrat evolves into [Watchog][1] at Level 20. 
+Patrat is a Normal Pokémob. 
+Patrat evolves into [Watchog][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -51,13 +53,13 @@ Patrat evolves into [Watchog][1] at Level 20.
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Oshawott][17]|[Dewott][18]|[Samurott][2]|[Watchog][1]| 
-|[Cyndaquil][19]|[Sentret][20]| 
+|[Cyndaquil][19]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][21]-------[Home][22]
+[List of Pokemobs][20]-------[Home][21]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Samurott
@@ -78,6 +80,5 @@ Patrat evolves into [Watchog][1] at Level 20.
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oshawott
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[21]: pokemobList
-[22]: Home
+[20]: pokemobList
+[21]: Home

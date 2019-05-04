@@ -9,7 +9,7 @@ Number: 445|
 
 ![][3]![][4]
 ## Description
-Garchomp is a Dragon/Ground Pokemob. 
+Garchomp is a Dragon/Ground Pokémob. 
 Garchomp evolves from [Gabite][2].
 
 ## Natural Moves List
@@ -59,7 +59,7 @@ Garchomp evolves from [Gabite][2].
 |[Gible][21]|[Gabite][2]|[Axew][22]|[Fraxure][23]| 
 |[Haxorus][24]|[Druddigon][25]|[Deino][26]|[Zweilous][27]| 
 |[Hydreigon][28]|[Dragalge][29]|[Sliggoo][30]|[Goodra][31]| 
-|[Swablu][32]|[Vibrava][33]|[Skrelp][34]| 
+|[Skrelp][32]|[Charmeleon][33]|[Swablu][34]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -91,8 +91,8 @@ Garchomp evolves from [Gabite][2].
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
@@ -104,9 +104,9 @@ Garchomp evolves from [Gabite][2].
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [35]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20Mega.png
 [36]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Garchomp%20MegaS.png
 [37]: pokemobList

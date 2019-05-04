@@ -9,8 +9,10 @@ Number: 722|
 
 ![][3]![][4]
 ## Description
-Rowlet is a Grass/Flying Pokemob. 
-Rowlet evolves into [Dartrix][1] at Level 17. 
+Rowlet is a Grass/Flying Pokémob. 
+Rowlet evolves into [Dartrix][1]:
+-  At Level 17.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

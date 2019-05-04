@@ -9,8 +9,10 @@ Number: 803|
 
 ![][3]![][4]
 ## Description
-Poipole is a Poison Pokemob. 
-Poipole evolves into [Naganadel][1] when given a Air. 
+Poipole is a Poison Pokémob. 
+Poipole evolves into [Naganadel][1]:
+-  And knows Dragon Pulse.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

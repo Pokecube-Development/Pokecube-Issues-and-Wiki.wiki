@@ -9,8 +9,10 @@ Number: 088|
 
 ![][3]![][4]
 ## Description
-Grimer is a Poison Pokemob. 
-Grimer evolves into [Muk][1] at Level 38. 
+Grimer is a Poison Pokémob. 
+Grimer evolves into [Muk][1]:
+-  At Level 38.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 292|
 
 ![][3]![][4]
 ## Description
-Shedinja is a Bug/Ghost Pokemob. 
+Shedinja is a Bug/Ghost Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -59,9 +59,9 @@ Shedinja is a Bug/Ghost Pokemob.
 |[Yanmega][40]|[Sewaddle][41]|[Swadloon][42]|[Leavanny][43]| 
 |[Dwebble][44]|[Crustle][45]|[Karrablast][46]|[Escavalier][47]| 
 |[Durant][48]|[Larvesta][49]|[Volcarona][50]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]|[Venonat][55]| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whismur
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninjask
@@ -117,5 +117,6 @@ Shedinja is a Bug/Ghost Pokemob.
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: pokemobList
-[56]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[56]: pokemobList
+[57]: Home

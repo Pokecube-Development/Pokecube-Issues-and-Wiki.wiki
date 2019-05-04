@@ -9,7 +9,7 @@ Number: 277|
 
 ![][3]![][4]
 ## Description
-Swellow is a Normal/Flying Pokemob. 
+Swellow is a Normal/Flying Pokémob. 
 Swellow evolves from [Taillow][2].
 
 ## Natural Moves List
@@ -62,6 +62,7 @@ Swellow evolves from [Taillow][2].
 |[Archen][39]|[Archeops][40]|[Ducklett][41]|[Swanna][42]| 
 |[Rufflet][43]|[Braviary][44]|[Vullaby][45]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -71,7 +72,7 @@ Swellow evolves from [Taillow][2].
 | Birch Forest Hills| ForestHills| Birch Forest| Sunflower Plains| 
 | Birch Forest M| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wingull
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Taillow
@@ -123,5 +124,6 @@ Swellow evolves from [Taillow][2].
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

@@ -9,8 +9,10 @@ Number: 156|
 
 ![][3]![][4]
 ## Description
-Quilava is a Fire Pokemob. 
-Quilava evolves into [Typhlosion][1] at Level 36. Quilava evolves from [Cyndaquil][2].
+Quilava is a Fire Pokémob. 
+Quilava evolves into [Typhlosion][1]:
+-  At Level 36.
+Quilava evolves from [Cyndaquil][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -54,7 +56,7 @@ Quilava evolves into [Typhlosion][1] at Level 36. Quilava evolves from [Cyndaqui
 |[Linoone][8]|[Zangoose][9]|[Buizel][10]|[Floatzel][11]| 
 |[Stunky][12]|[Skuntank][13]|[Weavile][14]|[Oshawott][15]| 
 |[Dewott][16]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][2]|[Sentret][20]| 
+|[Sentret][20]|[Cyndaquil][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

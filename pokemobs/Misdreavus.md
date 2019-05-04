@@ -9,8 +9,10 @@ Number: 200|
 
 ![][3]![][4]
 ## Description
-Misdreavus is a Ghost Pokemob. 
-Misdreavus evolves into [Mismagius][5] when given a Dusk Stone. 
+Misdreavus is a Ghost Pokémob. 
+Misdreavus evolves into [Mismagius][5]:
+-  When given a Dusk Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 403|
 
 ![][3]![][4]
 ## Description
-Shinx is a Electric Pokemob. 
-Shinx evolves into [Luxio][1] at Level 15. 
+Shinx is a Electric Pokémob. 
+Shinx evolves into [Luxio][1]:
+-  At Level 15.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -60,10 +62,10 @@ Shinx evolves into [Luxio][1] at Level 15.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kricketune%20Male
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Shinx.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ShinxS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty

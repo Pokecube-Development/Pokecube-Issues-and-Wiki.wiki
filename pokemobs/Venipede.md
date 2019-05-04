@@ -9,8 +9,10 @@ Number: 543|
 
 ![][3]![][4]
 ## Description
-Venipede is a Bug/Poison Pokemob. 
-Venipede evolves into [Whirlipede][1] at Level 22. 
+Venipede is a Bug/Poison Pokémob. 
+Venipede evolves into [Whirlipede][1]:
+-  At Level 22.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

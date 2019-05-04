@@ -9,8 +9,10 @@ Number: 634|
 
 ![][3]![][4]
 ## Description
-Zweilous is a Dark/Dragon Pokemob. 
-Zweilous evolves into [Hydreigon][1] at Level 64. Zweilous evolves from [Deino][2].
+Zweilous is a Dark/Dragon Pokémob. 
+Zweilous evolves into [Hydreigon][1]:
+-  At Level 64.
+Zweilous evolves from [Deino][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,7 +58,7 @@ Zweilous evolves into [Hydreigon][1] at Level 64. Zweilous evolves from [Deino][
 |[Gible][21]|[Gabite][22]|[Garchomp][23]|[Axew][24]| 
 |[Fraxure][25]|[Haxorus][26]|[Druddigon][27]|[Deino][2]| 
 |[Hydreigon][1]|[Dragalge][28]|[Sliggoo][29]|[Goodra][30]| 
-|[Swablu][31]|[Vibrava][32]|[Skrelp][33]| 
+|[Skrelp][31]|[Charmeleon][32]|[Swablu][33]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -77,8 +79,8 @@ Zweilous evolves into [Hydreigon][1] at Level 64. Zweilous evolves from [Deino][
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
@@ -94,8 +96,8 @@ Zweilous evolves into [Hydreigon][1] at Level 64. Zweilous evolves from [Deino][
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [34]: pokemobList
 [35]: Home

@@ -9,7 +9,7 @@ Number: 703|
 
 ![][3]![][4]
 ## Description
-Carbink is a Rock/Fairy Pokemob. 
+Carbink is a Rock/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

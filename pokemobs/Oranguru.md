@@ -9,7 +9,7 @@ Number: 765|
 
 ![][3]![][4]
 ## Description
-Oranguru is a Normal/Psychic Pokemob. 
+Oranguru is a Normal/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

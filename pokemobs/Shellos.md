@@ -9,8 +9,10 @@ Number: 422|
 
 ![][3]![][4]
 ## Description
-Shellos is a Water Pokemob. 
-Shellos evolves into [Gastrodon][1] at Level 30. 
+Shellos is a Water Pokémob. 
+Shellos evolves into [Gastrodon][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

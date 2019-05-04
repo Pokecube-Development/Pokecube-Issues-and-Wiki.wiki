@@ -9,7 +9,7 @@ Number: 788|
 
 ![][3]![][4]
 ## Description
-Tapu Fini is a Water/Fairy Pokemob. 
+Tapu Fini is a Water/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

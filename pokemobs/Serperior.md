@@ -9,7 +9,7 @@ Number: 497|
 
 ![][3]![][4]
 ## Description
-Serperior is a Grass Pokemob. 
+Serperior is a Grass Pokémob. 
 Serperior evolves from [Servine][2].
 
 ## Natural Moves List

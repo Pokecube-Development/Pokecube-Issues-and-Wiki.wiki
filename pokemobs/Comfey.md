@@ -9,7 +9,7 @@ Number: 764|
 
 ![][3]![][4]
 ## Description
-Comfey is a Fairy Pokemob. 
+Comfey is a Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

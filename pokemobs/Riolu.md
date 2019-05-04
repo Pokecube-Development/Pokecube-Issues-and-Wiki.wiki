@@ -9,8 +9,10 @@ Number: 447|
 
 ![][3]![][4]
 ## Description
-Riolu is a Fighting Pokemob. 
-Riolu evolves into [Lucario][1] when given a Air. 
+Riolu is a Fighting Pokémob. 
+Riolu evolves into [Lucario][1]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 787|
 
 ![][3]![][4]
 ## Description
-Tapu Bulu is a Grass/Fairy Pokemob. 
+Tapu Bulu is a Grass/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

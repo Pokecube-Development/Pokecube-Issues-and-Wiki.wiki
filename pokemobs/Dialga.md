@@ -9,7 +9,7 @@ Number: 483|
 
 ![][3]![][4]
 ## Description
-Dialga is a Steel/Dragon Pokemob. 
+Dialga is a Steel/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

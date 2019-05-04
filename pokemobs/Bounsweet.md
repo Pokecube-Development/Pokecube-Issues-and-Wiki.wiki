@@ -9,8 +9,10 @@ Number: 761|
 
 ![][3]![][4]
 ## Description
-Bounsweet is a Grass Pokemob. 
-Bounsweet evolves into [Steenee][1] at Level 18. 
+Bounsweet is a Grass Pokémob. 
+Bounsweet evolves into [Steenee][1]:
+-  At Level 18.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

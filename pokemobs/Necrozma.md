@@ -9,7 +9,7 @@ Number: 800|
 
 ![][3]![][4]
 ## Description
-Necrozma is a Psychic Pokemob. 
+Necrozma is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

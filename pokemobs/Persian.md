@@ -9,7 +9,7 @@ Number: 053|
 
 ![][3]![][4]
 ## Description
-Persian is a Normal Pokemob. 
+Persian is a Normal Pokémob. 
 Persian evolves from [Meowth][2].
 
 ## Natural Moves List

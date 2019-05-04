@@ -9,7 +9,7 @@ Number: 480|
 
 ![][3]![][4]
 ## Description
-Uxie is a Psychic Pokemob. 
+Uxie is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

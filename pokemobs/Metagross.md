@@ -9,7 +9,7 @@ Number: 376|
 
 ![][3]![][4]
 ## Description
-Metagross is a Steel/Psychic Pokemob. 
+Metagross is a Steel/Psychic Pokémob. 
 Metagross evolves from [Metang][2].
 
 ## Natural Moves List
@@ -53,7 +53,7 @@ Metagross evolves from [Metang][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Beldum][5]|[Metang][2]|[Metagross][6]| 
+|[Metang][2]|[Metagross][5]|[Beldum][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,8 +75,8 @@ Metagross evolves from [Metang][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metang
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Metagross.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MetagrossS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beldum
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metagross%20Mega
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Metagross%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beldum
 [7]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Metagross%20Mega.png
 [8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Metagross%20MegaS.png
 [9]: pokemobList

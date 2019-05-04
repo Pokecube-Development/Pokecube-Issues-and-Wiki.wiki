@@ -9,7 +9,7 @@ Number: 635|
 
 ![][3]![][4]
 ## Description
-Hydreigon is a Dark/Dragon Pokemob. 
+Hydreigon is a Dark/Dragon Pokémob. 
 Hydreigon evolves from [Zweilous][2].
 
 ## Natural Moves List
@@ -60,12 +60,12 @@ Hydreigon evolves from [Zweilous][2].
 | --- | --- | --- | --- |
 |[Charizard][5]|[Horsea][6]|[Seadra][7]|[Gyarados][8]| 
 |[Dratini][9]|[Dragonair][10]|[Dragonite][11]|[Kingdra][12]| 
-|[Flygon][13]|[Swablu][14]|[Altaria][15]|[Altaria][16]| 
-|[Milotic][17]|[Bagon][18]|[Shelgon][19]|[Salamence][20]| 
-|[Salamence][21]|[Gible][22]|[Gabite][23]|[Garchomp][24]| 
-|[Axew][25]|[Fraxure][26]|[Haxorus][27]|[Druddigon][28]| 
-|[Deino][29]|[Zweilous][2]|[Dragalge][30]|[Sliggoo][31]| 
-|[Goodra][32]|[Vibrava][33]|[Skrelp][34]| 
+|[Flygon][13]|[Altaria][14]|[Altaria][15]|[Milotic][16]| 
+|[Bagon][17]|[Shelgon][18]|[Salamence][19]|[Salamence][20]| 
+|[Gible][21]|[Gabite][22]|[Garchomp][23]|[Axew][24]| 
+|[Fraxure][25]|[Haxorus][26]|[Druddigon][27]|[Deino][28]| 
+|[Zweilous][2]|[Skrelp][29]|[Dragalge][30]|[Sliggoo][31]| 
+|[Goodra][32]|[Charmeleon][33]|[Swablu][34]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -86,26 +86,26 @@ Hydreigon evolves from [Zweilous][2].
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
 [32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
 [35]: pokemobList
 [36]: Home

@@ -9,7 +9,7 @@ Number: 743|
 
 ![][3]![][4]
 ## Description
-Ribombee is a Bug/Fairy Pokemob. 
+Ribombee is a Bug/Fairy Pokémob. 
 Ribombee evolves from [Cutiefly][2].
 
 ## Natural Moves List

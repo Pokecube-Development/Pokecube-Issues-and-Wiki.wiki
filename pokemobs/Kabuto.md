@@ -9,8 +9,10 @@ Number: 140|
 
 ![][3]![][4]
 ## Description
-Kabuto is a Rock/Water Pokemob. 
-Kabuto evolves into [Kabutops][1] at Level 40. 
+Kabuto is a Rock/Water Pokémob. 
+Kabuto evolves into [Kabutops][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

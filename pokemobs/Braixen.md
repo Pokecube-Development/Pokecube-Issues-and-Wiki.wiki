@@ -9,8 +9,10 @@ Number: 654|
 
 ![][3]![][4]
 ## Description
-Braixen is a Fire Pokemob. 
-Braixen evolves into [Delphox][1] at Level 36. Braixen evolves from [Fennekin][2].
+Braixen is a Fire Pokémob. 
+Braixen evolves into [Delphox][1]:
+-  At Level 36.
+Braixen evolves from [Fennekin][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -72,8 +74,8 @@ Braixen evolves into [Delphox][1] at Level 36. Braixen evolves from [Fennekin][2
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fennekin
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Braixen.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BraixenS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Eevee

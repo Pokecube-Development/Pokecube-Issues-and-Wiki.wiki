@@ -9,7 +9,7 @@ Number: 224|
 
 ![][3]![][4]
 ## Description
-Octillery is a Water Pokemob. 
+Octillery is a Water Pokémob. 
 Octillery evolves from [Remoraid][2].
 
 ## Natural Moves List
@@ -53,7 +53,7 @@ Octillery evolves from [Remoraid][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Inkay][5]|[Malamar][6]|[Remoraid][2]| 
+|[Remoraid][2]|[Inkay][5]|[Malamar][6]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,7 +9,7 @@ Number: 649|
 
 ![][3]![][4]
 ## Description
-Genesect is a Bug/Steel Pokemob. 
+Genesect is a Bug/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -66,30 +66,30 @@ Genesect is a Bug/Steel Pokemob.
 |[Vespiquen][41]|[Yanmega][42]|[Sewaddle][43]|[Swadloon][44]| 
 |[Leavanny][45]|[Dwebble][46]|[Crustle][47]|[Karrablast][48]| 
 |[Escavalier][49]|[Durant][50]|[Larvesta][51]|[Volcarona][52]| 
-|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][56]| 
 ## Alternate Formes
 ## Genesect
 | |
 | --- |
 | Type: Bug/Steel |
-![][56]![][57]
+![][57]![][58]
 ## Genesect
 | |
 | --- |
 | Type: Bug/Steel |
-![][58]![][59]
+![][59]![][60]
 ## Genesect
 | |
 | --- |
 | Type: Bug/Steel |
-![][60]![][61]
+![][61]![][62]
 ## Genesect
 | |
 | --- |
 | Type: Bug/Steel |
-![][62]![][63]
+![][63]![][64]
 
-[List of Pokemobs][64]-------[Home][65]
+[List of Pokemobs][65]-------[Home][66]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chespin
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meloetta%20Aria
@@ -146,13 +146,14 @@ Genesect is a Bug/Steel Pokemob.
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectBDrive.png
-[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectBDriveS.png
-[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectCDrive.png
-[59]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectCDriveS.png
-[60]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectDDrive.png
-[61]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectDDriveS.png
-[62]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectSDrive.png
-[63]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectSDriveS.png
-[64]: pokemobList
-[65]: Home
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectBDrive.png
+[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectBDriveS.png
+[59]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectCDrive.png
+[60]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectCDriveS.png
+[61]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectDDrive.png
+[62]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectDDriveS.png
+[63]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectSDrive.png
+[64]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GenesectSDriveS.png
+[65]: pokemobList
+[66]: Home

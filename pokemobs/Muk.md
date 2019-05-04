@@ -9,7 +9,7 @@ Number: 089|
 
 ![][3]![][4]
 ## Description
-Muk is a Poison Pokemob. 
+Muk is a Poison Pokémob. 
 Muk evolves from [Grimer][2].
 
 ## Natural Moves List

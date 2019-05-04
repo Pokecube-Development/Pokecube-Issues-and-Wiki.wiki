@@ -9,8 +9,10 @@ Number: 322|
 
 ![][3]![][4]
 ## Description
-Numel is a Fire/Ground Pokemob. 
-Numel evolves into [Camerupt][1] at Level 33. 
+Numel is a Fire/Ground Pokémob. 
+Numel evolves into [Camerupt][1]:
+-  At Level 33.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -64,8 +66,8 @@ Numel evolves into [Camerupt][1] at Level 33.
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Numel.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/NumelS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mareep
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flaaffy
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ampharos

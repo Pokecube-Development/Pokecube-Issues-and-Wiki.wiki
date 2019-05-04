@@ -9,7 +9,7 @@ Number: 378|
 
 ![][3]![][4]
 ## Description
-Regice is a Ice Pokemob. 
+Regice is a Ice Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

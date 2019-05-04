@@ -9,7 +9,7 @@ Number: 676|
 
 ![][3]![][4]
 ## Description
-Furfrou is a Normal Pokemob. 
+Furfrou is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

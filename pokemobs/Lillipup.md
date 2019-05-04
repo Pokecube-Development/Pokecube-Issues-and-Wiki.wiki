@@ -9,8 +9,10 @@ Number: 506|
 
 ![][3]![][4]
 ## Description
-Lillipup is a Normal Pokemob. 
-Lillipup evolves into [Herdier][1] at Level 16. 
+Lillipup is a Normal Pokémob. 
+Lillipup evolves into [Herdier][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

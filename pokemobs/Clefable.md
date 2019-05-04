@@ -9,7 +9,7 @@ Number: 036|
 
 ![][3]![][4]
 ## Description
-Clefable is a Fairy Pokemob. 
+Clefable is a Fairy Pokémob. 
 Clefable evolves from [Clefairy][2].
 
 ## Natural Moves List
@@ -59,8 +59,8 @@ Clefable evolves from [Clefairy][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Clefairy][2]|[Cleffa][5]|[Snubbull][6]|[Granbull][7]| 
-|[Flabebe][8]|[Floette][9]|[Florges][10]| 
+|[Clefairy][2]|[Snubbull][5]|[Granbull][6]|[Flabebe][7]| 
+|[Floette][8]|[Florges][9]|[Cleffa][10]| 
 
 [List of Pokemobs][11]-------[Home][12]
 
@@ -68,11 +68,11 @@ Clefable evolves from [Clefairy][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefairy
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Clefable.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ClefableS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snubbull
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snubbull
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
 [11]: pokemobList
 [12]: Home

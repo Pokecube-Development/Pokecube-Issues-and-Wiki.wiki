@@ -9,7 +9,7 @@ Number: 791|
 
 ![][3]![][4]
 ## Description
-Solgaleo is a Psychic/Steel Pokemob. 
+Solgaleo is a Psychic/Steel Pokémob. 
 Solgaleo evolves from [Cosmoem][2].
 
 ## Natural Moves List

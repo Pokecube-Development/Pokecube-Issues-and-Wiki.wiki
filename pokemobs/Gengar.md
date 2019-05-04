@@ -9,7 +9,7 @@ Number: 094|
 
 ![][3]![][4]
 ## Description
-Gengar is a Ghost/Poison Pokemob. 
+Gengar is a Ghost/Poison Pokémob. 
 Gengar evolves from [Haunter][2].
 
 ## Natural Moves List

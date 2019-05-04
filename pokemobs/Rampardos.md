@@ -9,7 +9,7 @@ Number: 409|
 
 ![][3]![][4]
 ## Description
-Rampardos is a Rock Pokemob. 
+Rampardos is a Rock Pokémob. 
 Rampardos evolves from [Cranidos][2].
 
 ## Natural Moves List

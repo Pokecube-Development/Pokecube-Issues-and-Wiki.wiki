@@ -9,8 +9,10 @@ Number: 216|
 
 ![][3]![][4]
 ## Description
-Teddiursa is a Normal Pokemob. 
-Teddiursa evolves into [Ursaring][1] at Level 30. 
+Teddiursa is a Normal Pokémob. 
+Teddiursa evolves into [Ursaring][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

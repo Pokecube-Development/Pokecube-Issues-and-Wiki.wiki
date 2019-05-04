@@ -9,8 +9,10 @@ Number: 390|
 
 ![][3]![][4]
 ## Description
-Chimchar is a Fire Pokemob. 
-Chimchar evolves into [Monferno][1] at Level 14. 
+Chimchar is a Fire Pokémob. 
+Chimchar evolves into [Monferno][1]:
+-  At Level 14.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

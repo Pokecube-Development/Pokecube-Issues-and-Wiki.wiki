@@ -9,7 +9,7 @@ Number: 668|
 
 ![][3]![][4]
 ## Description
-Pyroar is a Fire/Normal Pokemob. 
+Pyroar is a Fire/Normal Pokémob. 
 Pyroar evolves from [Litleo][2].
 
 ## Natural Moves List
@@ -72,10 +72,10 @@ Pyroar evolves from [Litleo][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Litleo
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PyroarM.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/PyroarMS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty

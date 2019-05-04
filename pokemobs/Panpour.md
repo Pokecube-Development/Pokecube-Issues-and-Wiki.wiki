@@ -9,8 +9,10 @@ Number: 515|
 
 ![][3]![][4]
 ## Description
-Panpour is a Water Pokemob. 
-Panpour evolves into [Simipour][1] when given a Leaf Stone. 
+Panpour is a Water Pokémob. 
+Panpour evolves into [Simipour][1]:
+-  When given a Leaf Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 446|
 
 ![][3]![][4]
 ## Description
-Munchlax is a Normal Pokemob. 
-Munchlax evolves into [Snorlax][5] when given a Air. 
+Munchlax is a Normal Pokémob. 
+Munchlax evolves into [Snorlax][5]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

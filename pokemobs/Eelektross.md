@@ -9,7 +9,7 @@ Number: 604|
 
 ![][3]![][4]
 ## Description
-Eelektross is a Electric Pokemob. 
+Eelektross is a Electric Pokémob. 
 Eelektross evolves from [Eelektrik][2].
 
 ## Natural Moves List

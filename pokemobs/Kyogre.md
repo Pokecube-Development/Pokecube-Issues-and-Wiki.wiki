@@ -9,7 +9,7 @@ Number: 382|
 
 ![][3]![][4]
 ## Description
-Kyogre is a Water Pokemob. 
+Kyogre is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

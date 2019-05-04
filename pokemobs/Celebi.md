@@ -9,7 +9,7 @@ Number: 251|
 
 ![][3]![][4]
 ## Description
-Celebi is a Psychic/Grass Pokemob. 
+Celebi is a Psychic/Grass Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

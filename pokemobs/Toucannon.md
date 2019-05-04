@@ -9,7 +9,7 @@ Number: 733|
 
 ![][3]![][4]
 ## Description
-Toucannon is a Normal/Flying Pokemob. 
+Toucannon is a Normal/Flying Pokémob. 
 Toucannon evolves from [Trumbeak][2].
 
 ## Natural Moves List

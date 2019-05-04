@@ -9,7 +9,7 @@ Number: 630|
 
 ![][3]![][4]
 ## Description
-Mandibuzz is a Dark/Flying Pokemob. 
+Mandibuzz is a Dark/Flying Pokémob. 
 Mandibuzz evolves from [Vullaby][2].
 
 ## Natural Moves List
@@ -66,12 +66,13 @@ Mandibuzz evolves from [Vullaby][2].
 |[Sigilyph][41]|[Archen][42]|[Archeops][43]|[Ducklett][44]| 
 |[Swanna][45]|[Rufflet][46]|[Braviary][47]|[Vullaby][2]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heatmor
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vullaby
@@ -124,5 +125,6 @@ Mandibuzz evolves from [Vullaby][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

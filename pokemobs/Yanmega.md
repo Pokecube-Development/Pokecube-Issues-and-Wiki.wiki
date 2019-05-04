@@ -9,7 +9,7 @@ Number: 469|
 
 ![][3]![][4]
 ## Description
-Yanmega is a Bug/Flying Pokemob. 
+Yanmega is a Bug/Flying Pokémob. 
 Yanmega evolves from [Yanma][5].
 
 ## Natural Moves List
@@ -67,13 +67,13 @@ Yanmega evolves from [Yanma][5].
 |[Vespiquen][41]|[Sewaddle][42]|[Swadloon][43]|[Leavanny][44]| 
 |[Dwebble][45]|[Crustle][46]|[Karrablast][47]|[Escavalier][48]| 
 |[Durant][49]|[Larvesta][50]|[Volcarona][51]|[Genesect][52]| 
-|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][56]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| Swampland M| Swampland| lake| 
 
-[List of Pokemobs][56]-------[Home][57]
+[List of Pokemobs][57]-------[Home][58]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Leafeon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togekiss
@@ -130,5 +130,6 @@ Yanmega evolves from [Yanma][5].
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[56]: pokemobList
-[57]: Home
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[57]: pokemobList
+[58]: Home

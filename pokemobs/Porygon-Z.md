@@ -9,7 +9,7 @@ Number: 474|
 
 ![][3]![][4]
 ## Description
-Porygon-Z is a Normal Pokemob. 
+Porygon-Z is a Normal Pokémob. 
 Porygon-Z evolves from [Porygon2][5].
 
 ## Natural Moves List

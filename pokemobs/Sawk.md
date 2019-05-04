@@ -9,7 +9,7 @@ Number: 539|
 
 ![][3]![][4]
 ## Description
-Sawk is a Fighting Pokemob. 
+Sawk is a Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -48,8 +48,8 @@ Sawk is a Fighting Pokemob.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Tyrogue][10]|[Combusken][11]|[Blaziken][12]| 
-|[Breloom][13]|[Makuhita][14]|[Hariyama][15]|[Meditite][16]| 
+|[Hitmonchan][9]|[Combusken][10]|[Blaziken][11]|[Breloom][12]| 
+|[Makuhita][13]|[Hariyama][14]|[Meditite][15]|[Meditite][16]| 
 |[Medicham][17]|[Timburr][18]|[Gurdurr][19]|[Conkeldurr][20]| 
 |[Throh][2]|[Mienfoo][21]|[Mienshao][22]|[Hawlucha][23]| 
 ## Biomes Found in
@@ -72,13 +72,13 @@ Sawk is a Fighting Pokemob.
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Medicham
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr

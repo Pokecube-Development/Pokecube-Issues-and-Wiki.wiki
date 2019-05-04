@@ -9,7 +9,7 @@ Number: 087|
 
 ![][3]![][4]
 ## Description
-Dewgong is a Water/Ice Pokemob. 
+Dewgong is a Water/Ice Pokémob. 
 Dewgong evolves from [Seel][2].
 
 ## Natural Moves List

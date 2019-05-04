@@ -9,8 +9,10 @@ Number: 783|
 
 ![][3]![][4]
 ## Description
-Hakamo-o is a Dragon/Fighting Pokemob. 
-Hakamo-o evolves into [Kommo-o][1] at Level 45. Hakamo-o evolves from [Jangmo-o][2].
+Hakamo-o is a Dragon/Fighting Pokémob. 
+Hakamo-o evolves into [Kommo-o][1]:
+-  At Level 45.
+Hakamo-o evolves from [Jangmo-o][2].
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,8 @@ Number: 308|
 
 ![][3]![][4]
 ## Description
-Medicham is a Fighting/Psychic Pokemob. 
-Medicham evolves from [Meditite][2].
+Medicham is a Fighting/Psychic Pokémob. 
+Medicham evolves from [Meditite][5].
 
 ## Natural Moves List
 | Level | Move | 
@@ -62,46 +62,44 @@ Medicham evolves from [Meditite][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Machop][5]|[Machoke][6]|[Machamp][7]|[Hitmonlee][8]| 
-|[Hitmonchan][9]|[Tyrogue][10]|[Combusken][11]|[Blaziken][12]| 
-|[Breloom][13]|[Makuhita][14]|[Hariyama][15]|[Meditite][2]| 
-|[Meditite][16]|[Timburr][17]|[Gurdurr][18]|[Conkeldurr][19]| 
-|[Throh][20]|[Sawk][21]|[Mienfoo][22]|[Mienshao][23]| 
-|[Hawlucha][24]| 
+|[Machop][6]|[Machoke][7]|[Machamp][8]|[Hitmonlee][9]| 
+|[Hitmonchan][10]|[Blaziken][11]|[Breloom][12]|[Makuhita][13]| 
+|[Hariyama][14]|[Meditite][2]|[Timburr][15]|[Gurdurr][16]| 
+|[Conkeldurr][17]|[Throh][18]|[Sawk][19]|[Mienfoo][20]| 
+|[Mienshao][21]|[Hawlucha][22]|[Combusken][23]|[Meditite][5]| 
 ## Alternate Formes
 ## Medicham
 | |
 | --- |
 | Type: Fighting/Psychic |
-![][25]![][26]
+![][24]![][25]
 
-[List of Pokemobs][27]-------[Home][28]
+[List of Pokemobs][26]-------[Home][27]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electrike
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Medicham.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/MedichamS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[25]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Medicham%20Mega.png
-[26]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Medicham%20MegaS.png
-[27]: pokemobList
-[28]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonlee
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmonchan
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Breloom
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Makuhita
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hariyama
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Timburr
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gurdurr
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Conkeldurr
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Throh
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawk
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienfoo
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
+[24]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Medicham%20Mega.png
+[25]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Medicham%20MegaS.png
+[26]: pokemobList
+[27]: Home

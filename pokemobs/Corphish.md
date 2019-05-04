@@ -9,8 +9,10 @@ Number: 341|
 
 ![][3]![][4]
 ## Description
-Corphish is a Water Pokemob. 
-Corphish evolves into [Crawdaunt][1] at Level 30. 
+Corphish is a Water Pokémob. 
+Corphish evolves into [Crawdaunt][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,13 +52,13 @@ Corphish evolves into [Crawdaunt][1] at Level 30.
 | --- | --- | --- | --- |
 |[Slowbro][5]|[Slowbro][6]|[Krabby][7]|[Kingler][8]| 
 |[Crawdaunt][1]|[Dwebble][9]|[Crustle][10]|[Binacle][11]| 
-|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]|[Slowpoke][15]| 
+|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| lake| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][15]-------[Home][16]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crawdaunt
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
@@ -72,6 +74,5 @@ Corphish evolves into [Crawdaunt][1] at Level 30.
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: pokemobList
-[17]: Home
+[15]: pokemobList
+[16]: Home

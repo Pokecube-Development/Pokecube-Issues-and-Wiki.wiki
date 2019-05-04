@@ -9,7 +9,7 @@ Number: 342|
 
 ![][3]![][4]
 ## Description
-Crawdaunt is a Water/Dark Pokemob. 
+Crawdaunt is a Water/Dark Pokémob. 
 Crawdaunt evolves from [Corphish][2].
 
 ## Natural Moves List
@@ -57,13 +57,13 @@ Crawdaunt evolves from [Corphish][2].
 | --- | --- | --- | --- |
 |[Slowbro][5]|[Slowbro][6]|[Krabby][7]|[Kingler][8]| 
 |[Corphish][2]|[Dwebble][9]|[Crustle][10]|[Binacle][11]| 
-|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]|[Slowpoke][15]| 
+|[Barbaracle][12]|[Clauncher][13]|[Clawitzer][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | River| lake| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][15]-------[Home][16]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Baltoy
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish
@@ -79,6 +79,5 @@ Crawdaunt evolves from [Corphish][2].
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: pokemobList
-[17]: Home
+[15]: pokemobList
+[16]: Home

@@ -9,7 +9,7 @@ Number: 324|
 
 ![][3]![][4]
 ## Description
-Torkoal is a Fire Pokemob. 
+Torkoal is a Fire Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

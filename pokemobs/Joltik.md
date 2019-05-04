@@ -9,8 +9,10 @@ Number: 595|
 
 ![][3]![][4]
 ## Description
-Joltik is a Bug/Electric Pokemob. 
-Joltik evolves into [Galvantula][1] at Level 36. 
+Joltik is a Bug/Electric Pokémob. 
+Joltik evolves into [Galvantula][1]:
+-  At Level 36.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

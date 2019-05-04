@@ -9,7 +9,7 @@ Number: 738|
 
 ![][3]![][4]
 ## Description
-Vikavolt is a Bug/Electric Pokemob. 
+Vikavolt is a Bug/Electric Pokémob. 
 Vikavolt evolves from [Charjabug][2].
 
 ## Natural Moves List
@@ -50,7 +50,7 @@ Vikavolt evolves from [Charjabug][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Charjabug][2]|[Grubbin][5]| 
+|[Grubbin][5]|[Charjabug][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

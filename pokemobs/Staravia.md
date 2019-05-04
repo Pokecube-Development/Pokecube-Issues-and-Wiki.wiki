@@ -9,8 +9,10 @@ Number: 397|
 
 ![][3]![][4]
 ## Description
-Staravia is a Normal/Flying Pokemob. 
-Staravia evolves into [Staraptor][1] at Level 34. Staravia evolves from [Starly][2].
+Staravia is a Normal/Flying Pokémob. 
+Staravia evolves into [Staraptor][1]:
+-  At Level 34.
+Staravia evolves from [Starly][2].
 
 ## Natural Moves List
 | Level | Move | 

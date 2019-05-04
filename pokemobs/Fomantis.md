@@ -9,8 +9,11 @@ Number: 753|
 
 ![][3]![][4]
 ## Description
-Fomantis is a Grass Pokemob. 
-Fomantis evolves into [Lurantis][1] at Level 34. 
+Fomantis is a Grass Pokémob. 
+Fomantis evolves into [Lurantis][1]:
+-  At Level 34.
+-  During the day.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

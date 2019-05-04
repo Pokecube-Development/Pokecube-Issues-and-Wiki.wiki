@@ -9,8 +9,10 @@ Number: 737|
 
 ![][3]![][4]
 ## Description
-Charjabug is a Bug/Electric Pokemob. 
-Charjabug evolves into [Vikavolt][1] when given a Air. Charjabug evolves from [Grubbin][2].
+Charjabug is a Bug/Electric Pokémob. 
+Charjabug evolves into [Vikavolt][1]:
+-  In [industrial].
+Charjabug evolves from [Grubbin][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -44,7 +46,7 @@ Charjabug evolves into [Vikavolt][1] when given a Air. Charjabug evolves from [G
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Vikavolt][1]|[Grubbin][2]| 
+|[Grubbin][2]|[Vikavolt][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

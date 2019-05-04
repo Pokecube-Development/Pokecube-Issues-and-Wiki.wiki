@@ -9,8 +9,10 @@ Number: 684|
 
 ![][3]![][4]
 ## Description
-Swirlix is a Fairy Pokemob. 
-Swirlix evolves into [Slurpuff][1] when given a Air. 
+Swirlix is a Fairy Pokémob. 
+Swirlix evolves into [Slurpuff][1]:
+-  After being traded.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

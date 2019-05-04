@@ -9,7 +9,7 @@ Number: 250|
 
 ![][3]![][4]
 ## Description
-Ho-Oh is a Fire/Flying Pokemob. 
+Ho-Oh is a Fire/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

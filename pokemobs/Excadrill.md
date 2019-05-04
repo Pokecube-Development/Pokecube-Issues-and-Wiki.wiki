@@ -9,7 +9,7 @@ Number: 530|
 
 ![][3]![][4]
 ## Description
-Excadrill is a Ground/Steel Pokemob. 
+Excadrill is a Ground/Steel Pokémob. 
 Excadrill evolves from [Drilbur][2].
 
 ## Natural Moves List
@@ -50,8 +50,8 @@ Excadrill evolves from [Drilbur][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Nidoqueen][5]|[Nidoking][6]|[Diglett][7]|[Diglett][8]| 
-|[Dugtrio][9]|[Dugtrio][10]|[Rhydon][11]|[Rhyperior][12]| 
-|[Drilbur][2]|[Rhyhorn][13]|[Nidorino][14]| 
+|[Dugtrio][9]|[Dugtrio][10]|[Rhyhorn][11]|[Rhydon][12]| 
+|[Rhyperior][13]|[Drilbur][2]|[Nidorina][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,9 +72,9 @@ Excadrill evolves from [Drilbur][2].
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Diglett%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dugtrio
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyperior
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [15]: pokemobList
 [16]: Home

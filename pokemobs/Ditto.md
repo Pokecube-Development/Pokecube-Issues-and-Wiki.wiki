@@ -9,7 +9,7 @@ Number: 132|
 
 ![][3]![][4]
 ## Description
-Ditto is a Normal Pokemob. 
+Ditto is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

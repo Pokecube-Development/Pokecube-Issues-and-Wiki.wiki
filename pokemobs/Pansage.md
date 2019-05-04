@@ -9,8 +9,10 @@ Number: 511|
 
 ![][3]![][4]
 ## Description
-Pansage is a Grass Pokemob. 
-Pansage evolves into [Simisage][1] when given a Leaf Stone. 
+Pansage is a Grass Pokémob. 
+Pansage evolves into [Simisage][1]:
+-  When given a Leaf Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

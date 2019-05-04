@@ -9,7 +9,7 @@ Number: 794|
 
 ![][3]![][4]
 ## Description
-Buzzwole is a Bug/Fighting Pokemob. 
+Buzzwole is a Bug/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

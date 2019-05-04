@@ -9,8 +9,10 @@ Number: 100|
 
 ![][3]![][4]
 ## Description
-Voltorb is a Electric Pokemob. 
-Voltorb evolves into [Electrode][1] at Level 30. 
+Voltorb is a Electric Pokémob. 
+Voltorb evolves into [Electrode][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

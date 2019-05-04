@@ -9,8 +9,10 @@ Number: 050|
 
 ![][3]![][4]
 ## Description
-Diglett is a Ground Pokemob. 
-Diglett evolves into [Dugtrio][1] at Level 26. 
+Diglett is a Ground Pokémob. 
+Diglett evolves into [Dugtrio][1]:
+-  At Level 26.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

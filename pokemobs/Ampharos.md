@@ -9,7 +9,7 @@ Number: 181|
 
 ![][3]![][4]
 ## Description
-Ampharos is a Electric Pokemob. 
+Ampharos is a Electric Pokémob. 
 Ampharos evolves from [Flaaffy][2].
 
 ## Natural Moves List
@@ -81,8 +81,8 @@ Ampharos evolves from [Flaaffy][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Ampharos.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/AmpharosS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mareep
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Girafarig
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler

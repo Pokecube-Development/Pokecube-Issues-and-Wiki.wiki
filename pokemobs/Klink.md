@@ -9,8 +9,10 @@ Number: 599|
 
 ![][3]![][4]
 ## Description
-Klink is a Steel Pokemob. 
-Klink evolves into [Klang][1] at Level 38. 
+Klink is a Steel Pokémob. 
+Klink evolves into [Klang][1]:
+-  At Level 38.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

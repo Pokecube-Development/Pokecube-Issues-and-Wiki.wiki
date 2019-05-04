@@ -9,7 +9,7 @@ Number: 689|
 
 ![][3]![][4]
 ## Description
-Barbaracle is a Rock/Water Pokemob. 
+Barbaracle is a Rock/Water Pokémob. 
 Barbaracle evolves from [Binacle][2].
 
 ## Natural Moves List
@@ -62,20 +62,20 @@ Barbaracle evolves from [Binacle][2].
 | --- | --- | --- | --- |
 |[Slowbro][5]|[Slowbro][6]|[Krabby][7]|[Kingler][8]| 
 |[Corphish][9]|[Crawdaunt][10]|[Dwebble][11]|[Crustle][12]| 
-|[Binacle][2]|[Clauncher][13]|[Clawitzer][14]|[Slowpoke][15]| 
+|[Binacle][2]|[Clauncher][13]|[Clawitzer][14]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| Cold Beach| 
 
-[List of Pokemobs][16]-------[Home][17]
+[List of Pokemobs][15]-------[Home][16]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Binacle
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Barbaracle.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BarbaracleS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Krabby
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish
@@ -84,6 +84,5 @@ Barbaracle evolves from [Binacle][2].
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crustle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: pokemobList
-[17]: Home
+[15]: pokemobList
+[16]: Home

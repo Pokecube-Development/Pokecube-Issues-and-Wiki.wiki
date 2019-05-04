@@ -9,7 +9,7 @@ Number: 385|
 
 ![][3]![][4]
 ## Description
-Jirachi is a Steel/Psychic Pokemob. 
+Jirachi is a Steel/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,7 +9,7 @@ Number: 154|
 
 ![][3]![][4]
 ## Description
-Meganium is a Grass Pokemob. 
+Meganium is a Grass Pokémob. 
 Meganium evolves from [Bayleef][2].
 
 ## Natural Moves List

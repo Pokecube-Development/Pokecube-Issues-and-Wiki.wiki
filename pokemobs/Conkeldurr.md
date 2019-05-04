@@ -9,7 +9,7 @@ Number: 534|
 
 ![][3]![][4]
 ## Description
-Conkeldurr is a Fighting Pokemob. 
+Conkeldurr is a Fighting Pokémob. 
 Conkeldurr evolves from [Gurdurr][2].
 
 ## Natural Moves List
@@ -55,7 +55,7 @@ Conkeldurr evolves from [Gurdurr][2].
 |[Hitmonchan][9]|[Blaziken][10]|[Breloom][11]|[Makuhita][12]| 
 |[Hariyama][13]|[Meditite][14]|[Medicham][15]|[Timburr][16]| 
 |[Gurdurr][2]|[Throh][17]|[Sawk][18]|[Mienfoo][19]| 
-|[Mienshao][20]|[Hawlucha][21]|[Combusken][22]|[Tyrogue][23]| 
+|[Mienshao][20]|[Hawlucha][21]|[Combusken][22]|[Meditite][23]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -88,6 +88,6 @@ Conkeldurr evolves from [Gurdurr][2].
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mienshao
 [21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combusken
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
 [24]: pokemobList
 [25]: Home

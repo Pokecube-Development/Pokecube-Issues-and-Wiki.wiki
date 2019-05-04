@@ -9,7 +9,7 @@ Number: 776|
 
 ![][3]![][4]
 ## Description
-Turtonator is a Fire/Dragon Pokemob. 
+Turtonator is a Fire/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

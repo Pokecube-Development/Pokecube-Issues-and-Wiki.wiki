@@ -9,7 +9,7 @@ Number: 614|
 
 ![][3]![][4]
 ## Description
-Beartic is a Ice Pokemob. 
+Beartic is a Ice Pokémob. 
 Beartic evolves from [Cubchoo][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 337|
 
 ![][3]![][4]
 ## Description
-Lunatone is a Rock/Psychic Pokemob. 
+Lunatone is a Rock/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

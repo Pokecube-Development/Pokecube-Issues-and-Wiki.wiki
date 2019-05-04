@@ -9,7 +9,7 @@ Number: 707|
 
 ![][3]![][4]
 ## Description
-Klefki is a Steel/Fairy Pokemob. 
+Klefki is a Steel/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

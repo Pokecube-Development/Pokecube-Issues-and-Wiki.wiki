@@ -9,7 +9,7 @@ Number: 424|
 
 ![][3]![][4]
 ## Description
-Ambipom is a Normal Pokemob. 
+Ambipom is a Normal Pokémob. 
 Ambipom evolves from [Aipom][5].
 
 ## Natural Moves List

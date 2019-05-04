@@ -9,7 +9,7 @@ Number: 490|
 
 ![][3]![][4]
 ## Description
-Manaphy is a Water Pokemob. 
+Manaphy is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

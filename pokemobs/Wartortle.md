@@ -9,8 +9,10 @@ Number: 008|
 
 ![][3]![][4]
 ## Description
-Wartortle is a Water Pokemob. 
-Wartortle evolves into [Blastoise][1] at Level 36. Wartortle evolves from [Squirtle][2].
+Wartortle is a Water Pokémob. 
+Wartortle evolves into [Blastoise][1]:
+-  At Level 36.
+Wartortle evolves from [Squirtle][2].
 
 ## Natural Moves List
 | Level | Move | 

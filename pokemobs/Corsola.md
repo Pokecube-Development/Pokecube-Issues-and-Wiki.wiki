@@ -9,7 +9,7 @@ Number: 222|
 
 ![][3]![][4]
 ## Description
-Corsola is a Water/Rock Pokemob. 
+Corsola is a Water/Rock Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

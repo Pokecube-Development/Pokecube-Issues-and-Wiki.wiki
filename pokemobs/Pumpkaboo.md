@@ -9,8 +9,10 @@ Number: 710|
 
 ![][3]![][4]
 ## Description
-Pumpkaboo is a Ghost/Grass Pokemob. 
-Pumpkaboo evolves into [Gourgeist][1] when given a Air. 
+Pumpkaboo is a Ghost/Grass Pokémob. 
+Pumpkaboo evolves into [Gourgeist][1]:
+-  After being traded.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,12 +61,16 @@ Pumpkaboo evolves into [Gourgeist][1] when given a Air.
 |[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]| 
 |[Quilladin][45]|[Chesnaught][46]|[Flabebe][47]|[Floette][48]| 
 |[Florges][49]|[Phantump][50]|[Trevenant][2]|[Gourgeist][1]| 
-|[Gloom][51]|[Oddish][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Roofed Forest| Roofed Forest M| 
 ## Alternate Formes
+## Pumpkaboo
+| |
+| --- |
+| Type: Ghost/Grass |
+![][51]![][52]
 ## Pumpkaboo
 | |
 | --- |
@@ -75,13 +81,8 @@ Pumpkaboo evolves into [Gourgeist][1] when given a Air.
 | --- |
 | Type: Ghost/Grass |
 ![][55]![][56]
-## Pumpkaboo
-| |
-| --- |
-| Type: Ghost/Grass |
-![][57]![][58]
 
-[List of Pokemobs][59]-------[Home][60]
+[List of Pokemobs][57]-------[Home][58]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
@@ -133,13 +134,11 @@ Pumpkaboo evolves into [Gourgeist][1] when given a Air.
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Phantump
-[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[53]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Large.png
-[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20LargeS.png
-[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Small.png
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20SmallS.png
-[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Super.png
-[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20SuperS.png
-[59]: pokemobList
-[60]: Home
+[51]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Large.png
+[52]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20LargeS.png
+[53]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Small.png
+[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20SmallS.png
+[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20Super.png
+[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Pumpkaboo%20SuperS.png
+[57]: pokemobList
+[58]: Home

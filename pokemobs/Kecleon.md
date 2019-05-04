@@ -9,7 +9,7 @@ Number: 352|
 
 ![][3]![][4]
 ## Description
-Kecleon is a Normal Pokemob. 
+Kecleon is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

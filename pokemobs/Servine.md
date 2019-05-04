@@ -9,8 +9,10 @@ Number: 496|
 
 ![][3]![][4]
 ## Description
-Servine is a Grass Pokemob. 
-Servine evolves into [Serperior][1] at Level 36. Servine evolves from [Snivy][2].
+Servine is a Grass Pokémob. 
+Servine evolves into [Serperior][1]:
+-  At Level 36.
+Servine evolves from [Snivy][2].
 
 ## Natural Moves List
 | Level | Move | 

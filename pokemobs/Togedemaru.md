@@ -9,7 +9,7 @@ Number: 777|
 
 ![][3]![][4]
 ## Description
-Togedemaru is a Electric/Steel Pokemob. 
+Togedemaru is a Electric/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

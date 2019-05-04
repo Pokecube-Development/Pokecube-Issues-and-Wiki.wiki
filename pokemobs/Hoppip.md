@@ -9,8 +9,10 @@ Number: 187|
 
 ![][3]![][4]
 ## Description
-Hoppip is a Grass/Flying Pokemob. 
-Hoppip evolves into [Skiploom][1] at Level 18. 
+Hoppip is a Grass/Flying Pokémob. 
+Hoppip evolves into [Skiploom][1]:
+-  At Level 18.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

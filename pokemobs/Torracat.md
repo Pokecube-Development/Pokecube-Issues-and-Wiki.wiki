@@ -9,8 +9,10 @@ Number: 726|
 
 ![][3]![][4]
 ## Description
-Torracat is a Fire Pokemob. 
-Torracat evolves into [Incineroar][1] at Level 34. Torracat evolves from [Litten][2].
+Torracat is a Fire Pokémob. 
+Torracat evolves into [Incineroar][1]:
+-  At Level 34.
+Torracat evolves from [Litten][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,7 +51,7 @@ Torracat evolves into [Incineroar][1] at Level 34. Torracat evolves from [Litten
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Incineroar][1]|[Litten][2]| 
+|[Litten][2]|[Incineroar][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

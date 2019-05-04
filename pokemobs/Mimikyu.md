@@ -9,7 +9,7 @@ Number: 778|
 
 ![][3]![][4]
 ## Description
-Mimikyu is a Ghost/Fairy Pokemob. 
+Mimikyu is a Ghost/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

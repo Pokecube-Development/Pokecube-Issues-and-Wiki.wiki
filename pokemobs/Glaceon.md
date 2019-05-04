@@ -9,7 +9,7 @@ Number: 471|
 
 ![][3]![][4]
 ## Description
-Glaceon is a Ice Pokemob. 
+Glaceon is a Ice Pokémob. 
 Glaceon evolves from [Eevee][5].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 476|
 
 ![][3]![][4]
 ## Description
-Probopass is a Rock/Steel Pokemob. 
+Probopass is a Rock/Steel Pokémob. 
 Probopass evolves from [Nosepass][5].
 
 ## Natural Moves List
@@ -75,8 +75,8 @@ Probopass evolves from [Nosepass][5].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Probopass.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ProbopassS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem

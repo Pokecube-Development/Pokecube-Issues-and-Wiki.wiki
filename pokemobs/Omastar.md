@@ -9,7 +9,7 @@ Number: 139|
 
 ![][3]![][4]
 ## Description
-Omastar is a Rock/Water Pokemob. 
+Omastar is a Rock/Water Pokémob. 
 Omastar evolves from [Omanyte][2].
 
 ## Natural Moves List

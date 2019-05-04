@@ -9,7 +9,7 @@ Number: 715|
 
 ![][3]![][4]
 ## Description
-Noivern is a Flying/Dragon Pokemob. 
+Noivern is a Flying/Dragon Pokémob. 
 Noivern evolves from [Noibat][2].
 
 ## Natural Moves List

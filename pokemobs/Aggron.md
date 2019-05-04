@@ -9,7 +9,7 @@ Number: 306|
 
 ![][3]![][4]
 ## Description
-Aggron is a Steel/Rock Pokemob. 
+Aggron is a Steel/Rock Pokémob. 
 Aggron evolves from [Lairon][2].
 
 ## Natural Moves List

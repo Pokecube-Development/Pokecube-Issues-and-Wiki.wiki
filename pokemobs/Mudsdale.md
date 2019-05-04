@@ -9,7 +9,7 @@ Number: 750|
 
 ![][3]![][4]
 ## Description
-Mudsdale is a Ground Pokemob. 
+Mudsdale is a Ground Pokémob. 
 Mudsdale evolves from [Mudbray][2].
 
 ## Natural Moves List

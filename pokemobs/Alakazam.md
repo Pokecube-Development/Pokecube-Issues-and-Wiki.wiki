@@ -9,7 +9,7 @@ Number: 065|
 
 ![][3]![][4]
 ## Description
-Alakazam is a Psychic Pokemob. 
+Alakazam is a Psychic Pokémob. 
 Alakazam evolves from [Kadabra][2].
 
 ## Natural Moves List
@@ -57,10 +57,10 @@ Alakazam evolves from [Kadabra][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Abra][5]|[Kadabra][2]|[Machop][1]|[Machoke][6]| 
-|[Machamp][7]|[Mr. Mime][8]|[Jynx][9]|[Ralts][10]| 
-|[Kirlia][11]|[Gardevoir][12]|[Gothita][13]|[Gothorita][14]| 
-|[Gothitelle][15]|[Smoochum][16]|[Mime Jr.][17]| 
+|[Kadabra][2]|[Machop][1]|[Machoke][5]|[Machamp][6]| 
+|[Mr. Mime][7]|[Jynx][8]|[Ralts][9]|[Kirlia][10]| 
+|[Gardevoir][11]|[Gothita][12]|[Gothorita][13]|[Gothitelle][14]| 
+|[Mime Jr.][15]|[Abra][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,28 +75,27 @@ Alakazam evolves from [Kadabra][2].
 | |
 | --- |
 | Type: Psychic |
-![][18]![][19]
+![][17]![][18]
 
-[List of Pokemobs][20]-------[Home][21]
+[List of Pokemobs][19]-------[Home][20]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Alakazam.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/AlakazamS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Alakazam%20Mega.png
-[19]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Alakazam%20MegaS.png
-[20]: pokemobList
-[21]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
+[17]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Alakazam%20Mega.png
+[18]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Alakazam%20MegaS.png
+[19]: pokemobList
+[20]: Home

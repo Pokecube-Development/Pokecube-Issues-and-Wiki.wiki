@@ -9,7 +9,7 @@ Number: 442|
 
 ![][3]![][4]
 ## Description
-Spiritomb is a Ghost/Dark Pokemob. 
+Spiritomb is a Ghost/Dark Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

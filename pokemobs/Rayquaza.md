@@ -9,7 +9,7 @@ Number: 384|
 
 ![][3]![][4]
 ## Description
-Rayquaza is a Dragon/Flying Pokemob. 
+Rayquaza is a Dragon/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

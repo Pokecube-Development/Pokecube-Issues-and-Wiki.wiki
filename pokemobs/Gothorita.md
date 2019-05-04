@@ -9,8 +9,10 @@ Number: 575|
 
 ![][3]![][4]
 ## Description
-Gothorita is a Psychic Pokemob. 
-Gothorita evolves into [Gothitelle][1] at Level 41. Gothorita evolves from [Gothita][2].
+Gothorita is a Psychic Pokémob. 
+Gothorita evolves into [Gothitelle][1]:
+-  At Level 41.
+Gothorita evolves from [Gothita][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -57,7 +59,7 @@ Gothorita evolves into [Gothitelle][1] at Level 41. Gothorita evolves from [Goth
 |[Kadabra][5]|[Alakazam][6]|[Machop][7]|[Machoke][8]| 
 |[Machamp][9]|[Mr. Mime][10]|[Jynx][11]|[Ralts][12]| 
 |[Kirlia][13]|[Gardevoir][14]|[Gothita][2]|[Gothitelle][1]| 
-|[Smoochum][15]|[Mime Jr.][16]| 
+|[Mime Jr.][15]|[Abra][16]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,7 +81,7 @@ Gothorita evolves into [Gothitelle][1] at Level 41. Gothorita evolves from [Goth
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
 [17]: pokemobList
 [18]: Home

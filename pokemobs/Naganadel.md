@@ -9,7 +9,7 @@ Number: 804|
 
 ![][3]![][4]
 ## Description
-Naganadel is a Poison/Dragon Pokemob. 
+Naganadel is a Poison/Dragon Pokémob. 
 Naganadel evolves from [Poipole][2].
 
 ## Natural Moves List

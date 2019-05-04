@@ -9,7 +9,7 @@ Number: 237|
 
 ![][3]![][4]
 ## Description
-Hitmontop is a Fighting Pokemob. 
+Hitmontop is a Fighting Pokémob. 
 Hitmontop evolves from [Tyrogue][2].
 
 ## Natural Moves List

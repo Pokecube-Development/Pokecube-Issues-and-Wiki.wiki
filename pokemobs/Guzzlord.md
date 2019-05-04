@@ -9,7 +9,7 @@ Number: 799|
 
 ![][3]![][4]
 ## Description
-Guzzlord is a Dark/Dragon Pokemob. 
+Guzzlord is a Dark/Dragon Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

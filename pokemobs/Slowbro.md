@@ -9,7 +9,7 @@ Number: 080|
 
 ![][3]![][4]
 ## Description
-Slowbro is a Water/Psychic Pokemob. 
+Slowbro is a Water/Psychic Pokémob. 
 Slowbro evolves from [Slowpoke][2].
 
 ## Natural Moves List
@@ -66,13 +66,13 @@ Slowbro evolves from [Slowpoke][2].
 | --- | --- | --- | --- |
 |[Charmander][5]|[Charmeleon][6]|[Charizard][7]|[Slowpoke][2]| 
 |[Slowbro][8]|[Krabby][9]|[Kingler][10]|[Mareep][11]| 
-|[Flaaffy][12]|[Ampharos][13]|[Girafarig][14]|[Stantler][15]| 
-|[Treecko][16]|[Grovyle][17]|[Sceptile][18]|[Sceptile][19]| 
-|[Numel][20]|[Camerupt][21]|[Corphish][22]|[Crawdaunt][23]| 
-|[Kecleon][24]|[Hippopotas][25]|[Hippowdon][26]|[Dwebble][27]| 
-|[Crustle][28]|[Deerling][29]|[Sawsbuck][30]|[Skiddo][31]| 
-|[Gogoat][32]|[Binacle][33]|[Barbaracle][34]|[Clauncher][35]| 
-|[Clawitzer][36]|[Helioptile][37]|[Heliolisk][38]|[Slowking][39]| 
+|[Flaaffy][12]|[Ampharos][13]|[Slowking][14]|[Girafarig][15]| 
+|[Stantler][16]|[Treecko][17]|[Grovyle][18]|[Sceptile][19]| 
+|[Sceptile][20]|[Numel][21]|[Camerupt][22]|[Corphish][23]| 
+|[Crawdaunt][24]|[Kecleon][25]|[Hippopotas][26]|[Hippowdon][27]| 
+|[Dwebble][28]|[Crustle][29]|[Deerling][30]|[Sawsbuck][31]| 
+|[Skiddo][32]|[Gogoat][33]|[Binacle][34]|[Barbaracle][35]| 
+|[Clauncher][36]|[Clawitzer][37]|[Helioptile][38]|[Heliolisk][39]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -100,32 +100,32 @@ Slowbro evolves from [Slowpoke][2].
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mareep
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flaaffy
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ampharos
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Girafarig
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowking
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Girafarig
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stantler
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Numel
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Camerupt
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crawdaunt
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hippopotas
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hippowdon
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dwebble
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crustle
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deerling
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawsbuck
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skiddo
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gogoat
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Binacle
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowking
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Numel
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Camerupt
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corphish
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crawdaunt
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hippopotas
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hippowdon
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dwebble
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Crustle
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deerling
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sawsbuck
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skiddo
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gogoat
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Binacle
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
 [40]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Slowbro%20Mega.png
 [41]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Slowbro%20MegaS.png
 [42]: pokemobList

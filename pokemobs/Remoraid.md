@@ -9,8 +9,10 @@ Number: 223|
 
 ![][3]![][4]
 ## Description
-Remoraid is a Water Pokemob. 
-Remoraid evolves into [Octillery][1] at Level 25. 
+Remoraid is a Water Pokémob. 
+Remoraid evolves into [Octillery][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -50,14 +52,14 @@ Remoraid evolves into [Octillery][1] at Level 25.
 |[Sharpedo][12]|[Barboach][13]|[Whiscash][14]|[Feebas][15]| 
 |[Huntail][16]|[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]| 
 |[Finneon][20]|[Finneon][21]|[Lumineon][22]|[Basculin][23]| 
-|[Alomomola][24]|[Stunfisk][25]|[Inkay][26]|[Malamar][27]| 
-|[Skrelp][28]|[Dragalge][29]| 
+|[Alomomola][24]|[Stunfisk][25]|[Skrelp][26]|[Dragalge][27]| 
+|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Deep Ocean| Ocean| 
 
-[List of Pokemobs][30]-------[Home][31]
+[List of Pokemobs][29]-------[Home][30]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Corsola
@@ -78,15 +80,14 @@ Remoraid evolves into [Octillery][1] at Level 25.
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Relicanth
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
 [22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Inkay
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Malamar
-[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[30]: pokemobList
-[31]: Home
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[29]: pokemobList
+[30]: Home

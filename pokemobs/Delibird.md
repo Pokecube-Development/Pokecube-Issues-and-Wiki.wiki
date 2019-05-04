@@ -9,7 +9,7 @@ Number: 225|
 
 ![][3]![][4]
 ## Description
-Delibird is a Ice/Flying Pokemob. 
+Delibird is a Ice/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -49,6 +49,7 @@ Delibird is a Ice/Flying Pokemob.
 |[Archen][41]|[Archeops][42]|[Ducklett][43]|[Swanna][44]| 
 |[Rufflet][45]|[Braviary][46]|[Vullaby][47]|[Mandibuzz][48]| 
 |[Fletchling][49]|[Fletchinder][50]|[Talonflame][51]|[Hawlucha][52]| 
+|[Murkrow][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -56,7 +57,7 @@ Delibird is a Ice/Flying Pokemob.
 | Ice Mountains| Ice Plains| Cold Taiga Hills| Cold Taiga M| 
 | Cold Taiga| cave| 
 
-[List of Pokemobs][53]-------[Home][54]
+[List of Pokemobs][54]-------[Home][55]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mantine
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
@@ -110,5 +111,6 @@ Delibird is a Ice/Flying Pokemob.
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[53]: pokemobList
-[54]: Home
+[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[54]: pokemobList
+[55]: Home

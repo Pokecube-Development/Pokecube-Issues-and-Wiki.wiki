@@ -9,8 +9,10 @@ Number: 551|
 
 ![][3]![][4]
 ## Description
-Sandile is a Ground/Dark Pokemob. 
-Sandile evolves into [Krokorok][1] at Level 29. 
+Sandile is a Ground/Dark Pokémob. 
+Sandile evolves into [Krokorok][1]:
+-  At Level 29.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

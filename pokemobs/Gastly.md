@@ -9,8 +9,10 @@ Number: 092|
 
 ![][3]![][4]
 ## Description
-Gastly is a Ghost/Poison Pokemob. 
-Gastly evolves into [Haunter][1] at Level 25. 
+Gastly is a Ghost/Poison Pokémob. 
+Gastly evolves into [Haunter][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

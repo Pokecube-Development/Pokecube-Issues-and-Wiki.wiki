@@ -9,8 +9,10 @@ Number: 084|
 
 ![][3]![][4]
 ## Description
-Doduo is a Normal/Flying Pokemob. 
-Doduo evolves into [Dodrio][1] at Level 31. 
+Doduo is a Normal/Flying Pokémob. 
+Doduo evolves into [Dodrio][1]:
+-  At Level 31.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,12 +61,13 @@ Doduo evolves into [Dodrio][1] at Level 31.
 |[Archen][39]|[Archeops][40]|[Ducklett][41]|[Swanna][42]| 
 |[Rufflet][43]|[Braviary][44]|[Vullaby][45]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dodrio
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Farfetch'd
@@ -116,5 +119,6 @@ Doduo evolves into [Dodrio][1] at Level 31.
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

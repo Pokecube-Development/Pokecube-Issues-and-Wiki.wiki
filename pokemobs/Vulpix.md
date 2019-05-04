@@ -9,8 +9,10 @@ Number: 037|
 
 ![][3]![][4]
 ## Description
-Vulpix is a Fire Pokemob. 
-Vulpix evolves into [Ninetales][1] when given a Fire Stone. 
+Vulpix is a Fire Pokémob. 
+Vulpix evolves into [Ninetales][1]:
+-  When given a Fire Stone.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

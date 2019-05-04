@@ -9,7 +9,7 @@ Number: 203|
 
 ![][3]![][4]
 ## Description
-Girafarig is a Normal/Psychic Pokemob. 
+Girafarig is a Normal/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

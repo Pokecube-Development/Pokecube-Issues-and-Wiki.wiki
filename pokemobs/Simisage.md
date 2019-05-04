@@ -9,7 +9,7 @@ Number: 512|
 
 ![][3]![][4]
 ## Description
-Simisage is a Grass Pokemob. 
+Simisage is a Grass Pokémob. 
 Simisage evolves from [Pansage][2].
 
 ## Natural Moves List

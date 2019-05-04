@@ -9,8 +9,10 @@ Number: 299|
 
 ![][3]![][4]
 ## Description
-Nosepass is a Rock Pokemob. 
-Nosepass evolves into [Probopass][5] when given a Air. 
+Nosepass is a Rock Pokémob. 
+Nosepass evolves into [Probopass][5]:
+-  In [industrial].
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -69,10 +71,10 @@ Nosepass evolves into [Probopass][5] when given a Air.
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
 [12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roggenrola
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Boldore

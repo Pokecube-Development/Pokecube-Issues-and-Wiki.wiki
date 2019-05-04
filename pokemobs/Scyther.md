@@ -9,8 +9,11 @@ Number: 123|
 
 ![][3]![][4]
 ## Description
-Scyther is a Bug/Flying Pokemob. 
-Scyther evolves into [Scizor][5] when given a MetalCoat. 
+Scyther is a Bug/Flying Pokémob. 
+Scyther evolves into [Scizor][5]:
+-  After being traded.
+-  When given a MetalCoat.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -63,13 +66,13 @@ Scyther evolves into [Scizor][5] when given a MetalCoat.
 |[Yanmega][41]|[Sewaddle][42]|[Swadloon][43]|[Leavanny][44]| 
 |[Dwebble][45]|[Crustle][46]|[Karrablast][47]|[Escavalier][48]| 
 |[Durant][49]|[Larvesta][50]|[Volcarona][51]|[Genesect][52]| 
-|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][56]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Plains| Sunflower Plains| 
 
-[List of Pokemobs][56]-------[Home][57]
+[List of Pokemobs][57]-------[Home][58]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
@@ -126,5 +129,6 @@ Scyther evolves into [Scizor][5] when given a MetalCoat.
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[56]: pokemobList
-[57]: Home
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[57]: pokemobList
+[58]: Home

@@ -9,7 +9,7 @@ Number: 781|
 
 ![][3]![][4]
 ## Description
-Dhelmise is a Ghost/Grass Pokemob. 
+Dhelmise is a Ghost/Grass Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

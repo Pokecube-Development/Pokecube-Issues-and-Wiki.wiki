@@ -9,7 +9,7 @@ Number: 462|
 
 ![][3]![][4]
 ## Description
-Magnezone is a Electric/Steel Pokemob. 
+Magnezone is a Electric/Steel Pokémob. 
 Magnezone evolves from [Magneton][5].
 
 ## Natural Moves List

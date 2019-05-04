@@ -9,7 +9,7 @@ Number: 626|
 
 ![][3]![][4]
 ## Description
-Bouffalant is a Normal Pokemob. 
+Bouffalant is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 394|
 
 ![][3]![][4]
 ## Description
-Prinplup is a Water Pokemob. 
-Prinplup evolves into [Empoleon][1] at Level 36. Prinplup evolves from [Piplup][2].
+Prinplup is a Water Pokémob. 
+Prinplup evolves into [Empoleon][1]:
+-  At Level 36.
+Prinplup evolves from [Piplup][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -61,12 +63,13 @@ Prinplup evolves into [Empoleon][1] at Level 36. Prinplup evolves from [Piplup][
 |[Archen][39]|[Archeops][40]|[Ducklett][41]|[Swanna][42]| 
 |[Rufflet][43]|[Braviary][44]|[Vullaby][45]|[Mandibuzz][46]| 
 |[Fletchling][47]|[Fletchinder][48]|[Talonflame][49]|[Hawlucha][50]| 
+|[Murkrow][51]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Beach| MushroomIslandShore| Stone Beach| Cold Beach| 
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Empoleon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Piplup
@@ -118,5 +121,6 @@ Prinplup evolves into [Empoleon][1] at Level 36. Prinplup evolves from [Piplup][
 [48]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[51]: pokemobList
-[52]: Home
+[51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[52]: pokemobList
+[53]: Home

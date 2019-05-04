@@ -9,7 +9,7 @@ Number: 189|
 
 ![][3]![][4]
 ## Description
-Jumpluff is a Grass/Flying Pokemob. 
+Jumpluff is a Grass/Flying Pokémob. 
 Jumpluff evolves from [Skiploom][2].
 
 ## Natural Moves List

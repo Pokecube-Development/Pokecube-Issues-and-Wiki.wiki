@@ -9,7 +9,7 @@ Number: 344|
 
 ![][3]![][4]
 ## Description
-Claydol is a Ground/Psychic Pokemob. 
+Claydol is a Ground/Psychic Pokémob. 
 Claydol evolves from [Baltoy][2].
 
 ## Natural Moves List

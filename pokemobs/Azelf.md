@@ -9,7 +9,7 @@ Number: 482|
 
 ![][3]![][4]
 ## Description
-Azelf is a Psychic Pokemob. 
+Azelf is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

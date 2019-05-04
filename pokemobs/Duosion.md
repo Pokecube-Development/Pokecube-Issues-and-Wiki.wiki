@@ -9,8 +9,10 @@ Number: 578|
 
 ![][3]![][4]
 ## Description
-Duosion is a Psychic Pokemob. 
-Duosion evolves into [Reuniclus][1] at Level 41. Duosion evolves from [Solosis][2].
+Duosion is a Psychic Pokémob. 
+Duosion evolves into [Reuniclus][1]:
+-  At Level 41.
+Duosion evolves from [Solosis][2].
 
 ## Natural Moves List
 | Level | Move | 

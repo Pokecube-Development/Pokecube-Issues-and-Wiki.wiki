@@ -9,8 +9,10 @@ Number: 246|
 
 ![][3]![][4]
 ## Description
-Larvitar is a Rock/Ground Pokemob. 
-Larvitar evolves into [Pupitar][1] at Level 30. 
+Larvitar is a Rock/Ground Pokémob. 
+Larvitar evolves into [Pupitar][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

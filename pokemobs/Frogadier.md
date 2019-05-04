@@ -9,8 +9,10 @@ Number: 657|
 
 ![][3]![][4]
 ## Description
-Frogadier is a Water Pokemob. 
-Frogadier evolves into [Greninja][1] at Level 36. Frogadier evolves from [Froakie][2].
+Frogadier is a Water Pokémob. 
+Frogadier evolves into [Greninja][1]:
+-  At Level 36.
+Frogadier evolves from [Froakie][2].
 
 ## Natural Moves List
 | Level | Move | 

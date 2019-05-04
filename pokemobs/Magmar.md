@@ -9,8 +9,11 @@ Number: 126|
 
 ![][3]![][4]
 ## Description
-Magmar is a Fire Pokemob. 
-Magmar evolves into [Magmortar][5] when given a Magmarizer. Magmar evolves from [Magby][6].
+Magmar is a Fire Pokémob. 
+Magmar evolves into [Magmortar][5]:
+-  After being traded.
+-  When given a Magmarizer.
+Magmar evolves from [Magby][6].
 
 ## Natural Moves List
 | Level | Move | 

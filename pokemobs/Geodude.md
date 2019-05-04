@@ -9,8 +9,10 @@ Number: 074|
 
 ![][3]![][4]
 ## Description
-Geodude is a Rock/Ground Pokemob. 
-Geodude evolves into [Graveler][1] at Level 25. 
+Geodude is a Rock/Ground Pokémob. 
+Geodude evolves into [Graveler][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -78,8 +80,8 @@ Geodude evolves into [Graveler][1] at Level 25.
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GeodudeS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nosepass
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Probopass

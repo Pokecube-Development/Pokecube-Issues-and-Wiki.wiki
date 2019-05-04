@@ -9,7 +9,7 @@ Number: 763|
 
 ![][3]![][4]
 ## Description
-Tsareena is a Grass Pokemob. 
+Tsareena is a Grass Pokémob. 
 Tsareena evolves from [Steenee][2].
 
 ## Natural Moves List
@@ -53,7 +53,7 @@ Tsareena evolves from [Steenee][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Steenee][2]|[Bounsweet][5]| 
+|[Bounsweet][5]|[Steenee][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

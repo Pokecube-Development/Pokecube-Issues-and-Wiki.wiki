@@ -9,7 +9,7 @@ Number: 754|
 
 ![][3]![][4]
 ## Description
-Lurantis is a Grass Pokemob. 
+Lurantis is a Grass Pokémob. 
 Lurantis evolves from [Fomantis][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 351|
 
 ![][3]![][4]
 ## Description
-Castform is a Normal Pokemob. 
+Castform is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

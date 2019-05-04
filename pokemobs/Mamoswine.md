@@ -9,7 +9,7 @@ Number: 473|
 
 ![][3]![][4]
 ## Description
-Mamoswine is a Ice/Ground Pokemob. 
+Mamoswine is a Ice/Ground Pokémob. 
 Mamoswine evolves from [Piloswine][5].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 321|
 
 ![][3]![][4]
 ## Description
-Wailord is a Water Pokemob. 
+Wailord is a Water Pokémob. 
 Wailord evolves from [Wailmer][2].
 
 ## Natural Moves List

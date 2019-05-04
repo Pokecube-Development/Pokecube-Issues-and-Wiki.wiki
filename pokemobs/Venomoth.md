@@ -9,7 +9,7 @@ Number: 049|
 
 ![][3]![][4]
 ## Description
-Venomoth is a Bug/Poison Pokemob. 
+Venomoth is a Bug/Poison Pokémob. 
 Venomoth evolves from [Venonat][2].
 
 ## Natural Moves List
@@ -57,18 +57,18 @@ Venomoth evolves from [Venonat][2].
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Caterpie][5]|[Metapod][6]|[Butterfree][7]|[Weedle][8]| 
-|[Kakuna][9]|[Beedrill][10]|[Venonat][2]|[Scyther][11]| 
-|[Pinsir][12]|[Ledyba][13]|[Ledian][14]|[Yanma][15]| 
-|[Pineco][16]|[Forretress][17]|[Scizor][18]|[Heracross][19]| 
-|[Wurmple][20]|[Silcoon][21]|[Beautifly][22]|[Cascoon][23]| 
-|[Dustox][24]|[Surskit][25]|[Masquerain][26]|[Nincada][27]| 
-|[Ninjask][28]|[Shedinja][29]|[Volbeat][30]|[Illumise][31]| 
-|[Trapinch][32]|[Vibrava][33]|[Kricketot][34]|[Kricketune][35]| 
-|[Burmy][36]|[Wormadam][37]|[Mothim][38]|[Combee][39]| 
-|[Vespiquen][40]|[Yanmega][41]|[Sewaddle][42]|[Swadloon][43]| 
-|[Leavanny][44]|[Dwebble][45]|[Crustle][46]|[Karrablast][47]| 
-|[Escavalier][48]|[Durant][49]|[Larvesta][50]|[Volcarona][51]| 
-|[Genesect][52]|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Kakuna][9]|[Beedrill][10]|[Scyther][11]|[Pinsir][12]| 
+|[Ledyba][13]|[Ledian][14]|[Yanma][15]|[Pineco][16]| 
+|[Forretress][17]|[Scizor][18]|[Heracross][19]|[Wurmple][20]| 
+|[Silcoon][21]|[Beautifly][22]|[Cascoon][23]|[Dustox][24]| 
+|[Surskit][25]|[Masquerain][26]|[Nincada][27]|[Ninjask][28]| 
+|[Shedinja][29]|[Volbeat][30]|[Illumise][31]|[Trapinch][32]| 
+|[Vibrava][33]|[Kricketot][34]|[Kricketune][35]|[Burmy][36]| 
+|[Wormadam][37]|[Mothim][38]|[Combee][39]|[Vespiquen][40]| 
+|[Yanmega][41]|[Sewaddle][42]|[Swadloon][43]|[Leavanny][44]| 
+|[Dwebble][45]|[Crustle][46]|[Karrablast][47]|[Escavalier][48]| 
+|[Durant][49]|[Larvesta][50]|[Volcarona][51]|[Genesect][52]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

@@ -9,8 +9,10 @@ Number: 194|
 
 ![][3]![][4]
 ## Description
-Wooper is a Water/Ground Pokemob. 
-Wooper evolves into [Quagsire][1] at Level 20. 
+Wooper is a Water/Ground Pokémob. 
+Wooper evolves into [Quagsire][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,7 +9,7 @@ Number: 327|
 
 ![][3]![][4]
 ## Description
-Spinda is a Normal Pokemob. 
+Spinda is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

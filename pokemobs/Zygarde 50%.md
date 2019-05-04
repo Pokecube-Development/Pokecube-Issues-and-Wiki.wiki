@@ -9,7 +9,7 @@ Number: 718|
 
 ![][3]![][4]
 ## Description
-Zygarde is a Dragon/Ground Pokemob. 
+Zygarde is a Dragon/Ground Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -66,8 +66,8 @@ Zygarde is a Dragon/Ground Pokemob.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Yveltal
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zygarde%2050%.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zygarde%2050%S.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zygarde%20100%
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zygarde%2010%
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zygarde%2010%
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zygarde%20100%
 [7]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zygarde%2010%.png
 [8]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zygarde%2010%S.png
 [9]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Zygarde%20100%.png

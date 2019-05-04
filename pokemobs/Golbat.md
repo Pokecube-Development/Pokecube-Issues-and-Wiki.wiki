@@ -9,8 +9,10 @@ Number: 042|
 
 ![][3]![][4]
 ## Description
-Golbat is a Poison/Flying Pokemob. 
-Golbat evolves into [Crobat][5] when given a Air. Golbat evolves from [Zubat][2].
+Golbat is a Poison/Flying Pokémob. 
+Golbat evolves into [Crobat][5]:
+-  When Happy.
+Golbat evolves from [Zubat][2].
 
 ## Natural Moves List
 | Level | Move | 

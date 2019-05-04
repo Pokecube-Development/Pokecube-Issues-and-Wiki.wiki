@@ -9,7 +9,7 @@ Number: 785|
 
 ![][3]![][4]
 ## Description
-Tapu Koko is a Electric/Fairy Pokemob. 
+Tapu Koko is a Electric/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 672|
 
 ![][3]![][4]
 ## Description
-Skiddo is a Grass Pokemob. 
-Skiddo evolves into [Gogoat][1] at Level 32. 
+Skiddo is a Grass Pokémob. 
+Skiddo evolves into [Gogoat][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

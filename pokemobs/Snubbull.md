@@ -9,8 +9,10 @@ Number: 209|
 
 ![][3]![][4]
 ## Description
-Snubbull is a Fairy Pokemob. 
-Snubbull evolves into [Granbull][1] at Level 23. 
+Snubbull is a Fairy Pokémob. 
+Snubbull evolves into [Granbull][1]:
+-  At Level 23.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -55,13 +57,13 @@ Snubbull evolves into [Granbull][1] at Level 23.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Clefairy][5]|[Clefable][6]|[Granbull][1]|[Flabebe][7]| 
-|[Floette][8]|[Florges][9]|[Cleffa][10]| 
+|[Floette][8]|[Florges][9]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | village| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][10]-------[Home][11]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Steelix
@@ -72,6 +74,5 @@ Snubbull evolves into [Granbull][1] at Level 23.
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
-[11]: pokemobList
-[12]: Home
+[10]: pokemobList
+[11]: Home

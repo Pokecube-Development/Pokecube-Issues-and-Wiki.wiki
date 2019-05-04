@@ -9,7 +9,7 @@ Number: 083|
 
 ![][3]![][4]
 ## Description
-Farfetch'd is a Normal/Flying Pokemob. 
+Farfetch'd is a Normal/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -66,13 +66,14 @@ Farfetch'd is a Normal/Flying Pokemob.
 |[Archen][40]|[Archeops][41]|[Ducklett][42]|[Swanna][43]| 
 |[Rufflet][44]|[Braviary][45]|[Vullaby][46]|[Mandibuzz][47]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| Swampland M| Swampland| 
 | lake| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Doduo
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magneton
@@ -125,5 +126,6 @@ Farfetch'd is a Normal/Flying Pokemob.
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

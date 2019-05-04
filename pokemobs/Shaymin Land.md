@@ -9,7 +9,7 @@ Number: 492|
 
 ![][3]![][4]
 ## Description
-Shaymin is a Grass/Flying Pokemob. 
+Shaymin is a Grass/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

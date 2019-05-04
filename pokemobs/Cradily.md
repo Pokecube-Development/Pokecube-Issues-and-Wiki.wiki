@@ -9,7 +9,7 @@ Number: 346|
 
 ![][3]![][4]
 ## Description
-Cradily is a Rock/Grass Pokemob. 
+Cradily is a Rock/Grass Pokémob. 
 Cradily evolves from [Lileep][2].
 
 ## Natural Moves List

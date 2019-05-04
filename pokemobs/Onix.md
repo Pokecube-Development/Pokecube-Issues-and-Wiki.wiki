@@ -9,8 +9,11 @@ Number: 095|
 
 ![][3]![][4]
 ## Description
-Onix is a Rock/Ground Pokemob. 
-Onix evolves into [Steelix][5] when given a MetalCoat. 
+Onix is a Rock/Ground Pokémob. 
+Onix evolves into [Steelix][5]:
+-  After being traded.
+-  When given a MetalCoat.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

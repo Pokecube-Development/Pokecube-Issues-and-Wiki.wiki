@@ -9,7 +9,7 @@ Number: 768|
 
 ![][3]![][4]
 ## Description
-Golisopod is a Bug/Water Pokemob. 
+Golisopod is a Bug/Water Pokémob. 
 Golisopod evolves from [Wimpod][2].
 
 ## Natural Moves List

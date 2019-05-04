@@ -9,8 +9,10 @@ Number: 444|
 
 ![][3]![][4]
 ## Description
-Gabite is a Dragon/Ground Pokemob. 
-Gabite evolves into [Garchomp][1] at Level 48. Gabite evolves from [Gible][2].
+Gabite is a Dragon/Ground Pokémob. 
+Gabite evolves into [Garchomp][1]:
+-  At Level 48.
+Gabite evolves from [Gible][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -46,9 +48,9 @@ Gabite evolves into [Garchomp][1] at Level 48. Gabite evolves from [Gible][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Charizard][5]|[Horsea][6]|[Seadra][7]|[Gyarados][8]| 
-|[Dratini][9]|[Dragonair][10]|[Dragonite][11]|[Kingdra][12]| 
-|[Vibrava][13]|[Flygon][14]|[Swablu][15]|[Altaria][16]| 
+|[Charmeleon][5]|[Charizard][6]|[Horsea][7]|[Seadra][8]| 
+|[Gyarados][9]|[Dratini][10]|[Dragonair][11]|[Dragonite][12]| 
+|[Kingdra][13]|[Flygon][14]|[Swablu][15]|[Altaria][16]| 
 |[Altaria][17]|[Milotic][18]|[Bagon][19]|[Shelgon][20]| 
 |[Salamence][21]|[Salamence][22]|[Gible][2]|[Garchomp][1]| 
 |[Axew][23]|[Fraxure][24]|[Haxorus][25]|[Druddigon][26]| 
@@ -65,24 +67,24 @@ Gabite evolves into [Garchomp][1] at Level 48. Gabite evolves from [Gible][2].
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Gabite.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GabiteS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dratini
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonair
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dratini
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonair
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragonite
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
 [23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus

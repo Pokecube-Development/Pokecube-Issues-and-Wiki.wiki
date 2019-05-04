@@ -9,7 +9,7 @@ Number: 146|
 
 ![][3]![][4]
 ## Description
-Moltres is a Fire/Flying Pokemob. 
+Moltres is a Fire/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 108|
 
 ![][3]![][4]
 ## Description
-Lickitung is a Normal Pokemob. 
-Lickitung evolves into [Lickilicky][5] when given a Air. 
+Lickitung is a Normal Pokémob. 
+Lickitung evolves into [Lickilicky][5]:
+-  And knows Rollout.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

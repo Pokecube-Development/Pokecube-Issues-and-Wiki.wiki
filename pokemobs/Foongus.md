@@ -9,8 +9,10 @@ Number: 590|
 
 ![][3]![][4]
 ## Description
-Foongus is a Grass/Poison Pokemob. 
-Foongus evolves into [Amoonguss][1] at Level 39. 
+Foongus is a Grass/Poison Pokémob. 
+Foongus evolves into [Amoonguss][1]:
+-  At Level 39.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

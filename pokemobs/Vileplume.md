@@ -9,7 +9,7 @@ Number: 045|
 
 ![][3]![][4]
 ## Description
-Vileplume is a Grass/Poison Pokemob. 
+Vileplume is a Grass/Poison Pokémob. 
 Vileplume evolves from [Gloom][2].
 
 ## Natural Moves List
@@ -43,19 +43,19 @@ Vileplume evolves from [Gloom][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Bulbasaur][5]|[Ivysaur][6]|[Venusaur][7]|[Bellsprout][8]| 
-|[Weepinbell][9]|[Victreebel][10]|[Exeggcute][11]|[Exeggutor][12]| 
-|[Tangela][13]|[Bellossom][14]|[Sunkern][15]|[Sunflora][16]| 
-|[Pineco][17]|[Forretress][18]|[Treecko][19]|[Grovyle][20]| 
-|[Sceptile][21]|[Sceptile][22]|[Lotad][23]|[Lombre][24]| 
-|[Ludicolo][25]|[Seedot][26]|[Nuzleaf][27]|[Shiftry][28]| 
-|[Roselia][29]|[Tropius][30]|[Budew][31]|[Roserade][32]| 
-|[Cherubi][33]|[Cherrim][34]|[Carnivine][35]|[Snover][36]| 
-|[Abomasnow][37]|[Tangrowth][38]|[Petilil][39]|[Lilligant][40]| 
-|[Ferroseed][41]|[Ferrothorn][42]|[Chespin][43]|[Quilladin][44]| 
-|[Chesnaught][45]|[Flabebe][46]|[Floette][47]|[Florges][48]| 
-|[Phantump][49]|[Trevenant][50]|[Pumpkaboo][51]|[Gourgeist][52]| 
-|[Gloom][2]|[Oddish][53]| 
+|[Bulbasaur][5]|[Ivysaur][6]|[Venusaur][7]|[Gloom][2]| 
+|[Bellsprout][8]|[Weepinbell][9]|[Victreebel][10]|[Exeggcute][11]| 
+|[Exeggutor][12]|[Tangela][13]|[Bellossom][14]|[Sunkern][15]| 
+|[Sunflora][16]|[Pineco][17]|[Forretress][18]|[Treecko][19]| 
+|[Grovyle][20]|[Sceptile][21]|[Sceptile][22]|[Lotad][23]| 
+|[Lombre][24]|[Ludicolo][25]|[Seedot][26]|[Nuzleaf][27]| 
+|[Shiftry][28]|[Roselia][29]|[Tropius][30]|[Budew][31]| 
+|[Roserade][32]|[Cherubi][33]|[Cherrim][34]|[Carnivine][35]| 
+|[Snover][36]|[Abomasnow][37]|[Tangrowth][38]|[Petilil][39]| 
+|[Lilligant][40]|[Ferroseed][41]|[Ferrothorn][42]|[Chespin][43]| 
+|[Quilladin][44]|[Chesnaught][45]|[Flabebe][46]|[Floette][47]| 
+|[Florges][48]|[Phantump][49]|[Trevenant][50]|[Pumpkaboo][51]| 
+|[Gourgeist][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

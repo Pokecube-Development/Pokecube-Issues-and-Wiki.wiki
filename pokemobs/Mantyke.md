@@ -9,8 +9,10 @@ Number: 458|
 
 ![][3]![][4]
 ## Description
-Mantyke is a Water/Flying Pokemob. 
-Mantyke evolves into [Mantine][5] at Level 30. 
+Mantyke is a Water/Flying Pokémob. 
+Mantyke evolves into [Mantine][5]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

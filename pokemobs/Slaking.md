@@ -9,7 +9,7 @@ Number: 289|
 
 ![][3]![][4]
 ## Description
-Slaking is a Normal Pokemob. 
+Slaking is a Normal Pokémob. 
 Slaking evolves from [Vigoroth][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 150|
 
 ![][3]![][4]
 ## Description
-Mewtwo is a Psychic Pokemob. 
+Mewtwo is a Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

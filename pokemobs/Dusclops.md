@@ -9,8 +9,11 @@ Number: 356|
 
 ![][3]![][4]
 ## Description
-Dusclops is a Ghost Pokemob. 
-Dusclops evolves into [Dusknoir][5] when given a Reaper cloth. Dusclops evolves from [Duskull][2].
+Dusclops is a Ghost Pokémob. 
+Dusclops evolves into [Dusknoir][5]:
+-  After being traded.
+-  When given a Reaper cloth.
+Dusclops evolves from [Duskull][2].
 
 ## Natural Moves List
 | Level | Move | 

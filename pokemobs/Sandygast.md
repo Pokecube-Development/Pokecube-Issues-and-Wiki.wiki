@@ -9,8 +9,10 @@ Number: 769|
 
 ![][3]![][4]
 ## Description
-Sandygast is a Ghost/Ground Pokemob. 
-Sandygast evolves into [Palossand][1] at Level 42. 
+Sandygast is a Ghost/Ground Pokémob. 
+Sandygast evolves into [Palossand][1]:
+-  At Level 42.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

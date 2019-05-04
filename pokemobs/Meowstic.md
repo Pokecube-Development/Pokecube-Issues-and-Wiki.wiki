@@ -9,7 +9,7 @@ Number: 678|
 
 ![][3]![][4]
 ## Description
-Meowstic is a Psychic Pokemob. 
+Meowstic is a Psychic Pokémob. 
 Meowstic evolves from [Espurr][2].
 
 ## Natural Moves List

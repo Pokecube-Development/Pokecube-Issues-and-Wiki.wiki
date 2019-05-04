@@ -9,8 +9,17 @@ Number: 744|
 
 ![][3]![][4]
 ## Description
-Rockruff is a Rock Pokemob. 
-Rockruff evolves into [Lycanroc][1] at Level 25. Rockruff evolves into [Lycanroc][5] at Level 25. Rockruff evolves into [Lycanroc][6] at Level 25. 
+Rockruff is a Rock Pokémob. 
+Rockruff evolves into [[[Lycanroc][6]][5]][1]:
+-  At Level 25.
+-  During the day.
+Rockruff evolves into [[[Lycanroc][6]][5]][1]:
+-  At Level 25.
+-  During Night.
+Rockruff evolves into [[[Lycanroc][6]][5]][1]:
+-  At Level 25.
+-  At Disk.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

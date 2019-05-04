@@ -9,8 +9,10 @@ Number: 325|
 
 ![][3]![][4]
 ## Description
-Spoink is a Psychic Pokemob. 
-Spoink evolves into [Grumpig][1] at Level 32. 
+Spoink is a Psychic Pokémob. 
+Spoink evolves into [Grumpig][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

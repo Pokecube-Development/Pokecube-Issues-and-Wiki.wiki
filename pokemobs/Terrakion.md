@@ -9,7 +9,7 @@ Number: 639|
 
 ![][3]![][4]
 ## Description
-Terrakion is a Rock/Fighting Pokemob. 
+Terrakion is a Rock/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

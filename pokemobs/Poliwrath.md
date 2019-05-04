@@ -9,7 +9,7 @@ Number: 062|
 
 ![][3]![][4]
 ## Description
-Poliwrath is a Water/Fighting Pokemob. 
+Poliwrath is a Water/Fighting Pokémob. 
 Poliwrath evolves from [Poliwhirl][2].
 
 ## Natural Moves List

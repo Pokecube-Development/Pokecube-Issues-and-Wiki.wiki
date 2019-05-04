@@ -9,7 +9,7 @@ Number: 110|
 
 ![][3]![][4]
 ## Description
-Weezing is a Poison/Rock Pokemob. 
+Weezing is a Poison/Rock Pokémob. 
 Weezing evolves from [Koffing][2].
 
 ## Natural Moves List

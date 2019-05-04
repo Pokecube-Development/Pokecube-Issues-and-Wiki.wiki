@@ -9,7 +9,7 @@ Number: 807|
 
 ![][3]![][4]
 ## Description
-Zeraora is a Electric Pokemob. 
+Zeraora is a Electric Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

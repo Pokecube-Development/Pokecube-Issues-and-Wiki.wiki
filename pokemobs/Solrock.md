@@ -9,7 +9,7 @@ Number: 338|
 
 ![][3]![][4]
 ## Description
-Solrock is a Rock/Psychic Pokemob. 
+Solrock is a Rock/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

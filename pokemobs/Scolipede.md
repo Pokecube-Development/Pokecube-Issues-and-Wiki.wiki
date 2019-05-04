@@ -9,7 +9,7 @@ Number: 545|
 
 ![][3]![][4]
 ## Description
-Scolipede is a Bug/Poison Pokemob. 
+Scolipede is a Bug/Poison Pokémob. 
 Scolipede evolves from [Whirlipede][2].
 
 ## Natural Moves List

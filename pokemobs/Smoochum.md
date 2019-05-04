@@ -9,8 +9,10 @@ Number: 238|
 
 ![][3]![][4]
 ## Description
-Smoochum is a Ice/Psychic Pokemob. 
-Smoochum evolves into [Jynx][5] at Level 30. 
+Smoochum is a Ice/Psychic Pokémob. 
+Smoochum evolves into [Jynx][5]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,30 +54,14 @@ Smoochum evolves into [Jynx][5] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Kadabra][6]|[Alakazam][7]|[Machop][8]|[Machoke][9]| 
-|[Machamp][10]|[Mr. Mime][11]|[Jynx][5]|[Ralts][12]| 
-|[Kirlia][13]|[Gardevoir][14]|[Gothita][15]|[Gothorita][16]| 
-|[Gothitelle][17]|[Mime Jr.][18]| 
+|[Jynx][5]| 
 
-[List of Pokemobs][19]-------[Home][20]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hitmontop
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Smoochum.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/SmoochumS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[19]: pokemobList
-[20]: Home
+[6]: pokemobList
+[7]: Home

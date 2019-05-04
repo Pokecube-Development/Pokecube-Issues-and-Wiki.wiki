@@ -9,7 +9,7 @@ Number: 660|
 
 ![][3]![][4]
 ## Description
-Diggersby is a Normal/Ground Pokemob. 
+Diggersby is a Normal/Ground Pokémob. 
 Diggersby evolves from [Bunnelby][2].
 
 ## Natural Moves List
@@ -72,8 +72,8 @@ Diggersby evolves from [Bunnelby][2].
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Diggersby.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/DiggersbyS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pikachu
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu%20Alola
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Raichu
 [8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Buneary
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lopunny%20Mega

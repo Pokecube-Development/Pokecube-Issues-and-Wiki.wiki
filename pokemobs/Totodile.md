@@ -9,8 +9,10 @@ Number: 158|
 
 ![][3]![][4]
 ## Description
-Totodile is a Water Pokemob. 
-Totodile evolves into [Croconaw][1] at Level 18. 
+Totodile is a Water Pokémob. 
+Totodile evolves into [Croconaw][1]:
+-  At Level 18.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

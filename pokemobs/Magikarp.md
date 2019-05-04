@@ -9,8 +9,10 @@ Number: 129|
 
 ![][3]![][4]
 ## Description
-Magikarp is a Water Pokemob. 
-Magikarp evolves into [Gyarados][1] at Level 20. 
+Magikarp is a Water Pokémob. 
+Magikarp evolves into [Gyarados][1]:
+-  At Level 20.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -26,6 +28,7 @@ Magikarp evolves into [Gyarados][1] at Level 20.
 |[Huntail][16]|[Gorebyss][17]|[Relicanth][18]|[Luvdisc][19]| 
 |[Finneon][20]|[Lumineon][21]|[Basculin][22]|[Alomomola][23]| 
 |[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]|[Finneon][27]| 
+|[Clamperl][28]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -33,7 +36,7 @@ Magikarp evolves into [Gyarados][1] at Level 20.
 | Deep Ocean| Stone Beach| River| Cold Beach| 
 | Ocean| lake| 
 
-[List of Pokemobs][28]-------[Home][29]
+[List of Pokemobs][29]-------[Home][30]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tauros
@@ -62,5 +65,6 @@ Magikarp evolves into [Gyarados][1] at Level 20.
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[28]: pokemobList
-[29]: Home
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[29]: pokemobList
+[30]: Home

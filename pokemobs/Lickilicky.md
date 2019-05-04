@@ -9,7 +9,7 @@ Number: 463|
 
 ![][3]![][4]
 ## Description
-Lickilicky is a Normal Pokemob. 
+Lickilicky is a Normal Pokémob. 
 Lickilicky evolves from [Lickitung][5].
 
 ## Natural Moves List

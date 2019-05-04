@@ -9,7 +9,7 @@ Number: 319|
 
 ![][3]![][4]
 ## Description
-Sharpedo is a Water/Dark Pokemob. 
+Sharpedo is a Water/Dark Pokémob. 
 Sharpedo evolves from [Carvanha][2].
 
 ## Natural Moves List
@@ -60,7 +60,7 @@ Sharpedo evolves from [Carvanha][2].
 |[Barboach][12]|[Whiscash][13]|[Feebas][14]|[Huntail][15]| 
 |[Gorebyss][16]|[Relicanth][17]|[Luvdisc][18]|[Finneon][19]| 
 |[Lumineon][20]|[Basculin][21]|[Alomomola][22]|[Stunfisk][23]| 
-|[Skrelp][24]|[Dragalge][25]|[Finneon][26]| 
+|[Skrelp][24]|[Dragalge][25]|[Finneon][26]|[Clamperl][27]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,9 +70,9 @@ Sharpedo evolves from [Carvanha][2].
 | |
 | --- |
 | Type: Water/Dark |
-![][27]![][28]
+![][28]![][29]
 
-[List of Pokemobs][29]-------[Home][30]
+[List of Pokemobs][30]-------[Home][31]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Wailmer
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Carvanha
@@ -100,7 +100,8 @@ Sharpedo evolves from [Carvanha][2].
 [24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
 [25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[27]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sharpedo%20Mega.png
-[28]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sharpedo%20MegaS.png
-[29]: pokemobList
-[30]: Home
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[28]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sharpedo%20Mega.png
+[29]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sharpedo%20MegaS.png
+[30]: pokemobList
+[31]: Home

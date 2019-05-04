@@ -9,7 +9,7 @@ Number: 254|
 
 ![][3]![][4]
 ## Description
-Sceptile is a Grass Pokemob. 
+Sceptile is a Grass Pokémob. 
 Sceptile evolves from [Grovyle][2].
 
 ## Natural Moves List
@@ -74,7 +74,7 @@ Sceptile evolves from [Grovyle][2].
 |[Ferrothorn][48]|[Chespin][49]|[Quilladin][50]|[Chesnaught][51]| 
 |[Flabebe][52]|[Floette][53]|[Florges][54]|[Helioptile][55]| 
 |[Heliolisk][56]|[Phantump][57]|[Trevenant][58]|[Pumpkaboo][59]| 
-|[Gourgeist][60]|[Gloom][61]|[Oddish][62]| 
+|[Gourgeist][60]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -89,9 +89,9 @@ Sceptile evolves from [Grovyle][2].
 | |
 | --- |
 | Type: Grass/Dragon |
-![][63]![][64]
+![][61]![][62]
 
-[List of Pokemobs][65]-------[Home][66]
+[List of Pokemobs][63]-------[Home][64]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
@@ -108,8 +108,8 @@ Sceptile evolves from [Grovyle][2].
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Weepinbell
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Victreebel
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggcute
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Exeggutor
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangela
@@ -153,9 +153,7 @@ Sceptile evolves from [Grovyle][2].
 [58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [59]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [60]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[61]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[63]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sceptile%20Mega.png
-[64]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sceptile%20MegaS.png
-[65]: pokemobList
-[66]: Home
+[61]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sceptile%20Mega.png
+[62]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Sceptile%20MegaS.png
+[63]: pokemobList
+[64]: Home

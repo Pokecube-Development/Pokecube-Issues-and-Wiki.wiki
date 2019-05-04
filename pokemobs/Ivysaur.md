@@ -9,8 +9,10 @@ Number: 002|
 
 ![][3]![][4]
 ## Description
-Ivysaur is a Grass/Poison Pokemob. 
-Ivysaur evolves into [Venusaur][1] at Level 32. Ivysaur evolves from [Bulbasaur][2].
+Ivysaur is a Grass/Poison Pokémob. 
+Ivysaur evolves into [Venusaur][1]:
+-  At Level 32.
+Ivysaur evolves from [Bulbasaur][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -63,7 +65,7 @@ Ivysaur evolves into [Venusaur][1] at Level 32. Ivysaur evolves from [Bulbasaur]
 |[Ferrothorn][43]|[Chespin][44]|[Quilladin][45]|[Chesnaught][46]| 
 |[Froakie][47]|[Frogadier][48]|[Greninja][49]|[Flabebe][50]| 
 |[Floette][51]|[Florges][52]|[Phantump][53]|[Trevenant][54]| 
-|[Pumpkaboo][55]|[Gourgeist][56]|[Gloom][57]|[Oddish][58]| 
+|[Pumpkaboo][55]|[Gourgeist][56]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -74,7 +76,7 @@ Ivysaur evolves into [Venusaur][1] at Level 32. Ivysaur evolves from [Bulbasaur]
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][59]-------[Home][60]
+[List of Pokemobs][57]-------[Home][58]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venusaur
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bulbasaur
@@ -132,7 +134,5 @@ Ivysaur evolves into [Venusaur][1] at Level 32. Ivysaur evolves from [Bulbasaur]
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[57]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[58]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[59]: pokemobList
-[60]: Home
+[57]: pokemobList
+[58]: Home

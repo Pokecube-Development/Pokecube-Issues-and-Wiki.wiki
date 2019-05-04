@@ -9,8 +9,10 @@ Number: 259|
 
 ![][3]![][4]
 ## Description
-Marshtomp is a Water/Ground Pokemob. 
-Marshtomp evolves into [Swampert][1] at Level 36. Marshtomp evolves from [Mudkip][2].
+Marshtomp is a Water/Ground Pokémob. 
+Marshtomp evolves into [Swampert][1]:
+-  At Level 36.
+Marshtomp evolves from [Mudkip][2].
 
 ## Natural Moves List
 | Level | Move | 

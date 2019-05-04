@@ -9,8 +9,11 @@ Number: 698|
 
 ![][3]![][4]
 ## Description
-Amaura is a Rock/Ice Pokemob. 
-Amaura evolves into [Aurorus][1] at Level 39. 
+Amaura is a Rock/Ice Pokémob. 
+Amaura evolves into [Aurorus][1]:
+-  At Level 39.
+-  During Night.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

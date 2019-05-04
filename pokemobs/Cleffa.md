@@ -9,8 +9,10 @@ Number: 173|
 
 ![][3]![][4]
 ## Description
-Cleffa is a Fairy Pokemob. 
-Cleffa evolves into [Clefairy][5] when given a Air. 
+Cleffa is a Fairy Pokémob. 
+Cleffa evolves into [Clefairy][5]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -46,10 +48,10 @@ Cleffa evolves into [Clefairy][5] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Clefairy][5]|[Clefable][6]|[Staryu][7]|[Snubbull][8]| 
-|[Granbull][9]|[Flabebe][10]|[Floette][11]|[Florges][12]| 
+|[Clefairy][5]|[Clefable][6]|[Staryu][7]|[Floette][8]| 
+|[Flabebe][9]| 
 
-[List of Pokemobs][13]-------[Home][14]
+[List of Pokemobs][10]-------[Home][11]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Igglybuff
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pichu
@@ -58,10 +60,7 @@ Cleffa evolves into [Clefairy][5] when given a Air.
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefairy
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefable
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Staryu
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snubbull
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Granbull
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
-[13]: pokemobList
-[14]: Home
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
+[10]: pokemobList
+[11]: Home

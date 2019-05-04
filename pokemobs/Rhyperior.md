@@ -9,7 +9,7 @@ Number: 464|
 
 ![][3]![][4]
 ## Description
-Rhyperior is a Ground/Rock Pokemob. 
+Rhyperior is a Ground/Rock Pokémob. 
 Rhyperior evolves from [Rhydon][5].
 
 ## Natural Moves List
@@ -63,8 +63,8 @@ Rhyperior evolves from [Rhydon][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Nidoqueen][6]|[Nidorino][7]|[Nidoking][8]|[Rhyhorn][9]| 
-|[Rhydon][5]|[Excadrill][10]|[Drilbur][11]| 
+|[Nidoqueen][6]|[Nidoking][7]|[Rhyhorn][8]|[Rhydon][5]| 
+|[Excadrill][9]|[Drilbur][10]|[Nidorina][11]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -82,10 +82,10 @@ Rhyperior evolves from [Rhydon][5].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/RhyperiorS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhydon
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoqueen
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorino
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidoking
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Rhyhorn
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Excadrill
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Drilbur
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Nidorina
 [12]: pokemobList
 [13]: Home

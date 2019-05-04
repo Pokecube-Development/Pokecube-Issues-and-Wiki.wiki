@@ -9,7 +9,7 @@ Number: 006|
 
 ![][3]![][4]
 ## Description
-Charizard is a Fire/Flying Pokemob. 
+Charizard is a Fire/Flying Pokémob. 
 Charizard evolves from [Charmeleon][2].
 
 ## Natural Moves List
@@ -68,13 +68,13 @@ Charizard evolves from [Charmeleon][2].
 |[Slowbro][8]|[Horsea][9]|[Seadra][10]|[Gyarados][11]| 
 |[Dratini][12]|[Dragonair][13]|[Dragonite][14]|[Kingdra][15]| 
 |[Treecko][16]|[Grovyle][17]|[Sceptile][18]|[Sceptile][19]| 
-|[Flygon][20]|[Swablu][21]|[Altaria][22]|[Altaria][23]| 
-|[Milotic][24]|[Kecleon][25]|[Bagon][26]|[Shelgon][27]| 
-|[Salamence][28]|[Salamence][29]|[Gible][30]|[Gabite][31]| 
-|[Garchomp][32]|[Axew][33]|[Fraxure][34]|[Haxorus][35]| 
-|[Druddigon][36]|[Deino][37]|[Zweilous][38]|[Hydreigon][39]| 
-|[Dragalge][40]|[Helioptile][41]|[Heliolisk][42]|[Sliggoo][43]| 
-|[Goodra][44]|[Vibrava][45]|[Skrelp][46]| 
+|[Flygon][20]|[Altaria][21]|[Altaria][22]|[Milotic][23]| 
+|[Kecleon][24]|[Bagon][25]|[Shelgon][26]|[Salamence][27]| 
+|[Salamence][28]|[Gible][29]|[Gabite][30]|[Garchomp][31]| 
+|[Axew][32]|[Fraxure][33]|[Haxorus][34]|[Druddigon][35]| 
+|[Deino][36]|[Zweilous][37]|[Hydreigon][38]|[Dragalge][39]| 
+|[Helioptile][40]|[Heliolisk][41]|[Sliggoo][42]|[Goodra][43]| 
+|[Skrelp][44]|[Swablu][45]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -89,14 +89,14 @@ Charizard evolves from [Charmeleon][2].
 | |
 | --- |
 | Type: Fire/Dragon |
-![][47]![][48]
+![][46]![][47]
 ## Charizard
 | |
 | --- |
 | Type: Fire/Flying |
-![][49]![][50]
+![][48]![][49]
 
-[List of Pokemobs][51]-------[Home][52]
+[List of Pokemobs][50]-------[Home][51]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Squirtle
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
@@ -104,8 +104,8 @@ Charizard evolves from [Charmeleon][2].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CharizardS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmander
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Horsea
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Seadra
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gyarados
@@ -115,38 +115,37 @@ Charizard evolves from [Charmeleon][2].
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingdra
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flygon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
-[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
-[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Altaria%20Mega
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Milotic
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Bagon
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Salamence%20Mega
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
-[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
-[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
-[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
-[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
-[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
-[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
-[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[46]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[47]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-X.png
-[48]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-XS.png
-[49]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-Y.png
-[50]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-YS.png
-[51]: pokemobList
-[52]: Home
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gible
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gabite
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Garchomp
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Axew
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fraxure
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Haxorus
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Druddigon
+[36]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
+[37]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
+[38]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
+[39]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[40]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
+[41]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
+[42]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[43]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[44]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[45]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[46]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-X.png
+[47]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-XS.png
+[48]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-Y.png
+[49]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Charizard%20Mega-YS.png
+[50]: pokemobList
+[51]: Home

@@ -9,7 +9,7 @@ Number: 182|
 
 ![][3]![][4]
 ## Description
-Bellossom is a Grass Pokemob. 
+Bellossom is a Grass Pokémob. 
 Bellossom evolves from [Gloom][5].
 
 ## Natural Moves List
@@ -46,19 +46,19 @@ Bellossom evolves from [Gloom][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Bulbasaur][6]|[Ivysaur][7]|[Venusaur][8]|[Vileplume][9]| 
-|[Bellsprout][10]|[Weepinbell][11]|[Victreebel][12]|[Exeggcute][13]| 
-|[Exeggutor][14]|[Tangela][15]|[Sunkern][16]|[Sunflora][17]| 
-|[Pineco][18]|[Forretress][19]|[Treecko][20]|[Grovyle][21]| 
-|[Sceptile][22]|[Sceptile][23]|[Lotad][24]|[Lombre][25]| 
-|[Ludicolo][26]|[Seedot][27]|[Nuzleaf][28]|[Shiftry][29]| 
-|[Roselia][30]|[Tropius][31]|[Budew][32]|[Roserade][33]| 
-|[Cherubi][34]|[Cherrim][35]|[Carnivine][36]|[Snover][37]| 
-|[Abomasnow][38]|[Tangrowth][39]|[Petilil][40]|[Lilligant][41]| 
-|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]|[Quilladin][45]| 
-|[Chesnaught][46]|[Flabebe][47]|[Floette][48]|[Florges][49]| 
-|[Phantump][50]|[Trevenant][51]|[Pumpkaboo][52]|[Gourgeist][53]| 
-|[Gloom][5]|[Oddish][54]| 
+|[Bulbasaur][6]|[Ivysaur][7]|[Venusaur][8]|[Gloom][5]| 
+|[Vileplume][9]|[Bellsprout][10]|[Weepinbell][11]|[Victreebel][12]| 
+|[Exeggcute][13]|[Exeggutor][14]|[Tangela][15]|[Sunkern][16]| 
+|[Sunflora][17]|[Pineco][18]|[Forretress][19]|[Treecko][20]| 
+|[Grovyle][21]|[Sceptile][22]|[Sceptile][23]|[Lotad][24]| 
+|[Lombre][25]|[Ludicolo][26]|[Seedot][27]|[Nuzleaf][28]| 
+|[Shiftry][29]|[Roselia][30]|[Tropius][31]|[Budew][32]| 
+|[Roserade][33]|[Cherubi][34]|[Cherrim][35]|[Carnivine][36]| 
+|[Snover][37]|[Abomasnow][38]|[Tangrowth][39]|[Petilil][40]| 
+|[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]| 
+|[Quilladin][45]|[Chesnaught][46]|[Flabebe][47]|[Floette][48]| 
+|[Florges][49]|[Phantump][50]|[Trevenant][51]|[Pumpkaboo][52]| 
+|[Gourgeist][53]|[Oddish][54]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

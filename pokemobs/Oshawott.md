@@ -9,8 +9,10 @@ Number: 501|
 
 ![][3]![][4]
 ## Description
-Oshawott is a Water Pokemob. 
-Oshawott evolves into [Dewott][1] at Level 17. 
+Oshawott is a Water Pokémob. 
+Oshawott evolves into [Dewott][1]:
+-  At Level 17.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,13 +51,13 @@ Oshawott evolves into [Dewott][1] at Level 17.
 |[Zigzagoon][9]|[Linoone][10]|[Zangoose][11]|[Buizel][12]| 
 |[Floatzel][13]|[Stunky][14]|[Skuntank][15]|[Weavile][16]| 
 |[Dewott][1]|[Samurott][17]|[Patrat][18]|[Watchog][19]| 
-|[Cyndaquil][20]|[Sentret][21]| 
+|[Cyndaquil][20]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][22]-------[Home][23]
+[List of Pokemobs][21]-------[Home][22]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dewott
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Emboar
@@ -77,6 +79,5 @@ Oshawott evolves into [Dewott][1] at Level 17.
 [18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Patrat
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Watchog
 [20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cyndaquil
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sentret
-[22]: pokemobList
-[23]: Home
+[21]: pokemobList
+[22]: Home

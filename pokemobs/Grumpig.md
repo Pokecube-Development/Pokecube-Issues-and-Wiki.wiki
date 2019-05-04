@@ -9,7 +9,7 @@ Number: 326|
 
 ![][3]![][4]
 ## Description
-Grumpig is a Psychic Pokemob. 
+Grumpig is a Psychic Pokémob. 
 Grumpig evolves from [Spoink][2].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 285|
 
 ![][3]![][4]
 ## Description
-Shroomish is a Grass Pokemob. 
-Shroomish evolves into [Breloom][1] at Level 23. 
+Shroomish is a Grass Pokémob. 
+Shroomish evolves into [Breloom][1]:
+-  At Level 23.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

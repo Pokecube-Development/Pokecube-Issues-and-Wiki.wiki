@@ -9,8 +9,10 @@ Number: 427|
 
 ![][3]![][4]
 ## Description
-Buneary is a Normal Pokemob. 
-Buneary evolves into [Lopunny][1] when given a Air. 
+Buneary is a Normal Pokémob. 
+Buneary evolves into [Lopunny][1]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

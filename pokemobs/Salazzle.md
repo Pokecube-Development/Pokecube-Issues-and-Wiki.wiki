@@ -9,7 +9,7 @@ Number: 758|
 
 ![][3]![][4]
 ## Description
-Salazzle is a Poison/Fire Pokemob. 
+Salazzle is a Poison/Fire Pokémob. 
 Salazzle evolves from [Salandit][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 598|
 
 ![][3]![][4]
 ## Description
-Ferrothorn is a Grass/Steel Pokemob. 
+Ferrothorn is a Grass/Steel Pokémob. 
 Ferrothorn evolves from [Ferroseed][2].
 
 ## Natural Moves List
@@ -63,13 +63,12 @@ Ferrothorn evolves from [Ferroseed][2].
 |[Lilligant][41]|[Ferroseed][2]|[Chespin][42]|[Quilladin][43]| 
 |[Chesnaught][44]|[Flabebe][45]|[Floette][46]|[Florges][47]| 
 |[Phantump][48]|[Trevenant][49]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | industrial| cave| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Klink
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ferroseed
@@ -122,7 +121,5 @@ Ferrothorn evolves from [Ferroseed][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

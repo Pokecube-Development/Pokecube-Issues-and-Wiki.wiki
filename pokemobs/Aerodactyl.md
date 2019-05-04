@@ -9,7 +9,7 @@ Number: 142|
 
 ![][3]![][4]
 ## Description
-Aerodactyl is a Rock/Flying Pokemob. 
+Aerodactyl is a Rock/Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -67,14 +67,15 @@ Aerodactyl is a Rock/Flying Pokemob.
 |[Archen][41]|[Archeops][42]|[Ducklett][43]|[Swanna][44]| 
 |[Rufflet][45]|[Braviary][46]|[Vullaby][47]|[Mandibuzz][48]| 
 |[Fletchling][49]|[Fletchinder][50]|[Talonflame][51]|[Hawlucha][52]| 
+|[Murkrow][53]| 
 ## Alternate Formes
 ## Aerodactyl
 | |
 | --- |
 | Type: Rock/Flying |
-![][53]![][54]
+![][54]![][55]
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snorlax
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kabutops
@@ -128,7 +129,8 @@ Aerodactyl is a Rock/Flying Pokemob.
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[53]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Aerodactyl%20Mega.png
-[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Aerodactyl%20MegaS.png
-[55]: pokemobList
-[56]: Home
+[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[54]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Aerodactyl%20Mega.png
+[55]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Aerodactyl%20MegaS.png
+[56]: pokemobList
+[57]: Home

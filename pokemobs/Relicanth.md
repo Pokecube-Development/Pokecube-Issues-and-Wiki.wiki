@@ -9,7 +9,7 @@ Number: 369|
 
 ![][3]![][4]
 ## Description
-Relicanth is a Water/Rock Pokemob. 
+Relicanth is a Water/Rock Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -53,16 +53,16 @@ Relicanth is a Water/Rock Pokemob.
 |[Goldeen][5]|[Seaking][6]|[Magikarp][7]|[Chinchou][8]| 
 |[Lanturn][9]|[Qwilfish][10]|[Remoraid][11]|[Carvanha][12]| 
 |[Sharpedo][13]|[Barboach][14]|[Whiscash][15]|[Feebas][16]| 
-|[Huntail][17]|[Gorebyss][2]|[Luvdisc][1]|[Finneon][18]| 
-|[Finneon][19]|[Lumineon][20]|[Basculin][21]|[Alomomola][22]| 
-|[Stunfisk][23]|[Skrelp][24]|[Dragalge][25]| 
+|[Clamperl][17]|[Huntail][18]|[Gorebyss][2]|[Luvdisc][1]| 
+|[Finneon][19]|[Finneon][20]|[Lumineon][21]|[Basculin][22]| 
+|[Alomomola][23]|[Stunfisk][24]|[Skrelp][25]|[Dragalge][26]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Deep Ocean| Ocean| cave| 
 | cavewater| 
 
-[List of Pokemobs][26]-------[Home][27]
+[List of Pokemobs][27]-------[Home][28]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gorebyss
@@ -80,14 +80,15 @@ Relicanth is a Water/Rock Pokemob.
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barboach
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Whiscash
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clamperl
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Huntail
 [19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon%20Female
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
-[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
-[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[26]: pokemobList
-[27]: Home
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Finneon
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Lumineon
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Basculin%20Blue
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alomomola
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Stunfisk
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[27]: pokemobList
+[28]: Home

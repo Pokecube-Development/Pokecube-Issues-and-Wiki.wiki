@@ -9,8 +9,10 @@ Number: 190|
 
 ![][3]![][4]
 ## Description
-Aipom is a Normal Pokemob. 
-Aipom evolves into [Ambipom][5] when given a Air. 
+Aipom is a Normal Pokémob. 
+Aipom evolves into [Ambipom][5]:
+-  And knows Double Hit.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

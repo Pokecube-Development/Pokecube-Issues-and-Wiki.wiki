@@ -9,7 +9,7 @@ Number: 195|
 
 ![][3]![][4]
 ## Description
-Quagsire is a Water/Ground Pokemob. 
+Quagsire is a Water/Ground Pokémob. 
 Quagsire evolves from [Wooper][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 779|
 
 ![][3]![][4]
 ## Description
-Bruxish is a Water/Psychic Pokemob. 
+Bruxish is a Water/Psychic Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,7 +9,7 @@ Number: 358|
 
 ![][3]![][4]
 ## Description
-Chimecho is a Psychic Pokemob. 
+Chimecho is a Psychic Pokémob. 
 Chimecho evolves from [Chingling][5].
 
 ## Natural Moves List

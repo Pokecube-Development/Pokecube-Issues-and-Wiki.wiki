@@ -9,8 +9,10 @@ Number: 004|
 
 ![][3]![][4]
 ## Description
-Charmander is a Fire Pokemob. 
-Charmander evolves into [Charmeleon][1] at Level 16. 
+Charmander is a Fire Pokémob. 
+Charmander evolves into [Charmeleon][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,8 +54,7 @@ Charmander evolves into [Charmeleon][1] at Level 16.
 | --- | --- | --- | --- |
 |[Charmeleon][1]|[Charizard][5]|[Slowpoke][6]|[Slowbro][7]| 
 |[Slowbro][8]|[Treecko][9]|[Grovyle][10]|[Sceptile][11]| 
-|[Sceptile][12]|[Swablu][13]|[Kecleon][14]|[Deino][15]| 
-|[Helioptile][16]|[Heliolisk][17]| 
+|[Sceptile][12]|[Kecleon][13]|[Helioptile][14]|[Heliolisk][15]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -64,7 +65,7 @@ Charmander evolves into [Charmeleon][1] at Level 16.
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][18]-------[Home][19]
+[List of Pokemobs][16]-------[Home][17]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venusaur
@@ -72,16 +73,14 @@ Charmander evolves into [Charmeleon][1] at Level 16.
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/CharmanderS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charizard
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Treecko
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Grovyle
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
-[18]: pokemobList
-[19]: Home
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile%20Mega
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sceptile
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kecleon
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Helioptile
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heliolisk
+[16]: pokemobList
+[17]: Home

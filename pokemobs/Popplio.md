@@ -9,8 +9,10 @@ Number: 728|
 
 ![][3]![][4]
 ## Description
-Popplio is a Water Pokemob. 
-Popplio evolves into [Brionne][1] at Level 17. 
+Popplio is a Water Pokémob. 
+Popplio evolves into [Brionne][1]:
+-  At Level 17.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

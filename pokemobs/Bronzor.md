@@ -9,8 +9,10 @@ Number: 436|
 
 ![][3]![][4]
 ## Description
-Bronzor is a Steel/Psychic Pokemob. 
-Bronzor evolves into [Bronzong][1] at Level 33. 
+Bronzor is a Steel/Psychic Pokémob. 
+Bronzor evolves into [Bronzong][1]:
+-  At Level 33.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

@@ -9,8 +9,10 @@ Number: 256|
 
 ![][3]![][4]
 ## Description
-Combusken is a Fire/Fighting Pokemob. 
-Combusken evolves into [Blaziken][1] at Level 36. Combusken evolves from [Torchic][2].
+Combusken is a Fire/Fighting Pokémob. 
+Combusken evolves into [Blaziken][1]:
+-  At Level 36.
+Combusken evolves from [Torchic][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -69,7 +71,7 @@ Combusken evolves into [Blaziken][1] at Level 36. Combusken evolves from [Torchi
 |[Archeops][55]|[Ducklett][56]|[Swanna][57]|[Mienfoo][58]| 
 |[Mienshao][59]|[Rufflet][60]|[Braviary][61]|[Vullaby][62]| 
 |[Mandibuzz][63]|[Fletchling][64]|[Fletchinder][65]|[Talonflame][66]| 
-|[Hawlucha][67]|[Meditite][68]|[Murkrow][69]|[Tyrogue][70]| 
+|[Hawlucha][67]|[Murkrow][68]|[Meditite][69]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -80,7 +82,7 @@ Combusken evolves into [Blaziken][1] at Level 36. Combusken evolves from [Torchi
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][71]-------[Home][72]
+[List of Pokemobs][70]-------[Home][71]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blaziken
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Torchic
@@ -149,8 +151,7 @@ Combusken evolves into [Blaziken][1] at Level 36. Combusken evolves from [Torchi
 [65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [66]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [67]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
-[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
-[70]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tyrogue
-[71]: pokemobList
-[72]: Home
+[68]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[69]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meditite%20Female
+[70]: pokemobList
+[71]: Home

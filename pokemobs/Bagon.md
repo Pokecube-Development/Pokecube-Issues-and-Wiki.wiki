@@ -9,8 +9,10 @@ Number: 371|
 
 ![][3]![][4]
 ## Description
-Bagon is a Dragon Pokemob. 
-Bagon evolves into [Shelgon][1] at Level 30. 
+Bagon is a Dragon Pokémob. 
+Bagon evolves into [Shelgon][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,14 +51,14 @@ Bagon evolves into [Shelgon][1] at Level 30.
 |[Shelgon][1]|[Salamence][17]|[Salamence][18]|[Gible][19]| 
 |[Gabite][20]|[Garchomp][21]|[Axew][22]|[Fraxure][23]| 
 |[Haxorus][24]|[Druddigon][25]|[Deino][26]|[Zweilous][27]| 
-|[Hydreigon][28]|[Dragalge][29]|[Sliggoo][30]|[Goodra][31]| 
-|[Swablu][32]|[Vibrava][33]|[Skrelp][34]| 
+|[Hydreigon][28]|[Skrelp][29]|[Dragalge][30]|[Sliggoo][31]| 
+|[Goodra][32]|[Feebas][33]|[Charmeleon][34]|[Swablu][35]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| cave| 
 
-[List of Pokemobs][35]-------[Home][36]
+[List of Pokemobs][36]-------[Home][37]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shelgon
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luvdisc
@@ -86,11 +88,12 @@ Bagon evolves into [Shelgon][1] at Level 30.
 [26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
 [27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zweilous
 [28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hydreigon
-[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
-[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
-[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
-[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
-[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vibrava
-[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
-[35]: pokemobList
-[36]: Home
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skrelp
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Dragalge
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sliggoo
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Goodra
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Feebas
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Charmeleon
+[35]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Swablu
+[36]: pokemobList
+[37]: Home

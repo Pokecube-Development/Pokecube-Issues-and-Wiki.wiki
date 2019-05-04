@@ -9,7 +9,7 @@ Number: 354|
 
 ![][3]![][4]
 ## Description
-Banette is a Ghost Pokemob. 
+Banette is a Ghost Pokémob. 
 Banette evolves from [Shuppet][2].
 
 ## Natural Moves List

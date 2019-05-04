@@ -9,7 +9,7 @@ Number: 748|
 
 ![][3]![][4]
 ## Description
-Toxapex is a Poison/Water Pokemob. 
+Toxapex is a Poison/Water Pokémob. 
 Toxapex evolves from [Mareanie][2].
 
 ## Natural Moves List

@@ -9,8 +9,10 @@ Number: 347|
 
 ![][3]![][4]
 ## Description
-Anorith is a Rock/Bug Pokemob. 
-Anorith evolves into [Armaldo][1] at Level 40. 
+Anorith is a Rock/Bug Pokémob. 
+Anorith evolves into [Armaldo][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

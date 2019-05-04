@@ -9,7 +9,7 @@ Number: 226|
 
 ![][3]![][4]
 ## Description
-Mantine is a Water/Flying Pokemob. 
+Mantine is a Water/Flying Pokémob. 
 Mantine evolves from [Mantyke][5].
 
 ## Natural Moves List

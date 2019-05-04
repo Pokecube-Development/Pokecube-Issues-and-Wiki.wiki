@@ -9,7 +9,7 @@ Number: 625|
 
 ![][3]![][4]
 ## Description
-Bisharp is a Dark/Steel Pokemob. 
+Bisharp is a Dark/Steel Pokémob. 
 Bisharp evolves from [Pawniard][2].
 
 ## Natural Moves List

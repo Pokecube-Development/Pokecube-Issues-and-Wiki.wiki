@@ -9,7 +9,7 @@ Number: 713|
 
 ![][3]![][4]
 ## Description
-Avalugg is a Ice Pokemob. 
+Avalugg is a Ice Pokémob. 
 Avalugg evolves from [Bergmite][2].
 
 ## Natural Moves List

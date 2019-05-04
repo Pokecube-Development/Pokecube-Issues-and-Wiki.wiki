@@ -9,7 +9,7 @@ Number: 485|
 
 ![][3]![][4]
 ## Description
-Heatran is a Fire/Steel Pokemob. 
+Heatran is a Fire/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

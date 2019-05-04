@@ -9,7 +9,7 @@ Number: 206|
 
 ![][3]![][4]
 ## Description
-Dunsparce is a Normal Pokemob. 
+Dunsparce is a Normal Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

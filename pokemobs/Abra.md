@@ -9,8 +9,10 @@ Number: 063|
 
 ![][3]![][4]
 ## Description
-Abra is a Psychic Pokemob. 
-Abra evolves into [Kadabra][1] at Level 16. 
+Abra is a Psychic Pokémob. 
+Abra evolves into [Kadabra][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -43,10 +45,13 @@ Abra evolves into [Kadabra][1] at Level 16.
 |  |  |  |  |
 | --- | --- | --- | --- |
 |[Meowth][5]|[Meowth][6]|[Persian][7]|[Persian][8]| 
-|[Kadabra][1]|[Alakazam][9]|[Mew][10]|[Skitty][11]| 
-|[Delcatty][12]|[Absol][13]|[Shinx][14]|[Luxio][15]| 
-|[Luxray][16]|[Glameow][17]|[Purugly][18]|[Purrloin][19]| 
-|[Liepard][20]|[Litleo][21]|[Pyroar][22]| 
+|[Kadabra][1]|[Alakazam][9]|[Machop][10]|[Machoke][11]| 
+|[Machamp][12]|[Mr. Mime][13]|[Jynx][14]|[Mew][15]| 
+|[Ralts][16]|[Kirlia][17]|[Gardevoir][18]|[Skitty][19]| 
+|[Delcatty][20]|[Absol][21]|[Shinx][22]|[Luxio][23]| 
+|[Luxray][24]|[Glameow][25]|[Purugly][26]|[Mime Jr.][27]| 
+|[Purrloin][28]|[Liepard][29]|[Gothita][30]|[Gothorita][31]| 
+|[Gothitelle][32]|[Litleo][33]|[Pyroar][34]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -57,7 +62,7 @@ Abra evolves into [Kadabra][1] at Level 16.
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| cave| 
 
-[List of Pokemobs][23]-------[Home][24]
+[List of Pokemobs][35]-------[Home][36]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kadabra
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Poliwrath
@@ -65,21 +70,33 @@ Abra evolves into [Kadabra][1] at Level 16.
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/AbraS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth%20Alola
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Meowth
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Persian%20Alola
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
-[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delcatty
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Absol
-[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shinx
-[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luxio
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luxray
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Glameow
-[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Purugly
-[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Purrloin
-[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Liepard
-[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Litleo
-[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/PyroarM
-[23]: pokemobList
-[24]: Home
+[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machop
+[11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machoke
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Machamp
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mr.%20Mime
+[14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Jynx
+[15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mew
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ralts
+[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kirlia
+[18]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gardevoir
+[19]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Skitty
+[20]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Delcatty
+[21]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Absol
+[22]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shinx
+[23]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luxio
+[24]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Luxray
+[25]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Glameow
+[26]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Purugly
+[27]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[28]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Purrloin
+[29]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Liepard
+[30]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
+[31]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
+[32]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
+[33]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Litleo
+[34]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/PyroarM
+[35]: pokemobList
+[36]: Home

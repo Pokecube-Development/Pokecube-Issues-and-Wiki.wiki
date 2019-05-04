@@ -9,8 +9,10 @@ Number: 175|
 
 ![][3]![][4]
 ## Description
-Togepi is a Fairy Pokemob. 
-Togepi evolves into [Togetic][1] when given a Air. 
+Togepi is a Fairy Pokémob. 
+Togepi evolves into [Togetic][1]:
+-  When Happy.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -52,18 +54,20 @@ Togepi evolves into [Togetic][1] when given a Air.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Togetic][1]|[Togekiss][5]| 
+|[Togetic][1]|[Blissey][5]|[Togekiss][6]|[Chansey][7]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Savanna| Savanna Plateau| Plains| Sunflower Plains| 
 
-[List of Pokemobs][6]-------[Home][7]
+[List of Pokemobs][8]-------[Home][9]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togetic
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Igglybuff
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Togepi.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/TogepiS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togekiss
-[6]: pokemobList
-[7]: Home
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blissey
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Togekiss
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Chansey
+[8]: pokemobList
+[9]: Home

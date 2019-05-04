@@ -9,7 +9,7 @@ Number: 641|
 
 ![][3]![][4]
 ## Description
-Tornadus is a Flying Pokemob. 
+Tornadus is a Flying Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

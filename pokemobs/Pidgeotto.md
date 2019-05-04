@@ -9,8 +9,10 @@ Number: 017|
 
 ![][3]![][4]
 ## Description
-Pidgeotto is a Normal/Flying Pokemob. 
-Pidgeotto evolves into [Pidgeot][1] at Level 36. Pidgeotto evolves from [Pidgey][2].
+[Pidgeot][1]to is a Normal/Flying Pokémob. 
+[Pidgeot][1]to evolves into [Pidgeot][1]:
+-  At Level 36.
+[Pidgeot][1]to evolves from [Pidgey][2].
 
 ## Natural Moves List
 | Level | Move | 

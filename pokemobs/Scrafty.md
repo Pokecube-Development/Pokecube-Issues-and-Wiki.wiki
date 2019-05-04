@@ -9,7 +9,7 @@ Number: 560|
 
 ![][3]![][4]
 ## Description
-Scrafty is a Dark/Fighting Pokemob. 
+Scrafty is a Dark/Fighting Pokémob. 
 Scrafty evolves from [Scraggy][2].
 
 ## Natural Moves List

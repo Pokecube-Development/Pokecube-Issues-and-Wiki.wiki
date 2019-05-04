@@ -9,8 +9,10 @@ Number: 093|
 
 ![][3]![][4]
 ## Description
-Haunter is a Ghost/Poison Pokemob. 
-Haunter evolves into [Gengar][1] when given a Air. Haunter evolves from [Gastly][2].
+Haunter is a Ghost/Poison Pokémob. 
+Haunter evolves into [Gengar][1]:
+-  After being traded.
+Haunter evolves from [Gastly][2].
 
 ## Natural Moves List
 | Level | Move | 

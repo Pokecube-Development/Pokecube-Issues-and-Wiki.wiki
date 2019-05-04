@@ -9,7 +9,7 @@ Number: 214|
 
 ![][3]![][4]
 ## Description
-Heracross is a Bug/Fighting Pokemob. 
+Heracross is a Bug/Fighting Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -66,7 +66,7 @@ Heracross is a Bug/Fighting Pokemob.
 |[Yanmega][41]|[Sewaddle][42]|[Swadloon][43]|[Leavanny][44]| 
 |[Dwebble][45]|[Crustle][46]|[Karrablast][47]|[Escavalier][48]| 
 |[Durant][49]|[Larvesta][50]|[Volcarona][51]|[Genesect][52]| 
-|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][56]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -78,9 +78,9 @@ Heracross is a Bug/Fighting Pokemob.
 | |
 | --- |
 | Type: Bug/Fighting |
-![][56]![][57]
+![][57]![][58]
 
-[List of Pokemobs][58]-------[Home][59]
+[List of Pokemobs][59]-------[Home][60]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sneasel
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle
@@ -137,7 +137,8 @@ Heracross is a Bug/Fighting Pokemob.
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[56]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Heracross%20Mega.png
-[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Heracross%20MegaS.png
-[58]: pokemobList
-[59]: Home
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[57]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Heracross%20Mega.png
+[58]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Heracross%20MegaS.png
+[59]: pokemobList
+[60]: Home

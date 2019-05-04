@@ -9,7 +9,7 @@ Number: 801|
 
 ![][3]![][4]
 ## Description
-Magearna is a Steel/Fairy Pokemob. 
+Magearna is a Steel/Fairy Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,8 +9,10 @@ Number: 152|
 
 ![][3]![][4]
 ## Description
-Chikorita is a Grass Pokemob. 
-Chikorita evolves into [Bayleef][1] at Level 16. 
+Chikorita is a Grass Pokémob. 
+Chikorita evolves into [Bayleef][1]:
+-  At Level 16.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

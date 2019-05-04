@@ -9,7 +9,7 @@ Number: 652|
 
 ![][3]![][4]
 ## Description
-Chesnaught is a Grass/Fighting Pokemob. 
+Chesnaught is a Grass/Fighting Pokémob. 
 Chesnaught evolves from [Quilladin][2].
 
 ## Natural Moves List
@@ -74,7 +74,6 @@ Chesnaught evolves from [Quilladin][2].
 |[Lilligant][41]|[Ferroseed][42]|[Ferrothorn][43]|[Chespin][44]| 
 |[Quilladin][2]|[Flabebe][45]|[Floette][46]|[Florges][47]| 
 |[Phantump][48]|[Trevenant][49]|[Pumpkaboo][50]|[Gourgeist][51]| 
-|[Gloom][52]|[Oddish][53]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -85,7 +84,7 @@ Chesnaught evolves from [Quilladin][2].
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| 
 
-[List of Pokemobs][54]-------[Home][55]
+[List of Pokemobs][52]-------[Home][53]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fennekin
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Quilladin
@@ -138,7 +137,5 @@ Chesnaught evolves from [Quilladin][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Trevenant
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pumpkaboo
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gourgeist
-[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gloom
-[53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Oddish
-[54]: pokemobList
-[55]: Home
+[52]: pokemobList
+[53]: Home

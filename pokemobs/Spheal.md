@@ -9,8 +9,10 @@ Number: 363|
 
 ![][3]![][4]
 ## Description
-Spheal is a Ice/Water Pokemob. 
-Spheal evolves into [Sealeo][1] at Level 32. 
+Spheal is a Ice/Water Pokémob. 
+Spheal evolves into [Sealeo][1]:
+-  At Level 32.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

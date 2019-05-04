@@ -9,7 +9,7 @@ Number: 632|
 
 ![][3]![][4]
 ## Description
-Durant is a Bug/Steel Pokemob. 
+Durant is a Bug/Steel Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 
@@ -58,13 +58,13 @@ Durant is a Bug/Steel Pokemob.
 |[Vespiquen][41]|[Yanmega][42]|[Sewaddle][43]|[Swadloon][44]| 
 |[Leavanny][45]|[Dwebble][46]|[Crustle][47]|[Karrablast][48]| 
 |[Escavalier][49]|[Larvesta][50]|[Volcarona][51]|[Genesect][52]| 
-|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]| 
+|[Scatterbug][53]|[Spewpa][54]|[Vivillon][55]|[Venonat][56]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Extreme Hills| cave| 
 
-[List of Pokemobs][56]-------[Home][57]
+[List of Pokemobs][57]-------[Home][58]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Deino
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Heatmor
@@ -121,5 +121,6 @@ Durant is a Bug/Steel Pokemob.
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[56]: pokemobList
-[57]: Home
+[56]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[57]: pokemobList
+[58]: Home

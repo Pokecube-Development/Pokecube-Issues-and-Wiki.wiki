@@ -9,8 +9,10 @@ Number: 686|
 
 ![][3]![][4]
 ## Description
-Inkay is a Dark/Psychic Pokemob. 
-Inkay evolves into [Malamar][1] at Level 30. 
+Inkay is a Dark/Psychic Pokémob. 
+Inkay evolves into [Malamar][1]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -49,20 +51,19 @@ Inkay evolves into [Malamar][1] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Octillery][5]|[Malamar][1]|[Remoraid][6]| 
+|[Octillery][5]|[Malamar][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenOcean| Beach| MushroomIslandShore| Deep Ocean| 
 | Stone Beach| Cold Beach| Ocean| 
 
-[List of Pokemobs][7]-------[Home][8]
+[List of Pokemobs][6]-------[Home][7]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Malamar
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slurpuff
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Inkay.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/InkayS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Octillery
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Remoraid
-[7]: pokemobList
-[8]: Home
+[6]: pokemobList
+[7]: Home

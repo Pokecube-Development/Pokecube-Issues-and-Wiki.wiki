@@ -9,8 +9,10 @@ Number: 535|
 
 ![][3]![][4]
 ## Description
-Tympole is a Water Pokemob. 
-Tympole evolves into [Palpitoad][1] at Level 25. 
+Tympole is a Water Pokémob. 
+Tympole evolves into [Palpitoad][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

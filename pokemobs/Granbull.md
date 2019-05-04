@@ -9,7 +9,7 @@ Number: 210|
 
 ![][3]![][4]
 ## Description
-Granbull is a Fairy Pokemob. 
+Granbull is a Fairy Pokémob. 
 Granbull evolves from [Snubbull][2].
 
 ## Natural Moves List
@@ -59,14 +59,14 @@ Granbull evolves from [Snubbull][2].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Clefairy][5]|[Clefable][6]|[Cleffa][7]|[Snubbull][2]| 
-|[Flabebe][8]|[Floette][9]|[Florges][10]| 
+|[Clefairy][5]|[Clefable][6]|[Snubbull][2]|[Flabebe][7]| 
+|[Floette][8]|[Florges][9]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | village| 
 
-[List of Pokemobs][11]-------[Home][12]
+[List of Pokemobs][10]-------[Home][11]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Qwilfish
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Snubbull
@@ -74,9 +74,8 @@ Granbull evolves from [Snubbull][2].
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/GranbullS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefairy
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clefable
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Cleffa
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
-[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
-[10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
-[11]: pokemobList
-[12]: Home
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Flabebe
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Floette
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Florges
+[10]: pokemobList
+[11]: Home

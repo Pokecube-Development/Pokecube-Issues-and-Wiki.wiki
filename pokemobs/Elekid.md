@@ -9,8 +9,10 @@ Number: 239|
 
 ![][3]![][4]
 ## Description
-Elekid is a Electric Pokemob. 
-Elekid evolves into [Electabuzz][5] at Level 30. 
+Elekid is a Electric Pokémob. 
+Elekid evolves into [Electabuzz][5]:
+-  At Level 30.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -47,9 +49,10 @@ Elekid evolves into [Electabuzz][5] at Level 30.
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Electabuzz][5]|[Zapdos][6]|[Electivire][7]| 
+|[Electabuzz][5]|[Zapdos][6]|[Electivire][7]|[Zebstrika][8]| 
+|[Blitzle][9]| 
 
-[List of Pokemobs][8]-------[Home][9]
+[List of Pokemobs][10]-------[Home][11]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magby
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
@@ -58,5 +61,7 @@ Elekid evolves into [Electabuzz][5] at Level 30.
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
 [6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zapdos
 [7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electivire
-[8]: pokemobList
-[9]: Home
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
+[9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blitzle
+[10]: pokemobList
+[11]: Home

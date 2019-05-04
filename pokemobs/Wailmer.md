@@ -9,8 +9,10 @@ Number: 320|
 
 ![][3]![][4]
 ## Description
-Wailmer is a Water Pokemob. 
-Wailmer evolves into [Wailord][1] at Level 40. 
+Wailmer is a Water Pokémob. 
+Wailmer evolves into [Wailord][1]:
+-  At Level 40.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -58,7 +60,7 @@ Wailmer evolves into [Wailord][1] at Level 40.
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sharpedo
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Wailmer.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/WailmerS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kyogre
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kyogre%20Primal
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kyogre%20Primal
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kyogre
 [7]: pokemobList
 [8]: Home

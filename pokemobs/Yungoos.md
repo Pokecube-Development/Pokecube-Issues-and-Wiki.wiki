@@ -9,8 +9,11 @@ Number: 734|
 
 ![][3]![][4]
 ## Description
-Yungoos is a Normal Pokemob. 
-Yungoos evolves into [Gumshoos][1] at Level 20. 
+Yungoos is a Normal Pokémob. 
+Yungoos evolves into [Gumshoos][1]:
+-  At Level 20.
+-  During the day.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

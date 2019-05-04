@@ -9,7 +9,7 @@ Number: 494|
 
 ![][3]![][4]
 ## Description
-Victini is a Psychic/Fire Pokemob. 
+Victini is a Psychic/Fire Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

@@ -9,7 +9,7 @@ Number: 695|
 
 ![][3]![][4]
 ## Description
-Heliolisk is a Electric/Normal Pokemob. 
+Heliolisk is a Electric/Normal Pokémob. 
 Heliolisk evolves from [Helioptile][2].
 
 ## Natural Moves List

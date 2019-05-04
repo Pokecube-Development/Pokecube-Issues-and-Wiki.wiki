@@ -9,7 +9,7 @@ Number: 466|
 
 ![][3]![][4]
 ## Description
-Electivire is a Electric Pokemob. 
+Electivire is a Electric Pokémob. 
 Electivire evolves from [Electabuzz][5].
 
 ## Natural Moves List
@@ -56,17 +56,16 @@ Electivire evolves from [Electabuzz][5].
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Elekid][6]|[Zebstrika][7]|[Electabuzz][5]|[Blitzle][8]| 
+|[Zebstrika][6]|[Electabuzz][5]|[Elekid][7]| 
 
-[List of Pokemobs][9]-------[Home][10]
+[List of Pokemobs][8]-------[Home][9]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Magmortar
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Tangrowth
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Electivire.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/ElectivireS.png
 [5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Electabuzz
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Blitzle
-[9]: pokemobList
-[10]: Home
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zebstrika
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Elekid
+[8]: pokemobList
+[9]: Home

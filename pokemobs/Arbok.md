@@ -9,7 +9,7 @@ Number: 024|
 
 ![][3]![][4]
 ## Description
-Arbok is a Poison Pokemob. 
+Arbok is a Poison Pokémob. 
 Arbok evolves from [Ekans][2].
 
 ## Natural Moves List

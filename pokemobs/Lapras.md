@@ -9,7 +9,7 @@ Number: 131|
 
 ![][3]![][4]
 ## Description
-Lapras is a Water/Ice Pokemob. 
+Lapras is a Water/Ice Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

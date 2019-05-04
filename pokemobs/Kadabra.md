@@ -9,8 +9,10 @@ Number: 064|
 
 ![][3]![][4]
 ## Description
-Kadabra is a Psychic Pokemob. 
-Kadabra evolves into [Alakazam][1] when given a Air. Kadabra evolves from [Abra][2].
+Kadabra is a Psychic Pokémob. 
+Kadabra evolves into [Alakazam][1]:
+-  After being traded.
+Kadabra evolves from [Abra][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -56,10 +58,10 @@ Kadabra evolves into [Alakazam][1] when given a Air. Kadabra evolves from [Abra]
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Abra][2]|[Alakazam][1]|[Machop][5]|[Machoke][6]| 
-|[Machamp][7]|[Mr. Mime][8]|[Jynx][9]|[Ralts][10]| 
-|[Kirlia][11]|[Gardevoir][12]|[Gothita][13]|[Gothorita][14]| 
-|[Gothitelle][15]|[Smoochum][16]|[Mime Jr.][17]| 
+|[Alakazam][1]|[Machop][5]|[Machoke][6]|[Machamp][7]| 
+|[Mr. Mime][8]|[Jynx][9]|[Ralts][10]|[Kirlia][11]| 
+|[Gardevoir][12]|[Gothita][13]|[Gothorita][14]|[Gothitelle][15]| 
+|[Mime Jr.][16]|[Abra][2]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -70,7 +72,7 @@ Kadabra evolves into [Alakazam][1] when given a Air. Kadabra evolves from [Abra]
 | Cold Taiga M| Birch Forest| Cold Taiga| Taiga M| 
 | Birch Forest M| cave| 
 
-[List of Pokemobs][18]-------[Home][19]
+[List of Pokemobs][17]-------[Home][18]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Alakazam
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Abra
@@ -87,7 +89,6 @@ Kadabra evolves into [Alakazam][1] when given a Air. Kadabra evolves from [Abra]
 [13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothita
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothorita
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Gothitelle
-[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Smoochum
-[17]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
-[18]: pokemobList
-[19]: Home
+[16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Mime%20Jr.
+[17]: pokemobList
+[18]: Home

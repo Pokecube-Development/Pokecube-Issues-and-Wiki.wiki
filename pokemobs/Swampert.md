@@ -9,7 +9,7 @@ Number: 260|
 
 ![][3]![][4]
 ## Description
-Swampert is a Water/Ground Pokemob. 
+Swampert is a Water/Ground Pokémob. 
 Swampert evolves from [Marshtomp][2].
 
 ## Natural Moves List

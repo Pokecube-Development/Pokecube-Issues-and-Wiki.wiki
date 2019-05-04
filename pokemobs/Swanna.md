@@ -9,7 +9,7 @@ Number: 581|
 
 ![][3]![][4]
 ## Description
-Swanna is a Water/Flying Pokemob. 
+Swanna is a Water/Flying Pokémob. 
 Swanna evolves from [Ducklett][2].
 
 ## Natural Moves List
@@ -59,12 +59,13 @@ Swanna evolves from [Ducklett][2].
 |[Sigilyph][41]|[Archen][42]|[Archeops][43]|[Ducklett][2]| 
 |[Rufflet][44]|[Braviary][45]|[Vullaby][46]|[Mandibuzz][47]| 
 |[Fletchling][48]|[Fletchinder][49]|[Talonflame][50]|[Hawlucha][51]| 
+|[Murkrow][52]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
 | FrozenRiver| River| 
 
-[List of Pokemobs][52]-------[Home][53]
+[List of Pokemobs][53]-------[Home][54]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vanillite
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ducklett
@@ -117,5 +118,6 @@ Swanna evolves from [Ducklett][2].
 [49]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Fletchinder
 [50]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Talonflame
 [51]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Hawlucha
-[52]: pokemobList
-[53]: Home
+[52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Murkrow
+[53]: pokemobList
+[54]: Home

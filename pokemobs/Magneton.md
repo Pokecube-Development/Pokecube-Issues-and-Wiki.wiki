@@ -9,8 +9,10 @@ Number: 082|
 
 ![][3]![][4]
 ## Description
-Magneton is a Electric/Steel Pokemob. 
-Magneton evolves into [Magnezone][5] when given a Air. Magneton evolves from [Magnemite][2].
+Magneton is a Electric/Steel Pokémob. 
+Magneton evolves into [Magnezone][5]:
+-  In [cave].
+Magneton evolves from [Magnemite][2].
 
 ## Natural Moves List
 | Level | Move | 

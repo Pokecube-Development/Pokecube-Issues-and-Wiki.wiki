@@ -9,7 +9,7 @@ Number: 332|
 
 ![][3]![][4]
 ## Description
-Cacturne is a Grass/Dark Pokemob. 
+Cacturne is a Grass/Dark Pokémob. 
 Cacturne evolves from [Cacnea][2].
 
 ## Natural Moves List

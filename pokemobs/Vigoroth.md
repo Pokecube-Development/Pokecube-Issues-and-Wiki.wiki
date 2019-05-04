@@ -9,8 +9,10 @@ Number: 288|
 
 ![][3]![][4]
 ## Description
-Vigoroth is a Normal Pokemob. 
-Vigoroth evolves into [Slaking][1] at Level 36. Vigoroth evolves from [Slakoth][2].
+Vigoroth is a Normal Pokémob. 
+Vigoroth evolves into [Slaking][1]:
+-  At Level 36.
+Vigoroth evolves from [Slakoth][2].
 
 ## Natural Moves List
 | Level | Move | 

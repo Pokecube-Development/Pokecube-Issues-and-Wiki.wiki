@@ -9,8 +9,10 @@ Number: 677|
 
 ![][3]![][4]
 ## Description
-Espurr is a Psychic Pokemob. 
-Espurr evolves into [Meowstic][1] at Level 25. 
+Espurr is a Psychic Pokémob. 
+Espurr evolves into [Meowstic][1]:
+-  At Level 25.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

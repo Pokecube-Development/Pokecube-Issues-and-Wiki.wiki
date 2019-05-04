@@ -9,8 +9,26 @@ Number: 133|
 
 ![][3]![][4]
 ## Description
-Eevee is a Normal Pokemob. 
-Eevee evolves into [Vaporeon][1] when given a Water Stone. Eevee evolves into [Jolteon][5] when given a Thunder Stone. Eevee evolves into [Flareon][6] when given a Fire Stone. Eevee evolves into [Espeon][7] when given a Air. Eevee evolves into [Umbreon][8] when given a Air. Eevee evolves into [Leafeon][9] when given a Moss Stone. Eevee evolves into [Glaceon][10] when given a Packed Ice. Eevee evolves into [Sylveon][11] when given a Enigma Berry. 
+Eevee is a Normal Pokémob. 
+Eevee evolves into [Vaporeon][1]:
+-  When given a Water Stone.
+Eevee evolves into [Jolteon][5]:
+-  When given a Thunder Stone.
+Eevee evolves into [Flareon][6]:
+-  When given a Fire Stone.
+Eevee evolves into [Espeon][7]:
+-  When Happy.
+-  During the day.
+Eevee evolves into [Umbreon][8]:
+-  When Happy.
+-  During Night.
+Eevee evolves into [Leafeon][9]:
+-  When given a Moss Stone.
+Eevee evolves into [Glaceon][10]:
+-  When given a Packed Ice.
+Eevee evolves into [Sylveon][11]:
+-  When given a Enigma Berry.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -70,8 +88,8 @@ Eevee evolves into [Vaporeon][1] when given a Water Stone. Eevee evolves into [J
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Leafeon
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Glaceon
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Sylveon
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vulpix%20Alola
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Ninetales%20Alola
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Zorua

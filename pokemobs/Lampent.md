@@ -9,8 +9,10 @@ Number: 608|
 
 ![][3]![][4]
 ## Description
-Lampent is a Ghost/Fire Pokemob. 
-Lampent evolves into [Chandelure][1] when given a Dusk Stone. Lampent evolves from [Litwick][2].
+Lampent is a Ghost/Fire Pokémob. 
+Lampent evolves into [Chandelure][1]:
+-  When given a Dusk Stone.
+Lampent evolves from [Litwick][2].
 
 ## Natural Moves List
 | Level | Move | 

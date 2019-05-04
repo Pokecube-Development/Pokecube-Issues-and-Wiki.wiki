@@ -9,7 +9,7 @@ Number: 245|
 
 ![][3]![][4]
 ## Description
-Suicune is a Water Pokemob. 
+Suicune is a Water Pokémob. 
 
 ## Natural Moves List
 | Level | Move | 

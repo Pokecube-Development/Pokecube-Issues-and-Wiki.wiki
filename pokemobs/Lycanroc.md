@@ -9,7 +9,7 @@ Number: 745|
 
 ![][3]![][4]
 ## Description
-Lycanroc is a Rock Pokemob. 
+Lycanroc is a Rock Pokémob. 
 Lycanroc evolves from [Rockruff][2].
 
 ## Natural Moves List

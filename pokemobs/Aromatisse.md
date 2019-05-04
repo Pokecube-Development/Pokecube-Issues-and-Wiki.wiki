@@ -9,7 +9,7 @@ Number: 683|
 
 ![][3]![][4]
 ## Description
-Aromatisse is a Fairy Pokemob. 
+Aromatisse is a Fairy Pokémob. 
 Aromatisse evolves from [Spritzee][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 518|
 
 ![][3]![][4]
 ## Description
-Musharna is a Psychic Pokemob. 
+Musharna is a Psychic Pokémob. 
 Musharna evolves from [Munna][2].
 
 ## Natural Moves List

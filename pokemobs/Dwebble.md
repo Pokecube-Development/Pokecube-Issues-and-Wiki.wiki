@@ -9,8 +9,10 @@ Number: 557|
 
 ![][3]![][4]
 ## Description
-Dwebble is a Bug/Rock Pokemob. 
-Dwebble evolves into [Crustle][1] at Level 34. 
+Dwebble is a Bug/Rock Pokémob. 
+Dwebble evolves into [Crustle][1]:
+-  At Level 34.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 
@@ -59,7 +61,7 @@ Dwebble evolves into [Crustle][1] at Level 34.
 |[Karrablast][52]|[Escavalier][53]|[Durant][54]|[Larvesta][55]| 
 |[Volcarona][56]|[Genesect][57]|[Scatterbug][58]|[Spewpa][59]| 
 |[Vivillon][60]|[Binacle][61]|[Barbaracle][62]|[Clauncher][63]| 
-|[Clawitzer][64]|[Slowpoke][65]| 
+|[Clawitzer][64]|[Venonat][65]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -79,8 +81,8 @@ Dwebble evolves into [Crustle][1] at Level 34.
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kakuna
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Beedrill
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venomoth
-[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
-[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[12]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro%20Mega
+[13]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowbro
 [14]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Krabby
 [15]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Kingler
 [16]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scyther
@@ -132,6 +134,6 @@ Dwebble evolves into [Crustle][1] at Level 34.
 [62]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Barbaracle
 [63]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clauncher
 [64]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Clawitzer
-[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Slowpoke
+[65]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
 [66]: pokemobList
 [67]: Home

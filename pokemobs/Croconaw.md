@@ -9,8 +9,10 @@ Number: 159|
 
 ![][3]![][4]
 ## Description
-Croconaw is a Water Pokemob. 
-Croconaw evolves into [Feraligatr][1] at Level 30. Croconaw evolves from [Totodile][2].
+Croconaw is a Water Pokémob. 
+Croconaw evolves into [Feraligatr][1]:
+-  At Level 30.
+Croconaw evolves from [Totodile][2].
 
 ## Natural Moves List
 | Level | Move | 

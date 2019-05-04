@@ -9,8 +9,10 @@ Number: 525|
 
 ![][3]![][4]
 ## Description
-Boldore is a Rock Pokemob. 
-Boldore evolves into [Gigalith][1] when given a Air. Boldore evolves from [Roggenrola][2].
+Boldore is a Rock Pokémob. 
+Boldore evolves into [Gigalith][1]:
+-  After being traded.
+Boldore evolves from [Roggenrola][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -62,10 +64,10 @@ Boldore evolves into [Gigalith][1] when given a Air. Boldore evolves from [Rogge
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Roggenrola
 [3]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/Boldore.png
 [4]: https://raw.githubusercontent.com/wiki/Pokecube-Development/Pokecube-Issues-and-Wiki/pokemobs/img/BoldoreS.png
-[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
-[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
-[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
-[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
+[5]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude%20Alola
+[6]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Geodude
+[7]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler%20Alola
+[8]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Graveler
 [9]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem%20Alola
 [10]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Golem
 [11]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Shuckle

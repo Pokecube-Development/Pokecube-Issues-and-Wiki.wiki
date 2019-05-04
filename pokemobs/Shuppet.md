@@ -9,8 +9,10 @@ Number: 353|
 
 ![][3]![][4]
 ## Description
-Shuppet is a Ghost Pokemob. 
-Shuppet evolves into [Banette][1] at Level 37. 
+Shuppet is a Ghost Pokémob. 
+Shuppet evolves into [Banette][1]:
+-  At Level 37.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

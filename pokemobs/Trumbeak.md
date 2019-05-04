@@ -9,8 +9,10 @@ Number: 732|
 
 ![][3]![][4]
 ## Description
-Trumbeak is a Normal/Flying Pokemob. 
-Trumbeak evolves into [Toucannon][1] at Level 28. Trumbeak evolves from [Pikipek][2].
+Trumbeak is a Normal/Flying Pokémob. 
+Trumbeak evolves into [Toucannon][1]:
+-  At Level 28.
+Trumbeak evolves from [Pikipek][2].
 
 ## Natural Moves List
 | Level | Move | 
@@ -47,7 +49,7 @@ Trumbeak evolves into [Toucannon][1] at Level 28. Trumbeak evolves from [Pikipek
 ## Compatible for Breeding
 |  |  |  |  |
 | --- | --- | --- | --- |
-|[Toucannon][1]|[Pikipek][2]| 
+|[Pikipek][2]|[Toucannon][1]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |

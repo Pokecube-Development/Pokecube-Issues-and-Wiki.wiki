@@ -9,8 +9,10 @@ Number: 731|
 
 ![][3]![][4]
 ## Description
-Pikipek is a Normal/Flying Pokemob. 
-Pikipek evolves into [Trumbeak][1] at Level 14. 
+Pikipek is a Normal/Flying Pokémob. 
+Pikipek evolves into [Trumbeak][1]:
+-  At Level 14.
+
 ## Natural Moves List
 | Level | Move | 
 | --- | --- | 

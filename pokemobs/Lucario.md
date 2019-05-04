@@ -9,7 +9,7 @@ Number: 448|
 
 ![][3]![][4]
 ## Description
-Lucario is a Fighting/Steel Pokemob. 
+Lucario is a Fighting/Steel Pokémob. 
 Lucario evolves from [Riolu][2].
 
 ## Natural Moves List

@@ -9,7 +9,7 @@ Number: 416|
 
 ![][3]![][4]
 ## Description
-Vespiquen is a Bug/Flying Pokemob. 
+Vespiquen is a Bug/Flying Pokémob. 
 Vespiquen evolves from [Combee][2].
 
 ## Natural Moves List
@@ -65,7 +65,7 @@ Vespiquen evolves from [Combee][2].
 |[Yanmega][40]|[Sewaddle][41]|[Swadloon][42]|[Leavanny][43]| 
 |[Dwebble][44]|[Crustle][45]|[Karrablast][46]|[Escavalier][47]| 
 |[Durant][48]|[Larvesta][49]|[Volcarona][50]|[Genesect][51]| 
-|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]| 
+|[Scatterbug][52]|[Spewpa][53]|[Vivillon][54]|[Venonat][55]| 
 ## Biomes Found in
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Vespiquen evolves from [Combee][2].
 | Birch Forest Hills| ForestHills| Birch Forest| Sunflower Plains| 
 | Birch Forest M| 
 
-[List of Pokemobs][55]-------[Home][56]
+[List of Pokemobs][56]-------[Home][57]
 
 [1]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pachirisu
 [2]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Combee
@@ -131,5 +131,6 @@ Vespiquen evolves from [Combee][2].
 [52]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Scatterbug
 [53]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Spewpa
 [54]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Vivillon
-[55]: pokemobList
-[56]: Home
+[55]: https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Venonat
+[56]: pokemobList
+[57]: Home
