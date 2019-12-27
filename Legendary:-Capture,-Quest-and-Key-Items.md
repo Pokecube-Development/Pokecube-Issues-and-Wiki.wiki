@@ -2,49 +2,49 @@
 While exploring the world you may find a few different structures, they are the 'Temples of Legendary'. Legendary temples need a key item and a unique quest completed so you can summon it and capture it. But for the most part not all have unique structures, some share the structure.
 
 _List of new structures added_
-* Forest Temple
+* Forest Temple (_Celebi_)
 
 ![Forest Temple](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/3/3e/Celebi_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023029&path-prefix=pt-br)
 
-* Ho-oh Temple
+* Ho-oh Temple (_Ho-oh_)
 
 ![Ho-oh Temple](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/4/43/Hooh_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023004&path-prefix=pt-br)
 
-* Ruins of Regigigas
+* Ruins of Regigigas (_Regigigas_)
 
 ![Ruins of Regigigas](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/c/ca/Regigigas_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023135&path-prefix=pt-br)
 
-* Groudon Altar
+* Groudon Altar (_Groudon_)
 
 ![Groudon Altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/a/a4/Groudon_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023315&path-prefix=pt-br)
 
-* Kyogre Altar
+* Kyogre Altar (_Kyogre_)
 
 ![Kyogre Altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/2/26/Kyogre_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023803&path-prefix=pt-br)
 
-* Lugia Tower
+* Lugia Tower (_Lugia_)
 
 ![Lugia Tower](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/2/26/Kyogre_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023803&path-prefix=pt-br)
 
-* Yveltal Egg
+* Yveltal Egg (_Yveltal_)
 
 ![Yveltal Egg](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/7/71/Yveltal_egg.png/revision/latest?cb=20191223200509&path-prefix=pt-br)
 
-* Xerneas Tree
+* Xerneas Tree (_Xerneas_)
 
 ![Xerneas Tree](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/3/3e/Xerneas_temple.png/revision/latest?cb=20191222023109&path-prefix=pt-br)
 
-* Keldeo Sword
+* Keldeo Sword (_Keldeo_)
 
 ![Keldeo Sword](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/7/73/Keldeo_rock.png/revision/latest?cb=20191222023828&path-prefix=pt-br)
 
 * Nature's Altar
-_Thundurus/Tornadus/Landorus_
+(_Thundurus/Tornadus/Landorus_)
 
 ![Thundurus/Tornadus/Landorus Altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/b/b8/Torn_temple.png/revision/latest?cb=20191222023206&path-prefix=pt-br)
 
 * Altar of Time and Space
-_Dialga/Palkia/Arceus/Zekrom/Reshiram_
+(_Dialga/Palkia/Arceus/Zekrom/Reshiram_)
 
 ![spacetime_altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/9/92/Space_temple.png/revision/latest?cb=20191222022323&path-prefix=pt-br)
 
@@ -66,7 +66,7 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 8. Keldeo - Capture _Virizion/Terrakion/Cobalion_.
 9. Groudon - Capture about 20 Pokemob Ground and Defeat 20 Pokemob Water.
 10. Kyogre - Capture about 20 Pokemob Water and Defeat 20 Pokemob Ground.
-11. Registrel/Regice/Regirock - Capture _Relicanth_ is a _Wailord_.
+11. Registrel/Regice/Regirock - Capture _Relicanth_ and _Wailord_.
 12. Regigigas - Capture the three Regis.
 13. Dialga/Palkia - Capture the three Lake Guardians.
 14. Giratina - Capture _Dialga/Palkia_.
