@@ -24,7 +24,7 @@ _List of new structures added_
 
 * Lugia Tower (_Lugia_)
 
-![Lugia Tower](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/2/26/Kyogre_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023803&path-prefix=pt-br)
+![Lugia Tower](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/1/15/Lugia_tower.png/revision/latest/scale-to-width-down/220?cb=20191222023730&path-prefix=pt-br)
 
 * Yveltal Egg (_Yveltal_)
 
@@ -49,23 +49,50 @@ _List of new structures added_
 ![spacetime_altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/9/92/Space_temple.png/revision/latest?cb=20191222022323&path-prefix=pt-br)
 
 * Stone Portal
-_Zacian/ Zamazenta : not in the game yet_
+(_Zacian/ Zamazenta_)
 
 ![zacian_zamazenta](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/5/56/Zamazenta_temple.png/revision/latest?cb=20191222023906&path-prefix=pt-br)
+
+# **Summoning Blocks**
+These blocks are used to summon the legendary. Use the correct key item and spawn the legendary.
+*Not all blocks have a recipe, those that have can be placed by the player, and those that are not created appear in the structures by the map.
+
+The ones with recipe are:
+
+-The core block of the Regis, minus the Regigigas.
+
+![Regigigas Totem](https://i.imgur.com/AnGA2vB.png)
+
+-Victini's Summoning Block.
+
+![Victini Block](https://i.imgur.com/91Aas1U.png)
+
+# **Summoning Regis**
+To create the regis totem you first need to find the biome that is described in dex. Then you should follow this image depending on the region you chose.
+
+![Regirock Totem](https://i.imgur.com/hnDal8t.png)
+
+![Registeel Totem](https://i.imgur.com/JjBfb2y.png)
+
+![Regice Totem](https://i.imgur.com/Z2JIWp5.png)
+
+> This is true for all blocks that use the key item: if it is out of the correct place of invocation or if it is the block you created and was placed in the wrong place, you will get this message when you try to use a key item in that block.
+
+![wrong location alert](https://i.imgur.com/e9Gi6tz.png)
 
 ## **Quest**
 Quest is the way for you to have the legendary pokemon's confidence, and thus capture it. They may change over time and as new Pokémon Generations arrive.
 
-1. Celebi - Capture about 20 Pokemob Grass.
-2. Entei - Capture about 20 Pokemob Fire.
-3. Suicune - Capture about 20 Pokemob Water.
-4. Raikou - Capture about 20 Pokemob Electric.
+1. Celebi - Capture about 40 a 50 Pokemob Grass.
+2. Entei - Capture about 40 Pokemob Fire.
+3. Suicune - Capture about 40 Pokemob Water.
+4. Raikou - Capture about 30 Pokemob Electric.
 5. Ho-oh - Capture _Entei/Suicune/Raikou_.
 6. Lugia - Capture _Moltres/Zapdos/Articuno_.
 7. Thundurus/ Landorus/Tornadus - Capture the Meloetta.
 8. Keldeo - Capture _Virizion/Terrakion/Cobalion_.
-9. Groudon - Capture about 20 Pokemob Ground and Defeat 20 Pokemob Water.
-10. Kyogre - Capture about 20 Pokemob Water and Defeat 20 Pokemob Ground.
+9. Groudon - Capture about 40 Pokemob Ground and Defeat 40 Pokemob Water.
+10. Kyogre - Capture about 40 Pokemob Water and Defeat 40 Pokemob Ground.
 11. Registrel/Regice/Regirock - Capture _Relicanth_ and _Wailord_.
 12. Regigigas - Capture the three Regis.
 13. Dialga/Palkia - Capture the three Lake Guardians.
@@ -75,17 +102,23 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 17. Volcanion - Capture Magearna.
 18. Zekrom/Reshiram - Capture about 20 Pokemob Dragon.
 19. Kyurem - Capture _Zekrom/Reshiram_.
-20. Xerneas - Capture about 20 Pokemob 'Grass' (Note: It will be changed to Fairy in the future.)
-21. Yveltal - Capture about 20 Pokemob Dark.
-22. Heatran - Capture about 20 Pokemob Fire.
+20. Xerneas - Capture about 20 a 30 Pokemob Fairy.
+21. Yveltal - Capture about 30 Pokemob Dark.
+22. Heatran - Capture about 30 Pokemob Fire.
 23. Necrozma - Capture _Solgaleo/Lunala_.
-24. Zacian/Zamazenta - Capture about 20 Pokemob Steel.
+24. Zacian/Zamazenta - Capture about 30 a 40 Pokemob Steel.
 25. Eternatus - Capture _Zacian/Zamazenta_.
+
+> Generation of structures is not perfect, and it may happen that one structure is in the middle of two biomes, if so, look for another structure more concentrated in the specific biome.
 
 > Not all legends are within Quest or Requisition, and these are exactly the ones you use to get stronger legends. You can see if they appear in the world or are stuck in the blocks; To find out, just go to his Pokewatch page and go to Spawn tab, if it is at 0% he can only be summoned or appear in Hoopa Portals.
 
 ### Key Items
 The legendary Pokemon that are Spawned by Altars precision beyond the Quest, a Key Item. This key item can be purchased by the Merchant from NPC villages, or by completing Quest where each Quest has its own reward.
+
+> If you try to use the key item without completing the quest, it will give you a warning, stating the requirements to capture the pokemon in which you used the item.
+
+![Alert key item](https://i.imgur.com/JOOiuk7.png)
 
 * Celebi - Uses the Green Orb to summon it.
 * Ho-oh - Uses the Legendary Orb to summon it.
@@ -98,7 +131,7 @@ The legendary Pokemon that are Spawned by Altars precision beyond the Quest, a K
 * Groudon - Uses Red Orb to summon it.
 * Kyogre- Uses the Blue Orb to summon it.
 * Registrel / Regirock / Regice - Use your 'Item Core' to summon them. (Ice / rock / steel core)
-* Victini - Uses Emblem to summon it. Note: In the recent version it uses the mysterious antenna, but in the new version * to be released, it will be Emblem.
+* Victini - Uses Emblem to summon it.
 * Regigias - Use Orb Regigigas to summon it.
 * Yveltal - Uses the Destruction Orb to summon it.
 * Xerneas - Uses Life Orb to summon it.
