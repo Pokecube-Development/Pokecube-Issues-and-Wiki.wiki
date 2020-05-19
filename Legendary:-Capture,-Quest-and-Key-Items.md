@@ -92,7 +92,7 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 7. Thundurus/ Landorus/Tornadus - Capture the Meloetta.
 8. Keldeo - Capture _Virizion/Terrakion/Cobalion_.
 9. Groudon - Capture about 40 Pokemob Ground and Defeat 40 Pokemob Water.
-10. Kyogre - Capture about 40 Pokemob Water and Defeat 40 Pokemob Ground.
+10. Kyogre - Capture 35 Pokemob Water and Defeat 40 Pokemob Ground.
 11. Registrel/Regice/Regirock - Capture _Relicanth_ and _Wailord_.
 12. Regigigas - Capture the three Regis.
 13. Dialga/Palkia - Capture the three Lake Guardians.
