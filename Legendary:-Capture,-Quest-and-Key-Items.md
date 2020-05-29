@@ -103,7 +103,7 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 18. Zekrom/Reshiram - Capture about 20 Pokemob Dragon.
 19. Kyurem - Capture _Zekrom/Reshiram_.
 20. Xerneas - Capture about 20 a 30 Pokemob Fairy.
-21. Yveltal - Capture about 30 Pokemob Dark.
+21. Yveltal - Capture 14 Pokemob Dark.
 22. Heatran - Capture about 30 Pokemob Fire.
 23. Necrozma - Capture _Solgaleo/Lunala_.
 24. Zacian/Zamazenta - Capture 18 Pokemob Steel.
