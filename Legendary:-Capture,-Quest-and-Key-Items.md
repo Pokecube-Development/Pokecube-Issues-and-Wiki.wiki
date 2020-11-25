@@ -22,6 +22,10 @@ _List of new structures added_
 
 ![Kubfu Dojo Water](https://i.imgur.com/U8Qjqeu.png)
 
+* Sky Pillar (_Rayquaza_)
+
+![sky_pillar](https://i.imgur.com/w7IulE2.png)
+
 * Ruins of Regice (_Regice_)
 
 ![Ruins of Regice](https://i.imgur.com/S4JW9kh.png)
