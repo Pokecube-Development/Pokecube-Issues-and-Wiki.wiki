@@ -4,15 +4,47 @@ While exploring the world you may find a few different structures, they are the 
 _List of new structures added_
 * Forest Temple (_Celebi_)
 
-![Forest Temple](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/3/3e/Celebi_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023029&path-prefix=pt-br)
+![Forest Temple](https://i.imgur.com/Ki90jlX.png)
 
 * Ho-oh Temple (_Ho-oh_)
 
-![Ho-oh Temple](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/4/43/Hooh_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023004&path-prefix=pt-br)
+![Ho-oh Temple](https://i.imgur.com/CPj6imX.png)
+
+* Legendary tree (_Kanto Birds Galar Form_)
+
+![Legendary tree](https://i.imgur.com/FHOsKbh.png)
+
+* Kubfu Dojo Dark (_Kubfu_)
+
+![Kubfu Dojo Dark](https://i.imgur.com/yuK0vKW.png)
+
+* Kubfu Dojo Water (_Kubfu_)
+
+![Kubfu Dojo Water](https://i.imgur.com/U8Qjqeu.png)
+
+* Ruins of Regice (_Regice_)
+
+![Ruins of Regice](https://i.imgur.com/S4JW9kh.png)
+
+* Ruins of Regirock (_Regirock_)
+
+![Ruins of Regirock](https://i.imgur.com/BOhi3WL.png)
+
+* Ruins of Registeel (_Registeel_)
+
+![Ruins of Registeel](https://i.imgur.com/kydUtVU.png)
+
+* Ruins of Regieleki (_Regieleki_)
+
+![Ruins of Regieleki](https://i.imgur.com/Z54kcwV.png)
+
+* Ruins of Regidrago (_Regidrago_)
+
+![Ruins of Regidrago](https://i.imgur.com/QTQWY1A.png)
 
 * Ruins of Regigigas (_Regigigas_)
 
-![Ruins of Regigigas](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/c/ca/Regigigas_temple.png/revision/latest/scale-to-width-down/220?cb=20191222023135&path-prefix=pt-br)
+![Ruins of Regigigas](https://i.imgur.com/Tn6ACv9.png)
 
 * Groudon Altar (_Groudon_)
 
@@ -24,24 +56,24 @@ _List of new structures added_
 
 * Lugia Tower (_Lugia_)
 
-![Lugia Tower](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/1/15/Lugia_tower.png/revision/latest/scale-to-width-down/220?cb=20191222023730&path-prefix=pt-br)
+![Lugia Tower](https://i.imgur.com/vNFVVeo.png)
 
 * Yveltal Egg (_Yveltal_)
 
-![Yveltal Egg](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/7/71/Yveltal_egg.png/revision/latest?cb=20191223200509&path-prefix=pt-br)
+![Yveltal Egg](https://i.imgur.com/CqrUWEX.png)
 
 * Xerneas Tree (_Xerneas_)
 
-![Xerneas Tree](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/3/3e/Xerneas_temple.png/revision/latest?cb=20191222023109&path-prefix=pt-br)
+![Xerneas Tree](https://i.imgur.com/rjylAOS.png)
 
 * Keldeo Sword (_Keldeo_)
 
-![Keldeo Sword](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/7/73/Keldeo_rock.png/revision/latest?cb=20191222023828&path-prefix=pt-br)
+![Keldeo Sword](https://i.imgur.com/180WL0T.png)
 
 * Nature's Altar
 (_Thundurus/Tornadus/Landorus_)
 
-![Thundurus/Tornadus/Landorus Altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/b/b8/Torn_temple.png/revision/latest?cb=20191222023206&path-prefix=pt-br)
+![Thundurus/Tornadus/Landorus Altar](https://i.imgur.com/tXuXMKQ.png)
 
 * Altar of Time and Space
 (_Dialga/Palkia/Arceus/Zekrom/Reshiram_)
@@ -51,7 +83,7 @@ _List of new structures added_
 * Stone Portal
 (_Zacian/ Zamazenta_)
 
-![zacian_zamazenta](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/5/56/Zamazenta_temple.png/revision/latest?cb=20191222023906&path-prefix=pt-br)
+![zacian_zamazenta](https://i.imgur.com/MoK0pVH.png)
 
 # **Summoning Blocks**
 These blocks are used to summon the legendary. Use the correct key item and spawn the legendary.
@@ -59,22 +91,76 @@ These blocks are used to summon the legendary. Use the correct key item and spaw
 
 The ones with recipe are:
 
--The core block of the Regis, minus the Regigigas.
+-The core block of the Regis.
 
-![Regigigas Totem](https://i.imgur.com/AnGA2vB.png)
+![Regirock Core Recipe](https://i.imgur.com/n4nFwkb.png)
+![Regice Core Recipe](https://i.imgur.com/E60mPOn.png)
+![Registeel Core Recipe](https://i.imgur.com/pjcyOOd.png)
+![Regielecki Core Recipe](https://i.imgur.com/OocSs7z.png)
+![Regidrago Core Recipe](https://i.imgur.com/9KUqE1K.png)
+![Regigigas Core Recipe](https://i.imgur.com/bA6w7KG.png)
 
 -Victini's Summoning Block.
 
 ![Victini Block](https://i.imgur.com/91Aas1U.png)
 
+-Glastrier and Spectrier Summoning Block.
+
+![Horses Block](https://i.imgur.com/PXWOLoY.png)
+
+-Heatran Summoning Block.
+
+![Heatran Recipe](https://i.imgur.com/wA4YU4s.png)
+![Heatran Block](https://i.imgur.com/QNYUcIE.png)
+
+# **Making Type: Null**
+Type: Null is a pokemon created in the laboratory, so there's nothing more fair than creating it inside the Pokecube too :b
+
+The first step is to find Aether Paradise, is the new structure that appears in the oceans:
+
+![Aether_Paradise](https://i.imgur.com/Dgqpt68.png)
+
+In it, you will find some NPCs to battle, and reaching the top floor you will find the NPC Faba
+
+![Faba_Pokecube](https://i.imgur.com/sI7pTSb.png)
+
+Defeating him, you can open the trade menu, and there you will find Imprisonment Helmet, the main item to create Type: Null
+
+>Now comes the part you need to pay attention to!
+You will need: Potion of Regeneration, Imprisonment Helmet, Two Pokemob egg
+
+![typenull_recipe](https://i.imgur.com/PXL1Y0K.png)
+
+When items are in place, just power Cloning Divece using a Siphon and an electric pokemob (minimum level: 25)
+
 # **Summoning Regis**
-To create the regis totem you first need to find the biome that is described in dex. Then you should follow this image depending on the region you chose.
+To create the Summon the Regi you have chosen you have two options: Search the Temple or Create your Totem
+To create the Totem follow the images:
 
-![Regirock Totem](https://i.imgur.com/hnDal8t.png)
+> For the base you will use the Totem block:
 
-![Registeel Totem](https://i.imgur.com/JjBfb2y.png)
+![Totem Base Block](https://i.imgur.com/Lfqfjny.png)
 
-![Regice Totem](https://i.imgur.com/Z2JIWp5.png)
+> And to the Top, you will use the Core Blocks:
+
+![Core Blocks](https://i.imgur.com/beFe3aH.png)
+
+![Regirock Totem](https://i.imgur.com/V8op3qw.png)
+
+![Registeel Totem](https://i.imgur.com/sWXwl9x.png)
+
+![Regice Totem](https://i.imgur.com/B6njMyJ.png)
+>You can use any type of Ice for the Totem
+
+![Regidrago Totem](https://i.imgur.com/BRWpj47.png)
+
+![Regieleki Totem](https://i.imgur.com/pi7oobL.png)
+
+![Regigigigas Totem](https://i.imgur.com/o39sBZH.png)
+
+>To Activate, simply use the Key Item of your respective Totem
+
+![Keys](https://i.imgur.com/m7pzAdb.png)
 
 > This is true for all blocks that use the key item: if it is out of the correct place of invocation or if it is the block you created and was placed in the wrong place, you will get this message when you try to use a key item in that block.
 
@@ -88,26 +174,28 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 3. Suicune - Capture about 40 Pokemob Water.
 4. Raikou - Capture about 30 Pokemob Electric.
 5. Ho-oh - Capture _Entei/Suicune/Raikou_.
-6. Lugia - Capture _Moltres/Zapdos/Articuno_.
+6. Lugia - Capture _Moltres/Zapdos/Articuno_ >The Galar version can replace that of Kanto. 
 7. Thundurus/ Landorus/Tornadus - Capture the Meloetta.
 8. Keldeo - Capture _Virizion/Terrakion/Cobalion_.
 9. Groudon - Capture about 40 Pokemob Ground and Defeat 40 Pokemob Water.
 10. Kyogre - Capture 35 Pokemob Water and Defeat 40 Pokemob Ground.
-11. Registrel/Regice/Regirock - Capture _Relicanth_ and _Wailord_.
-12. Regigigas - Capture the three Regis.
-13. Dialga/Palkia - Capture the three Lake Guardians.
-14. Giratina - Capture _Dialga/Palkia_.
-15. Arceus - Capture the _Dialga/Palkia/Giratina_.
-16. Victini - Capture about 20 Psychic Pokemob.
-17. Volcanion - Capture Magearna.
-18. Zekrom/Reshiram - Capture about 20 Pokemob Dragon.
-19. Kyurem - Capture _Zekrom/Reshiram_.
-20. Xerneas - Capture about 20 a 30 Pokemob Fairy.
-21. Yveltal - Capture 14 Pokemob Dark.
-22. Heatran - Capture about 30 Pokemob Fire.
-23. Necrozma - Capture _Solgaleo/Lunala_.
-24. Zacian/Zamazenta - Capture 18 Pokemob Steel.
-25. Eternatus - Capture _Zacian/Zamazenta_.
+11. Rayquaza - Capture _Kyogre/Groudon_.
+12. Registrel/Regice/Regirock/Regieleki/Regidrago - Capture _Relicanth_ and _Wailord_.
+13. Regigigas - Capture the Five Regis.
+14. Dialga/Palkia - Capture the three Lake Guardians.
+15. Giratina - Capture _Dialga/Palkia_.
+16. Arceus - Capture the _Dialga/Palkia/Giratina_.
+17. Victini - Capture about 20 Psychic Pokemob.
+18. Volcanion - Capture Magearna.
+19. Zekrom/Reshiram - Capture about 20 Pokemob Dragon.
+20. Kyurem - Capture _Zekrom/Reshiram_.
+21. Xerneas - Capture about 20 a 30 Pokemob Fairy.
+22. Yveltal - Capture 14 Pokemob Dark.
+23. Heatran - Capture about 30 Pokemob Fire.
+24. Necrozma - Capture _Solgaleo/Lunala_.
+25. Zacian/Zamazenta - Capture 18 Pokemob Steel.
+26. Eternatus - Capture _Zacian/Zamazenta_.
+27. Glastrier/Spectrier - Capture _Calyrex_.
 
 > Generation of structures is not perfect, and it may happen that one structure is in the middle of two biomes, if so, look for another structure more concentrated in the specific biome.
 
@@ -115,6 +203,22 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 
 ### Key Items
 The legendary Pokemon that are Spawned by Altars precision beyond the Quest, a Key Item. This key item can be purchased by the Merchant from NPC villages, or by completing Quest where each Quest has its own reward.
+
+>You can see the quests from the legends here:
+
+![Legends Quests](https://i.imgur.com/ANAaDGb.png)
+
+>The items also warn about how to get them, just use SHIFT on the item and it will have a yellow alert:
+
+![Reward](https://i.imgur.com/NPusMjt.png)
+
+Each item has its requirement, but if it does not have a yellow warning, it means that the Player can craft it
+
+![Reward_none](https://i.imgur.com/zJIcSMC.png)
+
+![Reward2](https://i.imgur.com/NPusMjt.png)
+![Reward3](https://i.imgur.com/dKg0RmY.png)
+![Reward4](https://i.imgur.com/W7akEoA.png)
 
 > If you try to use the key item without completing the quest, it will give you a warning, stating the requirements to capture the pokemon in which you used the item.
 
@@ -129,8 +233,9 @@ The legendary Pokemon that are Spawned by Altars precision beyond the Quest, a K
 * Plakia - Uses the Lustrous Orb) to summon it.
 * Arceus - Uses Azure Flute to summon it.
 * Groudon - Uses Red Orb to summon it.
-* Kyogre- Uses the Blue Orb to summon it.
-* Registrel / Regirock / Regice - Use your 'Item Core' to summon them. (Ice / rock / steel core)
+* Kyogre - Uses the Blue Orb to summon it.
+* Rayquaza - Uses the Ancient Stone to summon it.
+* Registrel / Regirock / Regice / Regieleki / Regidrago - Use your 'Item Core' to summon them. (Ice / rock / steel / drago / thunder core)
 * Victini - Uses Emblem to summon it.
 * Regigias - Use Orb Regigigas to summon it.
 * Yveltal - Uses the Destruction Orb to summon it.
@@ -140,3 +245,30 @@ The legendary Pokemon that are Spawned by Altars precision beyond the Quest, a K
 * Heatran - Uses Magma Core to summon it.
 * Reshiram - Uses Light Stone to summon it.
 * Zekrom - Uses Dark Stone to summon it.
+* Spectrier - Uses Iceroot Carrot to summon it.
+* Glastrier - Uses Shaderoot Carrot to summon it.
+
+#### Key Items (Evolution/ Change Form)
+some legendary items, despite having a quest, are not used to summon the legendary, but to evolve or change it
+>Here is a list of items that are acquired by Quest / Localization / Purchase or Crafting
+
+* Scrolls of Elements: Used to evolve Kubfu into the Dark and Water styles
+
+![Reward4](https://i.imgur.com/zmK0um4.png)
+
+* Reins of Unity: Use to change the shape of the Horses for the Mounted Calyrex
+
+![Reward4](https://i.imgur.com/WkgrFfe.png)
+
+* Reveal Glass: Use to change the shapes of Nature's Trio
+* DNA Splicer-A/B: Use to change the shape of the Kyurem
+* Prison Bottle: Use to change the shapes of the Hoopa
+* Zygarde Cube: Use to change the shapes of the Zygarde
+* Gracidea: Use to change the shapes of the Shaymin
+* Griseous Orb: Use to change the shapes of the Giratina
+* Meteorite : Use to change the shapes of the Deoxys
+* N-Solarizer: Use to change the shapes of the Solageo
+* Z-Crystal (Psychic): Use to change the shapes of the Necrozma
+* N-Lunarizer: Use to change the shapes of the Lunala
+* Rusted Shield: Use to change the shapes of the Zamazenta
+* Rusted Sword: Use to change the shapes of the Zacian
