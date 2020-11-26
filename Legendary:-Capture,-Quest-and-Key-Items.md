@@ -95,7 +95,7 @@ These blocks are used to summon the legendary. Use the correct key item and spaw
 
 The ones with recipe are:
 
--The core block of the Regis.
+* The core block of the Regis.
 
 ![Regirock Core Recipe](https://i.imgur.com/n4nFwkb.png)
 ![Regice Core Recipe](https://i.imgur.com/E60mPOn.png)
@@ -104,18 +104,42 @@ The ones with recipe are:
 ![Regidrago Core Recipe](https://i.imgur.com/9KUqE1K.png)
 ![Regigigas Core Recipe](https://i.imgur.com/bA6w7KG.png)
 
--Victini's Summoning Block.
+* Victini's Summoning Block.
 
+![Victini Block](https://i.imgur.com/LleOnJK.png)
 ![Victini Block](https://i.imgur.com/91Aas1U.png)
 
--Glastrier and Spectrier Summoning Block.
+* Glastrier and Spectrier Summoning Block.
 
 ![Horses Block](https://i.imgur.com/PXWOLoY.png)
+![Horses Block](https://i.imgur.com/RdXRiC9.png)
 
--Heatran Summoning Block.
+* Heatran Summoning Block.
 
 ![Heatran Recipe](https://i.imgur.com/wA4YU4s.png)
-![Heatran Block](https://i.imgur.com/QNYUcIE.png)
+![Heatran Block](https://i.imgur.com/CSmWGwp.png)
+
+and the blocks that do not have recipes are:
+
+* Legendary Spawn: is used by some legendaries: Groudon / Kyogre / Celebi / Rayquaza / Lugia / Ho-oh
+
+![Legendy Block](https://i.imgur.com/Shvmb3w.png)
+
+* Yveltal Summoning Block.
+
+![Legendy Block](https://i.imgur.com/78Ad8yn.png)
+
+* Xerneas Summoning Block.
+
+![Legendy Block](https://i.imgur.com/wHLRHSc.png)
+
+* Thundurus/Tornados/Landorus Summoning Block.
+
+![Legendy Block](https://i.imgur.com/e8r8Ek2.png)
+
+* Time and Space Spawn: used to summon: Zekrom / Reshiram / Dialga / Palkia / Arceus)
+
+![Legendy Block](https://i.imgur.com/YibXYxO.png)
 
 # **Making Type: Null**
 Type: Null is a pokemon created in the laboratory, so there's nothing more fair than creating it inside the Pokecube too :b
@@ -201,8 +225,6 @@ Quest is the way for you to have the legendary pokemon's confidence, and thus ca
 26. Eternatus - Capture _Zacian/Zamazenta_.
 27. Glastrier/Spectrier - Capture _Calyrex_.
 
-> Generation of structures is not perfect, and it may happen that one structure is in the middle of two biomes, if so, look for another structure more concentrated in the specific biome.
-
 > Not all legends are within Quest or Requisition, and these are exactly the ones you use to get stronger legends. You can see if they appear in the world or are stuck in the blocks; To find out, just go to his Pokewatch page and go to Spawn tab, if it is at 0% he can only be summoned or appear in Hoopa Portals.
 
 ### Key Items
@@ -252,6 +274,23 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 * Spectrier - Uses Iceroot Carrot to summon it.
 * Glastrier - Uses Shaderoot Carrot to summon it.
 
+>Key items that have a recipe:
+
+![recipe](https://i.imgur.com/hfq0wiA.png)
+![recipe](https://i.imgur.com/ddRAdcA.png)
+![recipe](https://i.imgur.com/TMXRWzR.png)
+![recipe](https://i.imgur.com/mUOfb5J.png)
+![recipe](https://i.imgur.com/mErl3xL.png)
+![recipe](https://i.imgur.com/xcIUh0V.png)
+![recipe](https://i.imgur.com/Vknr7cF.png)
+![recipe](https://i.imgur.com/k0XMFYm.png)
+![recipe](https://i.imgur.com/RzIhcQP.png)
+![recipe](https://i.imgur.com/pHL4s3i.png)
+![recipe](https://i.imgur.com/bvmCqnG.png)
+![recipe](https://i.imgur.com/uHRVqGp.png)
+![recipe](https://i.imgur.com/vP6GUni.png)
+![recipe](https://i.imgur.com/YDYO6F5.png)
+
 #### Key Items (Evolution/ Change Form)
 some legendary items, despite having a quest, are not used to summon the legendary, but to evolve or change it
 >Here is a list of items that are acquired by Quest / Localization / Purchase or Crafting
@@ -262,17 +301,61 @@ some legendary items, despite having a quest, are not used to summon the legenda
 
 * Reins of Unity: Use to change the shape of the Horses for the Mounted Calyrex
 
-![Reward4](https://i.imgur.com/WkgrFfe.png)
+![Reward4](https://i.imgur.com/MrheDAV.png)
 
 * Reveal Glass: Use to change the shapes of Nature's Trio
+
+![Reward4](https://i.imgur.com/39oGxJE.png)
+
 * DNA Splicer-A/B: Use to change the shape of the Kyurem
+
+![Reward4](https://i.imgur.com/F4fUfcC.png)
+
 * Prison Bottle: Use to change the shapes of the Hoopa
+
+![Reward4](https://i.imgur.com/B9KKY73.png)
+
 * Zygarde Cube: Use to change the shapes of the Zygarde
+
+![Reward4](https://i.imgur.com/2PuS9kn.png)
+
 * Gracidea: Use to change the shapes of the Shaymin
+
+![Reward4](https://i.imgur.com/XSM0V5s.png)
+
 * Griseous Orb: Use to change the shapes of the Giratina
+
+![Reward4](https://i.imgur.com/UsOmCGh.png)
+
 * Meteorite : Use to change the shapes of the Deoxys
-* N-Solarizer: Use to change the shapes of the Solageo
+
+![Reward4](https://i.imgur.com/fTYLpgp.png)
+
+* N-Solarizer/N-Lunarizer: Use to change the shapes of the Solageo and Lunala
+
+![Reward4](https://i.imgur.com/GmzKAId.png)
+
 * Z-Crystal (Psychic): Use to change the shapes of the Necrozma
-* N-Lunarizer: Use to change the shapes of the Lunala
-* Rusted Shield: Use to change the shapes of the Zamazenta
-* Rusted Sword: Use to change the shapes of the Zacian
+* Rusted Shield/Rusted Sword: Use to change the shapes of the Zamazenta and Zacian
+
+![Reward4](https://i.imgur.com/3xR4c2T.png)
+
+### **Legendary and their respective Spawn blocks**
+
+![legendy](https://i.imgur.com/ZHtzo7s.png)
+![legendy](https://i.imgur.com/RfMamiX.png)
+![legendy](https://i.imgur.com/7PtaWhM.png)
+![legendy](https://i.imgur.com/m1NQ7NN.png)
+![legendy](https://i.imgur.com/me8qiG0.png)
+![legendy](https://i.imgur.com/QiTdpX3.png)
+![legendy](https://i.imgur.com/WQPbRWu.png)
+![legendy](https://i.imgur.com/DKastlV.png)
+![legendy](https://i.imgur.com/vhgnXX9.png)
+![legendy](https://i.imgur.com/wgfRymz.png)
+![legendy](https://i.imgur.com/L8k8W6q.png)
+![legendy](https://i.imgur.com/j8SbLMc.png)
+![legendy](https://i.imgur.com/eVdWXZX.png)
+![legendy](https://i.imgur.com/g9ZPnwH.png)
+![legendy](https://i.imgur.com/XD26Tim.png)
+
+
