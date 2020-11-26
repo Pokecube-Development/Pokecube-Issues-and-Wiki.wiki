@@ -357,5 +357,6 @@ some legendary items, despite having a quest, are not used to summon the legenda
 ![legendy](https://i.imgur.com/eVdWXZX.png)
 ![legendy](https://i.imgur.com/g9ZPnwH.png)
 ![legendy](https://i.imgur.com/XD26Tim.png)
+![legendy](https://i.imgur.com/KJOtWOa.png)
 
 
