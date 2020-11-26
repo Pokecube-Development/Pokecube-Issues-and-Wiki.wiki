@@ -19,6 +19,8 @@ When you have all three, you will automatically win the mirror parts.
 This mirror is your gateway to his dimension; But we are not done yet, with the three parts, you need to combine them with a Nether Star
 And so you get the full mirror:
 
+![mirror](https://i.imgur.com/Fzwq9x3.png)
+
 ![mirror](https://i.imgur.com/qEL5h9h.png)
 
 Using the mirror is not complicated, just right click and you will be teleported to the dimension
@@ -86,6 +88,8 @@ There are six biomes in the dimension, and each biome has a unique characteristi
 * Ultra Desert - it is an arid biome with little vegetation, it also has some crystal constructions.
 -[Anomaly] Levitate in the players-
 
+![desertc](https://i.imgur.com/tsljOLz.png)
+
 * Ultra Dark Valley - a biome taken by darkness, with buildings destroyed and brought in from other dimensions, getting lost in this place is very easy
 -[Anomaly] Blindness in the players-
 
@@ -93,6 +97,8 @@ There are six biomes in the dimension, and each biome has a unique characteristi
 
 * Ultra Deep Hills - it is a valley taken by entities trapped in the blocks you step on, an almost empty place, except for dark energy branches that come out of the ground
 -[Anomaly] Fatigue in the players-
+
+![hiilsc](https://i.imgur.com/eCMUtdD.png)
 
 * Ultra Forgotten Plains - perhaps the oldest biome in Ultra Space? Its vegetation in shades of yellow bring a feeling that time does not stop.
 -[Anomaly] Wither in the players-
