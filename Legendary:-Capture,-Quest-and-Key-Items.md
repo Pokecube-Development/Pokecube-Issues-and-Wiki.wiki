@@ -271,8 +271,8 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 * Heatran - Uses Magma Core to summon it.
 * Reshiram - Uses Light Stone to summon it.
 * Zekrom - Uses Dark Stone to summon it.
-* Spectrier - Uses Iceroot Carrot to summon it.
-* Glastrier - Uses Shaderoot Carrot to summon it.
+* Glastrier - Uses Iceroot Carrot to summon it.
+* Spectrier - Uses Shaderoot Carrot to summon it.
 
 >Key items that have a recipe:
 
@@ -290,6 +290,10 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 ![recipe](https://i.imgur.com/uHRVqGp.png)
 ![recipe](https://i.imgur.com/vP6GUni.png)
 ![recipe](https://i.imgur.com/YDYO6F5.png)
+
+>Key item that has no recipe:
+
+![no_recipe](https://i.imgur.com/hq6oTds.png)
 
 #### Key Items (Evolution/ Change Form)
 some legendary items, despite having a quest, are not used to summon the legendary, but to evolve or change it
