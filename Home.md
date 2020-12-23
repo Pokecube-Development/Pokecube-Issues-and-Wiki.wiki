@@ -8,3 +8,5 @@ alt="Learning New Moves" width="240" height="180" border="10" /></a>
 ## Some useful links:
 
 * [[How-to] Information on how to capture legendary pokemobs](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Legendary:-Capture,-Quest-and-Key-Items)
+
+* [[Info] Information on the added dimensions](https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/wiki/Pok%C3%A9cube-Dimensions:-Teleport,-Effects,-Legendary-and-UBs)
