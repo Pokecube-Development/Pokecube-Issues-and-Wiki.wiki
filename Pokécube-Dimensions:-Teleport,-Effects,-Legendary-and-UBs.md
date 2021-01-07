@@ -3,7 +3,7 @@ The pokécube has two dimensions to be explored by players. On this page, we'll 
 
 # **Distorted World**
 
-![Giratina](https://i.imgur.com/63ihrjK.png)
+![Giratina](https://i.imgur.com/6a5q5ft.png)
 Let's start with the simplest. The distorted world is a dimension composed of floating islands. No type of pokemob is found there, other than the Unown.
 But of course there is something more here, besides the islands in strange positions, pillars and barriers of mirrors, Giratina is the legendary that can be found in this dimension.
 When you find it, it will be in its Original form, but when captured it will return to its standard form (with legs)
@@ -152,6 +152,8 @@ and here we have the Spawn list of the UBs:
 
 no, you are stuck in the dimension and can only go out using an Ultra Key or Move Teleport with a pokecenter marked in the normal world.
 
+(1.16.4 +) yes, you will return to the normal world.
+
 >Can block effects be used outside Dimension?
 
 yes, the blocks will always have this effect, and only the armor will cancel the effect of these blocks
@@ -162,4 +164,7 @@ yes :D
 
 >If I lose Ultra Key, do I have resources in the dimension to get a new one?
 
-no. The only ores that appear in the dimension are Spectrum and Cosmic Ore, so you wouldn't have the meteor rocks to build Ultra Key
+no. The only ores that appear in the dimension are Spectrum and Cosmic Ore, so you wouldn't have the meteor rocks to build Ultra Key.
+
+(1.16.4 +)
+Since you can return to the normal world if you die, this "danger" is not that great.
