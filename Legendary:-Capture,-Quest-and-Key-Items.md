@@ -72,7 +72,7 @@ _List of new structures added_
 
 * Keldeo Sword (_Keldeo_)
 
-![Keldeo Sword](https://i.imgur.com/180WL0T.png)
+![Keldeo Sword](https://i.imgur.com/csrqhU2.png)
 
 * Nature's Altar
 (_Thundurus/Tornadus/Landorus_)
@@ -107,7 +107,7 @@ The ones with recipe are:
 * Victini's Summoning Block.
 
 ![Victini Block](https://i.imgur.com/LleOnJK.png)
-![Victini Block](https://i.imgur.com/91Aas1U.png)
+![Victini Block](https://i.imgur.com/emX2WrL.png)
 
 * Glastrier and Spectrier Summoning Block.
 
@@ -353,7 +353,7 @@ some legendary items, despite having a quest, are not used to summon the legenda
 ![legendy](https://i.imgur.com/me8qiG0.png)
 ![legendy](https://i.imgur.com/QiTdpX3.png)
 ![legendy](https://i.imgur.com/WQPbRWu.png)
-![legendy](https://i.imgur.com/DKastlV.png)
+![legendy](https://i.imgur.com/ostVmm9.png)
 ![legendy](https://i.imgur.com/vhgnXX9.png)
 ![legendy](https://i.imgur.com/wgfRymz.png)
 ![legendy](https://i.imgur.com/L8k8W6q.png)
