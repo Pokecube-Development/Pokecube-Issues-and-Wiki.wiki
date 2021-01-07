@@ -74,13 +74,17 @@ _List of new structures added_
 
 ![Keldeo Sword](https://i.imgur.com/csrqhU2.png)
 
+* N's Castle (_Zekrom/Reshiram_)
+
+![tao legendary](https://i.imgur.com/YBOfP50.png)
+
 * Nature's Altar
 (_Thundurus/Tornadus/Landorus_)
 
 ![Thundurus/Tornadus/Landorus Altar](https://i.imgur.com/tXuXMKQ.png)
 
 * Altar of Time and Space
-(_Dialga/Palkia/Arceus/Zekrom/Reshiram_)
+(_Dialga/Palkia/Arceus_)
 
 ![spacetime_altar](https://vignette.wikia.nocookie.net/pokecube-revival-ptbr/images/9/92/Space_temple.png/revision/latest?cb=20191222022323&path-prefix=pt-br)
 
@@ -125,6 +129,10 @@ and the blocks that do not have recipes are:
 
 ![Legendy Block](https://i.imgur.com/Shvmb3w.png)
 
+* Keldeo Summoning Block.
+
+![keldeo Block](https://i.imgur.com/tyHga1l.png)
+
 * Yveltal Summoning Block.
 
 ![Legendy Block](https://i.imgur.com/78Ad8yn.png)
@@ -137,7 +145,11 @@ and the blocks that do not have recipes are:
 
 ![Legendy Block](https://i.imgur.com/e8r8Ek2.png)
 
-* Time and Space Spawn: used to summon: Zekrom / Reshiram / Dialga / Palkia / Arceus)
+* Tao Legendary Spawn: used to summon: Zekrom / Reshiram)
+
+![Legendy Block](https://i.imgur.com/6HDF5ib.png)
+
+* Time and Space Spawn: used to summon: Dialga / Palkia / Arceus)
 
 ![Legendy Block](https://i.imgur.com/YibXYxO.png)
 
@@ -254,7 +266,7 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 * Ho-oh - Uses the Legendary Orb to summon it.
 * Lugia - Uses the Ocean Orb to summon it.
 * Thundurus / Tornadus / Landorus - You use the respective runes to summon each one. (Orange / Green / Blue Rune)
-* Keldeo - Uses the Rainbow sword to summon it.
+* Keldeo - Uses the Keldeo Sword to summon it.
 * Dialga - Uses the Adamant Orb to summon it.
 * Plakia - Uses the Lustrous Orb) to summon it.
 * Arceus - Uses Azure Flute to summon it.
@@ -279,7 +291,6 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 ![recipe](https://i.imgur.com/hfq0wiA.png)
 ![recipe](https://i.imgur.com/ddRAdcA.png)
 ![recipe](https://i.imgur.com/TMXRWzR.png)
-![recipe](https://i.imgur.com/mUOfb5J.png)
 ![recipe](https://i.imgur.com/mErl3xL.png)
 ![recipe](https://i.imgur.com/xcIUh0V.png)
 ![recipe](https://i.imgur.com/Vknr7cF.png)
@@ -294,6 +305,7 @@ Each item has its requirement, but if it does not have a yellow warning, it mean
 >Key item that has no recipe:
 
 ![no_recipe](https://i.imgur.com/hq6oTds.png)
+![no_recipe](https://i.imgur.com/NfkEhuf.png)
 
 #### Key Items (Evolution/ Change Form)
 some legendary items, despite having a quest, are not used to summon the legendary, but to evolve or change it
@@ -349,7 +361,8 @@ some legendary items, despite having a quest, are not used to summon the legenda
 ![legendy](https://i.imgur.com/ZHtzo7s.png)
 ![legendy](https://i.imgur.com/RfMamiX.png)
 ![legendy](https://i.imgur.com/7PtaWhM.png)
-![legendy](https://i.imgur.com/m1NQ7NN.png)
+![legendy](https://i.imgur.com/7iTK6zC.png)
+![legendy](https://i.imgur.com/Dvfz4tM.png)
 ![legendy](https://i.imgur.com/me8qiG0.png)
 ![legendy](https://i.imgur.com/QiTdpX3.png)
 ![legendy](https://i.imgur.com/WQPbRWu.png)
