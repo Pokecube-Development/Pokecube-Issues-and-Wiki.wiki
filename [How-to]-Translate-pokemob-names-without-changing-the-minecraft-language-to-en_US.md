@@ -5,7 +5,7 @@ Currently there are two ways to change a pokemob's name or a move name to anothe
 1. [Installing a resource pack](#installing-a-resource-pack)
 2. [Customizing the data inside pokecube.jar](#customize-jar-data)
 
-## Installing a resource pack
+## 1. Installing a resource pack
 
 1. Get one of the translation resource pack from [pokecube-translation-packs](https://github.com/iilonmasc/pokecube-translation-packs)
 2. Drop the resource pack in your .minecraft/resourcepacks directory
@@ -24,7 +24,7 @@ E.g. for the german pack, which is currently missing one mob translation and 65 
 Total translations missing: 66/1965
 ```
 
-## Customize jar data
+## 2. Customize jar data
 
 1. open your **"pokecube-mobs.jar"** with [7zip](https://www.7-zip.org/)
 2. Navigate to **"_`/assets/pokecube_mobs/lang`_"** folder
