@@ -94,46 +94,15 @@ Spawn rules then generally have an additional set of values, for specifying rate
 -  `variance` - override variance function for the spawn
 
 
-## Creating a json file
+## Creating the datapack and json files
 
-Here is a sample json file:
-```Json
-{
-  "pokemon": [
-    {
-      "name": "Machop",
-      "stats": {
-        "spawnRules": [
-          {
-            "values": {
-              "types": "mountain,cave",
-              "rate": "0.25"
-            }
-          },
-          {
-            "values": {
-              "category": "extreme_hills",
-              "rate": "0.25"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "name": "Bellsprout",
-      "stats": {
-        "spawnRules": [
-          {
-            "values": {
-              "typesBlacklist": "dry,savanna",
-              "category": "plains",
-              "rate": "0.2",
-              "night": "false"
-            }
-          }
-        ]
-      }
-    }
-  ]
-}
-```
+There are example datapacks located at https://github.com/Pokecube-Development/Pokecube-Issues-and-Wiki/tree/1.16/example_datapacks which can help show how to create the datapack, and how to set the json files.  These packs go in `/config/pokecube/datapacks/` and require a reboot to apply
+
+
+# Applying Custom Subbiomes ingame
+
+If an item is renamed `subbiome-><name>`, then it can be used as a subbiome setter, and will apply the subbiome `<name>`
+
+This works by sneak right clicking 1 corner to set, then sneak right clicking the other corner. The volume in between will be set as the selected subbiome.
+
+Note that to sync to the f3 menu, you may need to open the watch or pokedex's interface in that chunk
