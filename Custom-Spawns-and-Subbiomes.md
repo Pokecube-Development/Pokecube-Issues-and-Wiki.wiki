@@ -2,48 +2,138 @@
 
 In this tutorial, I will add a subbiome called "route 1" and make it spawn lvl 2-5 rattatas and pidgeys, and also remove rattata and pidgey spawns from any other locations.
 
-## Step 1: Edit spawns.xml with what you want to add
+# Introduction to SpawnRules, Biomes and Types
 
-The default spawns.xml looks as follows:
-```XML
-<?xml version="1.0"?>
-<Spawns>
-    <Spawn name="Bulbasaur" starter="true" overwrite="true" rate="0.01" min="1" max="2" types="forest"/>
-    <Spawn name="Squirtle" starter="true" overwrite="true" rate="0.01" min="1" max="2" types="lake" water="true"/>
-    <Spawn name="Caterpie" overwrite="true" rate="0.2" min="4" max="8" types="forest" typesBlacklist="sparse,cold,dry"/>//Overwrite to clear original
-    <Spawn name="Caterpie"  rate="0.2" min="4" max="8" types="wet" typesBlacklist="sparse,cold,dry"/>//Don't overwrite to add
-</Spawns>
+Location selection in Pokecube uses a json object called a `SpawnRule`, this is used for location specific spawning, evolution, etc. Below I will discuss the general structure of these.
+
+
+Here is an example of a spawns json
+```json
+{
+  "values":{
+    "types":"mountain,cave",
+    "typesBlacklist":"wet"
+  }
+}
 ```
 
-I want to add an overwriting entry for rattata and pidgey, with type of "route 1", I will remove the example overwrites as well.  This will result in the following xml:
-```XML
-<?xml version="1.0"?>
-<Spawns>
-    <Spawn name="Rattata" overwrite="true" rate="0.5" level="2" variance="3" min="3" max="5" types="route 1"/>
-    <Spawn name="Pidgey" overwrite="true" rate="0.5" level="2" variance="3" min="3" max="5" types="route 1"/>
-</Spawns>
+This example will match a location which is of types `mountain` and `cave`, and not `wet`.
+
+Below is a list of accepted values, and what they will do.
+Any below that are a list, will be separated by commas, like in `types` in the example above
+
+-  `types` - list of types which are all required to be valid
+-  `typesBlacklist` - list of types which, if present, will invalidate
+
+-  `category` - list of specific biomes, any biome matching will be listed as allowed
+-  `biomesBlacklist` - list of specific biomes, any biome matching will invalidate
+
+-  `biomes` - list of biome categories, any biome matching will be listed as allowed
+-  `categoryBlacklist` - list of biome categories, any biome matching will invalidate
+
+-  `structures` - list of structures which are required for spawning in
+-  `noStructures` - list of structures which will invalidate
+
+-  `command` - will apply whatever this is as a `/pokemake` argument to a pokemob as it spawns in
+
+-  `day`* - valid during the day time
+-  `night`* - valid at night
+-  `dust`* - valid at dusk
+-  `dawn`* - valid at dawn
+
+-  `air` - air is the material to spawn in (default `true`)
+-  `water` - water is the material to spawn in (default `false`)
+
+-  `minLight` - needs at least this much light to spawn (0-1, default 0)
+-  `maxLight` - light must be less than or equal this to spawn (0-1, default 1)
+
+-  `weather` - Specifies a list of weathers required for valid, defaults to not caring
+-  `noWeather` - Specifies a list of weathers which will invalidate the rule
+
+\* if none of these 4 are present, the rule will be valid at all times
+
+## Biome Categories
+
+These are a vanilla minecraft identification of biomes, the options are as follows:
+
+```
+none
+taiga
+extreme_hills
+jungle
+mesa
+plains
+savanna
+icy
+the_end
+beach
+forest
+ocean
+desert
+river
+swamp
+mushroom
+nether
 ```
 
-level="2" sets the minimum spawn lvl at 2, and variance="3" allows the level to vary from 2-(2+3), so from 2-5, rate would allow varying how common the mob spawn is in the route.
+## Biome Types
 
-After making this change, a restart of your minecraft client/server is needed.
-You can check that your changed worked, but opening the pokedex, searching for the mob you edited, going to page 3, then clicking the mode change button to make it show where that mob spawns.  The mod change button is the small dot on the right edge of the pokedex gui.
-![](https://i.imgur.com/69w6wcW.png)
-![](https://i.imgur.com/iDuR292.png)
+For the types related fields, there are two different objects checked for validity. First, the Forge Biome Dictionary is checked.
+The list of built in types can be found here: https://github.com/MinecraftForge/MinecraftForge/blob/c3e84646db70f518dd0b37a8fcfc42cb814d7ba8/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L288-L366
 
-## Step 2: Assign the subbiome to an area ingame.
+These will be checked first. If the listing does not match any of the Biome Types, then it will be assumed to be a Subbiome instead, and if not present, a Subbiome for the name will be added.
 
-Once the spawns.xml is set, restart minecraft and get yourself a Sub-Biome Setter, it can be found in the Pokecube creative tab.
-Right click with the item, and then use the arrow buttons until you see the subbiome you are looking for, then press escape to set it to that subbiome:
-![](https://i.imgur.com/WYPtIr0.png)
+# Creating the custom spawn rules
 
-Next, you can set the subbiome by right clicking a block to be the first corner of the subbiome, then shift right clicking where you want the second corner, it should display a red box outlining the area being set:
-![](https://i.imgur.com/Ln7W0SH.png)
+Spawn rules then generally have an additional set of values, for specifying rates, numbers, etc, and are as follows:
 
-Note that the minimum size of a subbiome is 4x4x4, so the subbiomes will be expanded to fit that size if not aligned with the grid.  You can see the grid by pressing f3+g, the subbiomes are aligned on every other yellow line:
-![](https://i.imgur.com/IeVjnZh.png)
+-  `min` - minimum number in a spawn pack (default 2)
+-  `max` - maximum number in a spawn pack (default 4)
+-  `rate` - chance of spawn succeeding if selected (default 0, range: 0-1)
+-  `level` - override level for the spawn
+-  `variance` - override variance function for the spawn
 
-Once you have set the subbiome, you can check if it applied with your pokedex, go to page 3, and turn off the mob specific mode (same mode toggle button) and it should display your current subbiome, as well as what will spawn there:
-![](https://i.imgur.com/NUQGQhl.png)
 
-Note that, by default, some pokemobs can spawn in any subbiome, which is why it has Scatterbug, Cresselia and Darkrai spawns listed there.  You will need to replace their spawns with the spawns.xml as well if you don't want them in your subbiome.
+## Creating a json file
+
+Here is a sample json file:
+```Json
+{
+  "pokemon": [
+    {
+      "name": "Machop",
+      "stats": {
+        "spawnRules": [
+          {
+            "values": {
+              "types": "mountain,cave",
+              "rate": "0.25"
+            }
+          },
+          {
+            "values": {
+              "category": "extreme_hills",
+              "rate": "0.25"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bellsprout",
+      "stats": {
+        "spawnRules": [
+          {
+            "values": {
+              "typesBlacklist": "dry,savanna",
+              "category": "plains",
+              "rate": "0.2",
+              "night": "false"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
