@@ -1,1 +1,1 @@
-This has been moved to here: https://pokecube.readthedocs.io/en/latest/quests_and_legends/legends_quests.html
+# This has been moved to here: https://pokecube.readthedocs.io/en/latest/quests_and_legends/legends_quests.html
